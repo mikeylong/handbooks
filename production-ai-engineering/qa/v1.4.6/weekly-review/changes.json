@@ -1,0 +1,16 @@
+{
+  "readerFacingContentChanged": true,
+  "summary": "The checklist separates encryption from signature verification.",
+  "changes": [
+    {
+      "category": "Correction or clarification",
+      "section": "19. Safety engineering and permission boundaries",
+      "text": "Inventory the cryptography that protects model traffic, stored data, model artifacts and firmware. Ask which devices your vendor can update in place.",
+      "rationale": "A device that cannot verify a new signature scheme may need to be replaced.",
+      "sources": [
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "https://www.anthropic.com/news/joint-statement-cryptography"
+      ]
+    }
+  ]
+}

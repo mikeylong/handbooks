@@ -9,12 +9,15 @@ const root=await mkdtemp(join(tmpdir(),'handbook-changelog-'));
 try {
   const edition={id:'future-handbook',version:'2.0.0'};
   const log={summary:'One correction.',previousVersion:'Version 1.0.0',items:[{classification:'correction',section:'Chapter 2',title:'Correct <example>',whatChanged:'The example changed.',why:'It used an incorrect value.',sources:[{authority:'Primary source',title:'Reference',url:'https://example.org/'}]}]};
+  log.items[0].sources.push({label:'Law & guidance',title:'Full title',authority:'Commission',url:'https://example.org/law'});
   const bytes=JSON.stringify(log);
   await writeFile(join(root,'changes.json'),bytes);
   const record={version:edition.version,path:'changes.json',sha256:digest(bytes),kind:'changes'};
   const html=await editionChangelog(root,edition,record);
   assert.match(html,/Correct &lt;example&gt;/);
   assert.match(html,/Version 1.0.0/);
+  assert.ok(html.includes('>Primary source: Reference</a>'));
+  assert.ok(html.includes('>Law &amp; guidance</a>'));
   assert.match(html,/target="_blank" rel="noopener noreferrer"/);
   await assert.rejects(()=>editionChangelog(root,edition,null),/Missing changelog/);
   await assert.rejects(()=>editionChangelog(root,edition,{...record,version:'3.0.0'}),/Missing changelog/);

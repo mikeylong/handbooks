@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "book": "production-ai-engineering",
+  "title": "Production AI Engineering",
+  "version": "1.4.5",
+  "date": "2026-12-08",
+  "pdf": "output/pdf/production-ai-engineering-v1.4.5-2026-12-08.pdf",
+  "sha256": "8cc682588e538db0b4540fb17c85ee05db22d08e1cfa930140df58656d677597",
+  "pages": 101,
+  "variants": [
+    {
+      "theme": "light",
+      "displayName": "Daytime version",
+      "appearanceRevision": 1,
+      "approvalStatus": "approved",
+      "path": "production-ai-engineering/output/pdf/production-ai-engineering-v1.4.5-2026-12-08.pdf",
+      "publicUrl": "/production-ai-engineering/editions/v1.4.5/production-ai-engineering-v1.4.5-2026-12-08.pdf",
+      "downloadFilename": "production-ai-engineering-v1.4.5-2026-12-08-daytime-r1.pdf",
+      "sha256": "8cc682588e538db0b4540fb17c85ee05db22d08e1cfa930140df58656d677597",
+      "bytes": 24808245,
+      "pages": 101,
+      "pageMap": {
+        "path": "production-ai-engineering/qa/v1.4.5/weekly-review/light-page-map.json",
+        "sha256": "b8c970c10c51788bdb6d8bb9ed3ce5849eb379e5d59b5e9ef5882ebc6b39ffb3"
+      }
+    },
+    {
+      "theme": "dark",
+      "displayName": "Late night version",
+      "appearanceRevision": 1,
+      "approvalStatus": "approved",
+      "path": "production-ai-engineering/output/pdf/production-ai-engineering-v1.4.5-2026-12-08-late-night-r1.pdf",
+      "publicUrl": "/production-ai-engineering/editions/v1.4.5/production-ai-engineering-v1.4.5-2026-12-08-late-night-r1.pdf",
+      "downloadFilename": "production-ai-engineering-v1.4.5-2026-12-08-late-night-r1.pdf",
+      "sha256": "6beef3884da4449308d2c3823afbbaf23eb136316fd40d231ad8357bfc59cd26",
+      "bytes": 35537049,
+      "pages": 101,
+      "pageMap": {
+        "path": "production-ai-engineering/qa/v1.4.5/weekly-review/dark-page-map.json",
+        "sha256": "bb21b1bb4539621e4455a786ac94ec8d5176ab9601583182c1c027c43a2381e9"
+      },
+      "proof": {
+        "parity": {
+          "path": "production-ai-engineering/qa/v1.4.5/weekly-review/parity.json",
+          "sha256": "a977ab27a6dfd0ad3cf437f36cdc20fe702cb95e42c6fcbd021a94fe2dca006c"
+        },
+        "appearanceAudit": {
+          "path": "production-ai-engineering/qa/v1.4.5/weekly-review/appearance.json",
+          "sha256": "df5dc53d37e269d0d99190505849c676ed32b8319ba2bf5dc38a9ba85901e69a"
+        },
+        "visualApproval": {
+          "status": "approved",
+          "sha256": "6beef3884da4449308d2c3823afbbaf23eb136316fd40d231ad8357bfc59cd26",
+          "date": "2026-12-08",
+          "authority": "Explicit release authorization for reviewed artifacts",
+          "agentReview": "production-ai-engineering/qa/v1.4.5/release-proof.json"
+        }
+      }
+    }
+  ]
+}

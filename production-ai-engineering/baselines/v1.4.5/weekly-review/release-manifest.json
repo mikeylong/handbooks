@@ -1,0 +1,157 @@
+{
+  "id": "production-ai-engineering",
+  "title": "Production AI Engineering",
+  "version": "1.4.5",
+  "date": "2026-12-08",
+  "pdf": "output/pdf/production-ai-engineering-v1.4.5-2026-12-08.pdf",
+  "sha256": "8cc682588e538db0b4540fb17c85ee05db22d08e1cfa930140df58656d677597",
+  "pages": 101,
+  "approvalStatus": "approved",
+  "publicationApproved": true,
+  "previous_public_edition": "1.4.4",
+  "comparison_basis": "approved public edition",
+  "baseline": {
+    "title": "Production AI Engineering",
+    "version": "1.4.4",
+    "date": "2026-11-23",
+    "pdf": "output/pdf/production-ai-engineering-v1.4.4-2026-11-23.pdf",
+    "sha256": "663e99e0c12130808da297cd28a1d757e3fedbb0b12e58eaa115dd3c1d86d1f4",
+    "pages": 100,
+    "manifest": {
+      "path": "baselines/v1.4.4/weekly-review/release-manifest.json",
+      "sha256": "46f3ed4903b2571fda5167a9e303e471533b58092e6a5f0c925866e836121a8c"
+    },
+    "originalPdfPath": "output/pdf/production-ai-engineering-v1.4.4-2026-11-23.pdf"
+  },
+  "candidate_validation": "qa/v1.4.5/weekly-review/lightValidation.json",
+  "candidateEvidence": {
+    "lightValidation": {
+      "path": "qa/v1.4.5/weekly-review/lightValidation.json",
+      "sha256": "c26b8c7eed18353e62842fed57b08d9b384c037707fb2411eb5da2499a113c73",
+      "bytes": 871
+    },
+    "darkValidation": {
+      "path": "qa/v1.4.5/weekly-review/darkValidation.json",
+      "sha256": "aee00ffafc40ec3e0a317fe230c9855457a6a993634e77ed0e1e41c701282229",
+      "bytes": 869
+    },
+    "changelogDecision": {
+      "path": "qa/v1.4.5/weekly-review/changelogDecision.json",
+      "sha256": "35047a2b3e00a0c9c8b5bd2bf172526f0c833f530f9a0930940c261469075cd1",
+      "bytes": 671
+    },
+    "editionDiff": {
+      "path": "qa/v1.4.5/weekly-review/editionDiff.json",
+      "sha256": "382d2ac48bf241dd91aae4b46a0493027b031caff82da87804d1e07f6651f950",
+      "bytes": 2537
+    },
+    "productionChangelog": {
+      "path": "qa/v1.4.5/weekly-review/productionChangelog.json",
+      "sha256": "96924ad2cda1f0c5922aae9dac2fac6f877fe7a7e02c458816fd83b1594338be",
+      "bytes": 3160
+    },
+    "lightValidationValidator": {
+      "path": "qa/v1.4.5/weekly-review/lightValidationValidator.py",
+      "sha256": "0029aeacef44216d6340cc582e320ce4a80c9dc2b71d34ebe50a6136fd9d654a",
+      "bytes": 35922
+    },
+    "lightValidationLog": {
+      "path": "qa/v1.4.5/weekly-review/lightValidationLog.log",
+      "sha256": "e73755870255be64dae377297643a8e4c326adc62d0706e2c770a41ea33297ac",
+      "bytes": 214
+    },
+    "darkValidationValidator": {
+      "path": "qa/v1.4.5/weekly-review/darkValidationValidator.py",
+      "sha256": "0029aeacef44216d6340cc582e320ce4a80c9dc2b71d34ebe50a6136fd9d654a",
+      "bytes": 35922
+    },
+    "darkValidationLog": {
+      "path": "qa/v1.4.5/weekly-review/darkValidationLog.log",
+      "sha256": "e73755870255be64dae377297643a8e4c326adc62d0706e2c770a41ea33297ac",
+      "bytes": 214
+    },
+    "editionDiffPdfTextPatch": {
+      "path": "qa/v1.4.5/weekly-review/exact-pdf-text.patch",
+      "sha256": "a4ec0ddcb39003ba0e5c0d301e93887209154a529d663a3221713be1dcbdbd29",
+      "bytes": 29196
+    },
+    "editionDiffReaderFacingContentPatch": {
+      "path": "qa/v1.4.5/weekly-review/reader-facing-content.patch",
+      "sha256": "0f97e2deb3f22d466276ad1a972a1201da57acd68a781954cd09a47b00b5da12",
+      "bytes": 17938
+    },
+    "editionDiffSourcePatch": {
+      "path": "qa/v1.4.5/weekly-review/exact-source.patch",
+      "sha256": "7b80a36a5d558d21f7d19dcaf6175337784b2b415c2d572e9213cf4c9ca91381",
+      "bytes": 3206
+    },
+    "parity": {
+      "path": "qa/v1.4.5/weekly-review/parity.json",
+      "sha256": "a977ab27a6dfd0ad3cf437f36cdc20fe702cb95e42c6fcbd021a94fe2dca006c"
+    },
+    "appearanceAudit": {
+      "path": "qa/v1.4.5/weekly-review/appearance.json",
+      "sha256": "df5dc53d37e269d0d99190505849c676ed32b8319ba2bf5dc38a9ba85901e69a",
+      "bytes": 2317757
+    }
+  },
+  "evidenceMode": "production",
+  "pageMaps": {
+    "light": {
+      "path": "qa/v1.4.5/weekly-review/light-page-map.json",
+      "sha256": "b8c970c10c51788bdb6d8bb9ed3ce5849eb379e5d59b5e9ef5882ebc6b39ffb3"
+    },
+    "dark": {
+      "path": "qa/v1.4.5/weekly-review/dark-page-map.json",
+      "sha256": "bb21b1bb4539621e4455a786ac94ec8d5176ab9601583182c1c027c43a2381e9"
+    }
+  },
+  "classifiedChangeIds": [
+    "CHG-002",
+    "CHG-001"
+  ],
+  "readerFacingContentChanged": true,
+  "changelog": {
+    "weeklyDecision": {
+      "path": "qa/v1.4.5/weekly-review/changelogDecision.json",
+      "sha256": "35047a2b3e00a0c9c8b5bd2bf172526f0c833f530f9a0930940c261469075cd1",
+      "bytes": 671
+    },
+    "pdfDecision": {
+      "path": "qa/v1.4.5/weekly-review/productionChangelog.json",
+      "sha256": "96924ad2cda1f0c5922aae9dac2fac6f877fe7a7e02c458816fd83b1594338be",
+      "bytes": 3160
+    },
+    "retainedHistoricalChangelog": false
+  },
+  "appearances": {
+    "light": {
+      "pdf": "output/pdf/production-ai-engineering-v1.4.5-2026-12-08.pdf",
+      "sha256": "8cc682588e538db0b4540fb17c85ee05db22d08e1cfa930140df58656d677597",
+      "pages": 101
+    },
+    "dark": {
+      "pdf": "output/pdf/production-ai-engineering-v1.4.5-2026-12-08-late-night-r1.pdf",
+      "sha256": "6beef3884da4449308d2c3823afbbaf23eb136316fd40d231ad8357bfc59cd26",
+      "pages": 101
+    }
+  },
+  "retainedProvenance": {
+    "status": "historical_only_not_reverified",
+    "sourceEdition": "1.4.4",
+    "manifest": "baselines/v1.4.4/weekly-review/release-manifest.json"
+  },
+  "publicationApproval": {
+    "kind": "explicit-user-release",
+    "command": "list what changed, make sure the sites are published and there are no visual regressions use another session to critique the prose to make sure it reads well for a person",
+    "date": "2026-12-08",
+    "version": "1.4.5",
+    "daytimeSha256": "8cc682588e538db0b4540fb17c85ee05db22d08e1cfa930140df58656d677597"
+  },
+  "releaseValidationKind": "weekly-exact-artifact",
+  "generationToolkitArchive": {
+    "collectionPath": "releases/2026-12-08/production-reader.zip",
+    "sha256": "8c19257dbb50520684b27a485eb24e547d5f261023834b8d27fa28aeaf25bbf7",
+    "purpose": "Frozen generation toolkit used for the exact review artifacts."
+  }
+}

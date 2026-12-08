@@ -1,0 +1,88 @@
+--- previous/ai-consulting-v1.0.3-2026-12-07-daytime-r1.pdf
++++ candidate/daytime.pdf
+@@ -4,7 +4,7 @@
+ From an AI opportunity to a governed decision and clean
+ handoff
+ Michael Long, surfaces.systems
+-December 7, 2026 | Version 1.0.3
++December 8, 2026 | Version 1.0.4
+ --- PDF page 2 ---
+ ii
+ How to use this playbook
+@@ -1211,23 +1211,25 @@
+ tool, policy, or population?
+ Versioned change control and revalidation.
+ Use law as a jurisdictional overlay
+-Before a pilot starts, show counsel what the system can generate or alter.
+-Ask whether the proposed use is prohibited. The European Commission
+-says the EU AI Act prohibitions covering the generation or manipulation
+-of non-consensual intimate material or child sexual abuse material
+-apply from December 2, 2026. [C29]
++Before a pilot, show counsel what the system can generate or change. At
++Harborline, bring a sample draft work order and explain which
++decisions stay with the coordinator. Ask whether the proposed use is
++prohibited.
++For example, the European Commission says the EU AI Act has
++prohibited generating or manipulating non-consensual intimate
++material or child sexual abuse material since December 2, 2026. [C29]
+ The Act has applied generally since August 2, 2026. The first prohibitions
+ and AI literacy duties took effect on February 2, 2025. Duties for
+ providers of general-purpose AI models followed on August 2, 2025. [C8]
+ The Commission lists two later dates. The rules for high-risk systems
+ listed in Annex III apply from December 2, 2027. For high-risk systems
+ embedded in regulated products under Annex I, the rules apply from
++--- PDF page 44 ---
++AI CONSULTING PLAYBOOK
++5. MAKE OWNERSHIP, RISK, AND PERMISSIONS EXPLICIT
++33
+ August 2, 2028. The Commission's draft classification guidance is
+ non-binding. [C29] [C30]
+---- PDF page 44 ---
+-AI CONSULTING PLAYBOOK
+-5. MAKE OWNERSHIP, RISK, AND PERMISSIONS EXPLICIT
+-33
+ Those dates do not classify the pilot. Have qualified counsel check the
+ current legal text. Record the decision and the facts behind it, including
+ the use, jurisdiction, each party's role, applicable exceptions and sector
+@@ -1287,11 +1289,11 @@
+ Security and development practices, provenance, vulnerability handling,
+ incident notice, audit evidence, and supply-chain dependencies.
+ -
+-For long-lived equipment, data that must stay confidential for years or
+-sectors with migration requirements, ask for an inventory of cryptographic
+-dependencies and a dated plan to move to post-quantum cryptography. Ask
+-for evidence of cryptographic agility. Which algorithms can the vendor
+-change in software? Which changes require new hardware? [C31] [C32]
++If equipment will stay in service for years, data must remain confidential for
++years, or your sector requires migration, ask the vendor for a list of
++cryptographic dependencies and a dated plan for moving to post-quantum
++cryptography. Ask for test results showing which changes work through
++software updates and which require new hardware. [C31] [C32]
+ -
+ Evaluation methods, limitations, representative and challenge results,
+ monitoring, known failures, and change-notification terms.
+@@ -1947,11 +1949,11 @@
+ an independent human reference process, inspect error by important
+ class and slice, test bias and injection sensitivity, and limit what the
+ grader is permitted to decide.
+-For more detail, Michael Long's AI Evaluation Field Guide (Version 1.0.0)
+-covers test sets, human rating, judges, uncertainty, and launch decisions
++For more detail, Michael Long's AI Evaluation Field Guide covers test
++sets, human rating, judges, uncertainty, and launch decisions
+ (handbooks.surfaces.systems/ai-evaluation/). His Production AI
+-Engineering (Version 1.4.0) covers the complete runtime, retrieval, tools,
+-monitoring, and failure design
++Engineering covers the complete runtime, retrieval, tools, monitoring,
++and failure design
+ (handbooks.surfaces.systems/production-ai-engineering/). Start here by
+ naming the evaluated unit, separating development from decision cases,
+ writing pass and stop rules, having domain reviewers check
+@@ -4001,7 +4003,7 @@
+ Security
+ How are identity, authorization, isolation, secrets, source-to-sink policy,
+ vulnerabilities, incidents, and supply chain handled? Which cryptographic updates
+-does the contract cover over the life of the equipment? Who pays if the hardware
++does the contract cover? Which require new hardware? Who pays if the hardware
+ must be replaced?
+ Evidence
+ Which representative, challenge, slice, security, human, reliability, cost, and

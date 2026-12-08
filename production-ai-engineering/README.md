@@ -6,10 +6,10 @@ Production AI Engineering is for software engineers and technical leaders turnin
 
 The book looks at the decisions that matter between a successful demo and a real product: what to build, what to measure, what can go wrong, and how to know when the system is ready.
 
-**Current release:** Version 1.4.5 · December 8, 2026
-<!-- production-pdf-sha256: 8cc682588e538db0b4540fb17c85ee05db22d08e1cfa930140df58656d677597 -->
+**Current release:** Version 1.4.6 · December 8, 2026
+<!-- production-pdf-sha256: b3de1548aa74f72077d5c9979e1788956ea2e6687572f41b4d5c06466a415587 -->
 
-[Read the book (PDF)](./output/pdf/production-ai-engineering-v1.4.5-2026-12-08.pdf)
+[Read the book (PDF)](./output/pdf/production-ai-engineering-v1.4.6-2026-12-08.pdf)
 
 This repository owns only Production AI Engineering: its manuscript, reader, illustrations, automation and approved PDF editions.
 

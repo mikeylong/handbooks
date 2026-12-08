@@ -1,0 +1,211 @@
+--- previous/production-ai-engineering-v1.4.5-2026-12-08.pdf
++++ candidate/light.pdf
+@@ -2,7 +2,7 @@
+ ProductionAIEngineering
+ A Handbook for Building Reliable LLM Systems
+ Michael Long, surfaces.systems
+-December 8, 2026 · Version 1.4.5
++December 8, 2026 · Version 1.4.6
+ --- PDF page 2 ---
+ Engineering the whole system
+ Production AI engineering is a systems discipline. This handbook lays
+@@ -604,18 +604,16 @@
+ --- PDF page 24 ---
+ Quantization: formats, methods, and
+ quality risk
+-AWQ and GPTQ describe quantization methods. Numeric formats are a separate
+-choice. Always spell out the precision tuple: W8A8, W8A16, W4A16, or KV8, for
+-example. INT8 and INT4 leave too much unspecified on their own.
+-Weight storage is approximately parameters × bits / 8 + scales + zero-points
+-+ unquantized modules. W4A16 reduces weight storage, but it does not shrink
+-activations or KV. Calling a model “4-bit” therefore does not imply 4× lower
+-total VRAM. Any latency reduction depends on the actual kernel and hardware.
++AWQ and GPTQ describe quantization methods. Numeric formats are a
++separate choice. Always spell out the precision tuple: W8A8, W8A16, W4A16, or
++KV8, for example. INT8 and INT4 leave too much unspecified on their own.
++Weight storage is approximately parameters × bits / 8 + scales + zero-
++points + unquantized modules. W4A16 reduces weight storage, but it does not
++shrink activations or KV. Calling a model “4-bit” therefore does not imply 4×
++lower total VRAM. Any latency reduction depends on the actual kernel and
++hardware.
+ Primary references: FP8 formats[QUANT-01], SmoothQuant for W8A8[QUANT-02],
+ AWQ[QUANT-03], and GPTQ[QUANT-04].
+-Quality risk generally rises below 4-bit, in smaller models, on harder reasoning
+-slices, with unrepresentative calibration, and when activation or KV outliers
+-are aggressively quantized. The risk pattern is empirical, not guaranteed.
+ CHOICE WHAT IT USUALLY
+ MEANS
+ WHEN IT IS
+@@ -644,8 +642,9 @@
+ exist
+ Model fit and bandwidth-
+ bound decode; native low-
+-activation kernels may also
+-help prefill or high batch
++activation kernels may
++also help prefill or high
++batch
+ Greater quality risk,
+ scale/dequantization
+ overhead, and runtime-
+@@ -674,6 +673,9 @@
+ CHOOSE THE OPTIMIZATION THAT FITS
+ 21
+ --- PDF page 25 ---
++Quality risk generally rises below 4-bit, in smaller models, on harder reasoning
++slices, with unrepresentative calibration, and when activation or KV outliers
++are aggressively quantized. The risk pattern is empirical, not guaranteed.
+ Specific risks include:
+ calibration data does not match production languages, domains, lengths, or
+ modalities;
+@@ -1556,7 +1558,7 @@
+ hosted usage units x
+ provider/model/service-tier rate at
+ event time
+-orallocated self-hosted compute cost
++or allocated self-hosted compute cost
+ RETRIEVAL AND
+ STORAGE embeddings+ vector operations+ allocated storage+ reranking
+ EXTERNAL EXECUTION tool/API calls+ network/egress
+@@ -1566,14 +1568,14 @@
+ when the provider includes it in a parent total.
+ OpenAI added a selectable 12-hour minimum cache lifetime on eligible
+ Responses API routes. Its October 20 changelog lists the write rate as 2.5
+-times the ordinary input rate. Check the exact model, breakpoint, project
++times the ordinary input rate. Check the exact model, breakpoint,
+ PRODUCTION AI ENGINEERING
+ TRACE THE WHOLE USER JOURNEY
+ 54
+ --- PDF page 58 ---
+-data controls and observed reuse interval before pricing the route.
+-Compare the full cost of writes, reads and uncached input over the same
+-traffic window.
++project data controls and observed reuse interval before pricing the
++route. Compare the full cost of writes, reads and uncached input over the
++same traffic window.
+ The dimensions you usually need are feature, workflow, tenant, user
+ journey, route, model, environment, and terminal outcome. Use
+ pseudonymous identifiers where possible.
+@@ -1666,26 +1668,28 @@
+ controls, turning credential age from an inventory field into an
+ enforceable policy.
+ If your vendor changes the algorithm it uses to sign firmware, can the
+-servers you already own verify the next update? Inventory the public-
+-key algorithms you rely on to protect model traffic and stored data and to
+-verify signatures on model artifacts and firmware. Record how long the
+-data must stay confidential and how long each device will remain in
+-service. Name a migration owner for each dependency. Ask each
+-provider what it can update in place, what requires new hardware, and
+-how it tested the transition.
++servers you already own verify the next update? List where you use
++public-key cryptography to establish secure connections for model
++traffic or protect the keys that encrypt stored data. Record which
++algorithms verify signatures on model artifacts and firmware. Note how
++long the data must stay confidential and how long each device will
++remain in service. Name a migration owner for each dependency. Ask
++each provider what it can update in place, what requires new hardware,
++and how it tested the transition.
+ The NSA[SAFE-19] urges owners, operators, and vendors of National
+ Security Systems to accelerate the move to post-quantum cryptography.
+-For other deployments, apply your sector's requirements and assess
+-which dependencies are vulnerable to quantum attacks. Give priority to
+-data that must stay confidential for years and devices you cannot update
++Anthropic and OpenAI[SAFE-20] reported mathematical weaknesses in
++some existing cryptography. They said the weaknesses pose no
+ PRODUCTION AI ENGINEERING
+ BUILD SAFETY INTO THE ARCHITECTURE
+ 59
+ --- PDF page 63 ---
+-in the field. Anthropic and OpenAI[SAFE-20] reported mathematical
+-weaknesses in some existing cryptography. They said the weaknesses
+-pose no immediate threat to the public and do not affect NIST's post-
+-quantum standards.
++immediate threat to the public and do not affect NIST's post-quantum
++standards. For other deployments, apply your sector's requirements and
++assess which dependencies are vulnerable to quantum attacks. Prioritize
++devices you canʼt update in the field and data that must stay confidential
++for years. An attacker could collect encrypted traffic today and decrypt it
++later.
+ Treat agent skills, instruction bundles, and reusable workflow packages
+ as executable supply-chain inputs. Pin the exact source and digest.
+ Review transitive files and scripts, minimize installation and runtime
+@@ -2406,8 +2410,8 @@
+ [TOOL-03] Fielding, Roy, Mark Nottingham, and Julian Reschke. "HTTP
+ Semantics." RFC 9110, June 2022, section 9.2.2, "Idempotent Methods."
+ rfc-editor.org/rfc/rfc9110.html#name-idempotent-methods Cited in Reliable function and tool calling
+-[TOOL-04] Kujanpaa, Kalle, et al. "Compiling Agentic Workflows into Deterministic
+-Tools for Production Reliability." arXiv:2607.08010, 2026.
++[TOOL-04] Kujanpaa, Kalle, et al. "Compiling Agentic Workflows into
++Deterministic Tools for Production Reliability." arXiv:2607.08010, 2026.
+ arxiv.org/abs/2607.08010 Cited in Reliable function and tool calling
+ PRODUCTION AI ENGINEERING
+ NOTES AND SOURCES
+@@ -2525,8 +2529,8 @@
+ NOTES AND SOURCES
+ 82
+ --- PDF page 86 ---
+-[SPEC-01] Leviathan, Yaniv, Matan Kalman, and Yossi Matias. "Fast Inference from
+-Transformers via Speculative Decoding." ICML 2023.
++[SPEC-01] Leviathan, Yaniv, Matan Kalman, and Yossi Matias. "Fast Inference
++from Transformers via Speculative Decoding." ICML 2023.
+ proceedings.mlr.press/v202/leviathan23a.html
+ Cited in Speculative decoding, quantization, and distillation
+ [QUANT-01] Micikevicius, Paulius, et al. "FP8 Formats for Deep Learning."
+@@ -2664,8 +2668,8 @@
+ github.com/open-telemetry/semantic-conventions-genai/commit/5f5ae69e5...
+ Cited in LLM observability as a first-class discipline, Attribute cost to the whole workflow
+ [COST-03] Vellaisamy, Prabhu, Vanessa Lam, Shawn Blanton, and John Paul Shen.
+-"Characterization of Request and Token Energy Costs for LLM Inference
+-Workloads on GPU Platforms." arXiv:2608.28044, 2026.
++"Characterization of Request and Token Energy Costs for LLM
++Inference Workloads on GPU Platforms." arXiv:2608.28044, 2026.
+ arxiv.org/abs/2608.28044 Cited in Attribute cost to the whole workflow
+ PRODUCTION AI ENGINEERING
+ NOTES AND SOURCES
+@@ -3260,36 +3264,20 @@
+ --- PDF page 100 ---
+ VERSION HISTORY
+ Changelog
+-Version 1.4.5 - December 8, 2026
+-Compared with Version 1.4.4, published November 23, 2026.
+-This edition makes 2 reader-facing changes: 1 addition, 1 correction. No
+-guidance was removed.
+-CHG-002 ADDITION 19. SAFETY ENGINEERING AND PERMISSION BOUNDARIES · P. 58
+-Check what it takes to replace an algorithm
++Version 1.4.6 - December 8, 2026
++Compared with Version 1.4.5, published December 8, 2026.
++The checklist separates encryption from signature verification.
++CHG-001 CLARIFICATION
++19. SAFETY ENGINEERING AND PERMISSION BOUNDARIES · P. 58
++Can your hardware support
++a new signature algorithm?
+ WHAT CHANGED
+-Section 19 adds a check for the cryptography protecting model traffic, stored
+-data, signed artifacts, and firmware. Record what each dependency protects,
+-who owns the migration, and what the vendor can update in place.
++Inventory the cryptography that protects model traffic, stored data, model
++artifacts and firmware. Ask which devices your vendor can update in place.
+ WHY
+-Data may need to stay confidential for years. A device that cannot verify a
+-new signature scheme may need to be replaced.
++A device that cannot verify a new signature scheme may need to be replaced.
+ PRIMARY EVIDENCE
+ [SAFE-19] U.S. National Security Agency - NSA Advises Immediate Transition to Post-Quantum
+ Cryptography to Protect National Security Systems (2026-12-02) · [SAFE-20] Anthropic and OpenAI - Joint
+ statement from Anthropic and OpenAI on recent advances in cryptography (2026-12-05)
+-CHG-001 CORRECTION EVIDENCE-REVIEW METADATA
+-December evidence review
+-WHAT CHANGED
+-The review date now covers the December security notices. Only sources
+-reopened for this review carry the new access date.
+ 97
+---- PDF page 101 ---
+-WHY
+-A new review date can make an older citation look freshly checked.
+-PRIMARY EVIDENCE
+-[SAFE-19] U.S. National Security Agency - NSA Advises Immediate Transition to Post-Quantum
+-Cryptography to Protect National Security Systems (2026-12-02) · [SAFE-20] Anthropic and OpenAI - Joint
+-statement from Anthropic and OpenAI on recent advances in cryptography (2026-12-05)
+-PRODUCTION AI ENGINEERING
+-CHANGELOG
+-98

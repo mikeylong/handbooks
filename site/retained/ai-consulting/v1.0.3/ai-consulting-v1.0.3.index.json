@@ -1,0 +1,891 @@
+{
+  "schemaVersion": 1,
+  "book": "ai-consulting",
+  "version": "1.0.3",
+  "sourceReaderSha256": "87f807882bc60ba73cc08a9cc285af3981d7aed70d65fe9edde53306ac96c660",
+  "sha256": "9b2fde44065bbdf31e281ddce360a9241bac90e2a4995f41e2686b8751334372",
+  "sections": [
+    {
+      "title": "How to use this playbook",
+      "anchor": "how-to-use-this-playbook",
+      "level": 2
+    },
+    {
+      "title": "Choose a path",
+      "anchor": "choose-a-path",
+      "level": 2
+    },
+    {
+      "title": "The repeated learning loop",
+      "anchor": "the-repeated-learning-loop",
+      "level": 3
+    },
+    {
+      "title": "What you need",
+      "anchor": "what-you-need",
+      "level": 2
+    },
+    {
+      "title": "The consulting loop at a glance",
+      "anchor": "the-consulting-loop-at-a-glance",
+      "level": 2
+    },
+    {
+      "title": "The recurring case: Harborline",
+      "anchor": "the-recurring-case-harborline",
+      "level": 3
+    },
+    {
+      "title": "Worked example: a bounded support pilot",
+      "anchor": "worked-example-a-bounded-support-pilot",
+      "level": 3
+    },
+    {
+      "title": "Build your decision summary",
+      "anchor": "build-your-decision-summary",
+      "level": 3
+    },
+    {
+      "title": "The consulting packet you will build",
+      "anchor": "the-consulting-packet-you-will-build",
+      "level": 2
+    },
+    {
+      "title": "Five rules for the full guide",
+      "anchor": "five-rules-for-the-full-guide",
+      "level": 3
+    },
+    {
+      "title": "Frame the engagement around a decision",
+      "anchor": "frame-the-engagement-around-a-decision",
+      "level": 2
+    },
+    {
+      "title": "The request is usually not the decision",
+      "anchor": "the-request-is-usually-not-the-decision",
+      "level": 3
+    },
+    {
+      "title": "Write the decision before the workplan",
+      "anchor": "write-the-decision-before-the-workplan",
+      "level": 3
+    },
+    {
+      "title": "A decision brief has six parts",
+      "anchor": "a-decision-brief-has-six-parts",
+      "level": 3
+    },
+    {
+      "title": "Protect engagement integrity",
+      "anchor": "protect-engagement-integrity",
+      "level": 3
+    },
+    {
+      "title": "Exercise: rewrite the Harborline request",
+      "anchor": "exercise-rewrite-the-harborline-request",
+      "level": 3
+    },
+    {
+      "title": "Worksheet 1: engagement decision brief",
+      "anchor": "worksheet-1-engagement-decision-brief",
+      "level": 3
+    },
+    {
+      "title": "See the work as it actually happens",
+      "anchor": "see-the-work-as-it-actually-happens",
+      "level": 2
+    },
+    {
+      "title": "The documented process is one source",
+      "anchor": "the-documented-process-is-one-source",
+      "level": 3
+    },
+    {
+      "title": "Map the unit of work",
+      "anchor": "map-the-unit-of-work",
+      "level": 3
+    },
+    {
+      "title": "Build a baseline that matches the decision",
+      "anchor": "build-a-baseline-that-matches-the-decision",
+      "level": 3
+    },
+    {
+      "title": "Keep facts, interpretations, and proposals separate",
+      "anchor": "keep-facts-interpretations-and-proposals-separate",
+      "level": 3
+    },
+    {
+      "title": "Exercise: find the hidden work",
+      "anchor": "exercise-find-the-hidden-work",
+      "level": 3
+    },
+    {
+      "title": "Worksheet 2: current-state evidence",
+      "anchor": "worksheet-2-current-state-evidence",
+      "level": 3
+    },
+    {
+      "title": "Choose one opportunity worth testing",
+      "anchor": "choose-one-opportunity-worth-testing",
+      "level": 2
+    },
+    {
+      "title": "Start with alternatives, not use cases",
+      "anchor": "start-with-alternatives-not-use-cases",
+      "level": 3
+    },
+    {
+      "title": "Classify the role before scoring the idea",
+      "anchor": "classify-the-role-before-scoring-the-idea",
+      "level": 3
+    },
+    {
+      "title": "Screen each option against evidence",
+      "anchor": "screen-each-option-against-evidence",
+      "level": 3
+    },
+    {
+      "title": "Show the reasoning behind one rating",
+      "anchor": "show-the-reasoning-behind-one-rating",
+      "level": 3
+    },
+    {
+      "title": "Rank Harborline's first opportunities",
+      "anchor": "rank-harborlines-first-opportunities",
+      "level": 3
+    },
+    {
+      "title": "Exercise: challenge the workshop winner",
+      "anchor": "exercise-challenge-the-workshop-winner",
+      "level": 3
+    },
+    {
+      "title": "Worksheet 3: opportunity recommendation",
+      "anchor": "worksheet-3-opportunity-recommendation",
+      "level": 3
+    },
+    {
+      "title": "Define the future workflow and AI boundary",
+      "anchor": "define-the-future-workflow-and-ai-boundary",
+      "level": 2
+    },
+    {
+      "title": "Design the service, not the model call",
+      "anchor": "design-the-service-not-the-model-call",
+      "level": 3
+    },
+    {
+      "title": "Write a behavior and outcome contract",
+      "anchor": "write-a-behavior-and-outcome-contract",
+      "level": 3
+    },
+    {
+      "title": "Make the boundary explicit",
+      "anchor": "make-the-boundary-explicit",
+      "level": 3
+    },
+    {
+      "title": "Define meaningful human control",
+      "anchor": "define-meaningful-human-control",
+      "level": 3
+    },
+    {
+      "title": "Connect behavior to value",
+      "anchor": "connect-behavior-to-value",
+      "level": 3
+    },
+    {
+      "title": "Exercise: draw the hard line",
+      "anchor": "exercise-draw-the-hard-line",
+      "level": 3
+    },
+    {
+      "title": "Worksheet 4: target workflow and boundary",
+      "anchor": "worksheet-4-target-workflow-and-boundary",
+      "level": 3
+    },
+    {
+      "title": "Make ownership, risk, and permissions explicit",
+      "anchor": "make-ownership-risk-and-permissions-explicit",
+      "level": 2
+    },
+    {
+      "title": "Governance is part of delivery",
+      "anchor": "governance-is-part-of-delivery",
+      "level": 3
+    },
+    {
+      "title": "Write risk as a testable chain",
+      "anchor": "write-risk-as-a-testable-chain",
+      "level": 3
+    },
+    {
+      "title": "Map permissions from source to effect",
+      "anchor": "map-permissions-from-source-to-effect",
+      "level": 3
+    },
+    {
+      "title": "Use law as a jurisdictional overlay",
+      "anchor": "use-law-as-a-jurisdictional-overlay",
+      "level": 3
+    },
+    {
+      "title": "Ask vendors for evidence, not assurance",
+      "anchor": "ask-vendors-for-evidence-not-assurance",
+      "level": 3
+    },
+    {
+      "title": "Exercise: assign the decision rights",
+      "anchor": "exercise-assign-the-decision-rights",
+      "level": 3
+    },
+    {
+      "title": "Worksheet 5: risk, permissions, and governance",
+      "anchor": "worksheet-5-risk-permissions-and-governance",
+      "level": 3
+    },
+    {
+      "title": "Design a pilot that can answer a decision",
+      "anchor": "design-a-pilot-that-can-answer-a-decision",
+      "level": 2
+    },
+    {
+      "title": "A pilot exists to reduce named uncertainty",
+      "anchor": "a-pilot-exists-to-reduce-named-uncertainty",
+      "level": 3
+    },
+    {
+      "title": "Write a hypothesis with an exposure boundary",
+      "anchor": "write-a-hypothesis-with-an-exposure-boundary",
+      "level": 3
+    },
+    {
+      "title": "Keep four evidence tracks separate",
+      "anchor": "keep-four-evidence-tracks-separate",
+      "level": 3
+    },
+    {
+      "title": "Choose a comparison that fits the claim",
+      "anchor": "choose-a-comparison-that-fits-the-claim",
+      "level": 3
+    },
+    {
+      "title": "Predeclare the decision rules",
+      "anchor": "predeclare-the-decision-rules",
+      "level": 3
+    },
+    {
+      "title": "Limit exposure deliberately",
+      "anchor": "limit-exposure-deliberately",
+      "level": 3
+    },
+    {
+      "title": "Exercise: reject a weak pilot",
+      "anchor": "exercise-reject-a-weak-pilot",
+      "level": 3
+    },
+    {
+      "title": "Worksheet 6: pilot charter",
+      "anchor": "worksheet-6-pilot-charter",
+      "level": 3
+    },
+    {
+      "title": "Plan delivery around uncertainty",
+      "anchor": "plan-delivery-around-uncertainty",
+      "level": 2
+    },
+    {
+      "title": "The plan should expose what is not yet known",
+      "anchor": "the-plan-should-expose-what-is-not-yet-known",
+      "level": 3
+    },
+    {
+      "title": "Choose build, buy, or partner from the constraint",
+      "anchor": "choose-build-buy-or-partner-from-the-constraint",
+      "level": 3
+    },
+    {
+      "title": "Plan by gates, not phases alone",
+      "anchor": "plan-by-gates-not-phases-alone",
+      "level": 3
+    },
+    {
+      "title": "Keep evidence and risk records connected",
+      "anchor": "keep-evidence-and-risk-records-connected",
+      "level": 3
+    },
+    {
+      "title": "Maintain three ledgers",
+      "anchor": "maintain-three-ledgers",
+      "level": 3
+    },
+    {
+      "title": "Define done at the system boundary",
+      "anchor": "define-done-at-the-system-boundary",
+      "level": 3
+    },
+    {
+      "title": "Exercise: respond to a delivery shortcut",
+      "anchor": "exercise-respond-to-a-delivery-shortcut",
+      "level": 3
+    },
+    {
+      "title": "Worksheet 7: integrated delivery plan",
+      "anchor": "worksheet-7-integrated-delivery-plan",
+      "level": 3
+    },
+    {
+      "title": "Build and verify the whole pilot system",
+      "anchor": "build-and-verify-the-whole-pilot-system",
+      "level": 2
+    },
+    {
+      "title": "The model is one component",
+      "anchor": "the-model-is-one-component",
+      "level": 3
+    },
+    {
+      "title": "Build a verification matrix",
+      "anchor": "build-a-verification-matrix",
+      "level": 3
+    },
+    {
+      "title": "Use different methods for different claims",
+      "anchor": "use-different-methods-for-different-claims",
+      "level": 3
+    },
+    {
+      "title": "Rehearse failure before the pilot",
+      "anchor": "rehearse-failure-before-the-pilot",
+      "level": 3
+    },
+    {
+      "title": "Run an evidence-based readiness review",
+      "anchor": "run-an-evidence-based-readiness-review",
+      "level": 3
+    },
+    {
+      "title": "Exercise: hold the right boundary",
+      "anchor": "exercise-hold-the-right-boundary",
+      "level": 3
+    },
+    {
+      "title": "Worksheet 8: readiness evidence packet",
+      "anchor": "worksheet-8-readiness-evidence-packet",
+      "level": 3
+    },
+    {
+      "title": "Prepare the people who will use and support it",
+      "anchor": "prepare-the-people-who-will-use-and-support-it",
+      "level": 2
+    },
+    {
+      "title": "Adoption starts in the target workflow",
+      "anchor": "adoption-starts-in-the-target-workflow",
+      "level": 3
+    },
+    {
+      "title": "Involve affected people at decision points",
+      "anchor": "involve-affected-people-at-decision-points",
+      "level": 3
+    },
+    {
+      "title": "Build role-specific AI literacy",
+      "anchor": "build-role-specific-ai-literacy",
+      "level": 3
+    },
+    {
+      "title": "Check access to the workflow",
+      "anchor": "check-access-to-the-workflow",
+      "level": 3
+    },
+    {
+      "title": "Design training around work",
+      "anchor": "design-training-around-work",
+      "level": 3
+    },
+    {
+      "title": "Measure adoption without blaming people",
+      "anchor": "measure-adoption-without-blaming-people",
+      "level": 3
+    },
+    {
+      "title": "Exercise: diagnose low use",
+      "anchor": "exercise-diagnose-low-use",
+      "level": 3
+    },
+    {
+      "title": "Worksheet 9: people and adoption plan",
+      "anchor": "worksheet-9-people-and-adoption-plan",
+      "level": 3
+    },
+    {
+      "title": "Run the pilot as a controlled evidence loop",
+      "anchor": "run-the-pilot-as-a-controlled-evidence-loop",
+      "level": 2
+    },
+    {
+      "title": "Make the evidence visible while the pilot runs",
+      "anchor": "make-the-evidence-visible-while-the-pilot-runs",
+      "level": 3
+    },
+    {
+      "title": "Classify the cause before choosing the fix",
+      "anchor": "classify-the-cause-before-choosing-the-fix",
+      "level": 3
+    },
+    {
+      "title": "Control pilot changes",
+      "anchor": "control-pilot-changes",
+      "level": 3
+    },
+    {
+      "title": "Respond to an incident in six moves",
+      "anchor": "respond-to-an-incident-in-six-moves",
+      "level": 3
+    },
+    {
+      "title": "Harborline mid-pilot incident",
+      "anchor": "harborline-mid-pilot-incident",
+      "level": 3
+    },
+    {
+      "title": "Measure the learning system too",
+      "anchor": "measure-the-learning-system-too",
+      "level": 3
+    },
+    {
+      "title": "Exercise: preserve the decision",
+      "anchor": "exercise-preserve-the-decision",
+      "level": 3
+    },
+    {
+      "title": "Worksheet 10: pilot evidence board",
+      "anchor": "worksheet-10-pilot-evidence-board",
+      "level": 3
+    },
+    {
+      "title": "Turn the evidence into the next decision",
+      "anchor": "turn-the-evidence-into-the-next-decision",
+      "level": 2
+    },
+    {
+      "title": "Start with the decision, then read every track",
+      "anchor": "start-with-the-decision-then-read-every-track",
+      "level": 3
+    },
+    {
+      "title": "Use four next-action choices",
+      "anchor": "use-four-next-action-choices",
+      "level": 3
+    },
+    {
+      "title": "Build the economics from observed units",
+      "anchor": "build-the-economics-from-observed-units",
+      "level": 3
+    },
+    {
+      "title": "Harborline decision snapshot",
+      "anchor": "harborline-decision-snapshot",
+      "level": 3
+    },
+    {
+      "title": "Write the claim boundary",
+      "anchor": "write-the-claim-boundary",
+      "level": 3
+    },
+    {
+      "title": "Exercise: refuse the rounded-up claim",
+      "anchor": "exercise-refuse-the-rounded-up-claim",
+      "level": 3
+    },
+    {
+      "title": "Worksheet 11: outcome and decision record",
+      "anchor": "worksheet-11-outcome-and-decision-record",
+      "level": 3
+    },
+    {
+      "title": "Leave the client able to continue",
+      "anchor": "leave-the-client-able-to-continue",
+      "level": 2
+    },
+    {
+      "title": "Handoff is an operating change",
+      "anchor": "handoff-is-an-operating-change",
+      "level": 3
+    },
+    {
+      "title": "Transfer the complete record",
+      "anchor": "transfer-the-complete-record",
+      "level": 3
+    },
+    {
+      "title": "Use acceptance demonstrations",
+      "anchor": "use-acceptance-demonstrations",
+      "level": 3
+    },
+    {
+      "title": "Build the operating cadence",
+      "anchor": "build-the-operating-cadence",
+      "level": 3
+    },
+    {
+      "title": "Plan the first 90 days",
+      "anchor": "plan-the-first-90-days",
+      "level": 3
+    },
+    {
+      "title": "Retirement is part of ownership",
+      "anchor": "retirement-is-part-of-ownership",
+      "level": 3
+    },
+    {
+      "title": "Exercise: refuse a paper handoff",
+      "anchor": "exercise-refuse-a-paper-handoff",
+      "level": 3
+    },
+    {
+      "title": "Worksheet 12: handoff and closeout",
+      "anchor": "worksheet-12-handoff-and-closeout",
+      "level": 3
+    },
+    {
+      "title": "Guided capstone: Harborline decision review",
+      "anchor": "guided-capstone-harborline-decision-review",
+      "level": 2
+    },
+    {
+      "title": "1. Sponsor memo",
+      "anchor": "1-sponsor-memo",
+      "level": 3
+    },
+    {
+      "title": "2. Current-state evidence",
+      "anchor": "2-current-state-evidence",
+      "level": 3
+    },
+    {
+      "title": "3. Opportunity choices",
+      "anchor": "3-opportunity-choices",
+      "level": 3
+    },
+    {
+      "title": "4. Data, architecture, and vendor packet",
+      "anchor": "4-data-architecture-and-vendor-packet",
+      "level": 3
+    },
+    {
+      "title": "5. Proposed six-week pilot",
+      "anchor": "5-proposed-six-week-pilot",
+      "level": 3
+    },
+    {
+      "title": "6. Frozen candidate results",
+      "anchor": "6-frozen-candidate-results",
+      "level": 3
+    },
+    {
+      "title": "Declared gates and missing outcomes",
+      "anchor": "declared-gates-and-missing-outcomes",
+      "level": 3
+    },
+    {
+      "title": "7. Mid-pilot incident and response",
+      "anchor": "7-mid-pilot-incident-and-response",
+      "level": 3
+    },
+    {
+      "title": "8. Ownership and capability",
+      "anchor": "8-ownership-and-capability",
+      "level": 3
+    },
+    {
+      "title": "9. Reproduce the monthly economics",
+      "anchor": "9-reproduce-the-monthly-economics",
+      "level": 3
+    },
+    {
+      "title": "Capstone tasks",
+      "anchor": "capstone-tasks",
+      "level": 3
+    },
+    {
+      "title": "Guided capstone decision worksheet",
+      "anchor": "guided-capstone-decision-worksheet",
+      "level": 3
+    },
+    {
+      "title": "Guided capstone answer key",
+      "anchor": "guided-capstone-answer-key",
+      "level": 2
+    },
+    {
+      "title": "1. Reframe the decision",
+      "anchor": "1-reframe-the-decision",
+      "level": 3
+    },
+    {
+      "title": "2. Read the evidence by track",
+      "anchor": "2-read-the-evidence-by-track",
+      "level": 3
+    },
+    {
+      "title": "3. Make the bounded recommendation",
+      "anchor": "3-make-the-bounded-recommendation",
+      "level": 3
+    },
+    {
+      "title": "4. Keep excluded actions blocked",
+      "anchor": "4-keep-excluded-actions-blocked",
+      "level": 3
+    },
+    {
+      "title": "5. Define the next gate",
+      "anchor": "5-define-the-next-gate",
+      "level": 3
+    },
+    {
+      "title": "Handoff plan for the current boundary",
+      "anchor": "handoff-plan-for-the-current-boundary",
+      "level": 3
+    },
+    {
+      "title": "6. State the non-claims",
+      "anchor": "6-state-the-non-claims",
+      "level": 3
+    },
+    {
+      "title": "Guided capstone self-assessment",
+      "anchor": "guided-capstone-self-assessment",
+      "level": 2
+    },
+    {
+      "title": "Automatic non-passing misconceptions",
+      "anchor": "automatic-non-passing-misconceptions",
+      "level": 3
+    },
+    {
+      "title": "Appendix A: consulting lifecycle",
+      "anchor": "appendix-a-consulting-lifecycle",
+      "level": 2
+    },
+    {
+      "title": "Appendix B: discovery interview and observation guide",
+      "anchor": "appendix-b-discovery-interview-and-observation-guide",
+      "level": 2
+    },
+    {
+      "title": "Sponsor and decision owner",
+      "anchor": "sponsor-and-decision-owner",
+      "level": 3
+    },
+    {
+      "title": "People who perform and receive the work",
+      "anchor": "people-who-perform-and-receive-the-work",
+      "level": 3
+    },
+    {
+      "title": "Observation prompts",
+      "anchor": "observation-prompts",
+      "level": 3
+    },
+    {
+      "title": "Appendix C: assist, recommend, decide, and act",
+      "anchor": "appendix-c-assist-recommend-decide-and-act",
+      "level": 2
+    },
+    {
+      "title": "Appendix D: measurement and economics cheat sheet",
+      "anchor": "appendix-d-measurement-and-economics-cheat-sheet",
+      "level": 2
+    },
+    {
+      "title": "Appendix E: governance and vendor question bank",
+      "anchor": "appendix-e-governance-and-vendor-question-bank",
+      "level": 2
+    },
+    {
+      "title": "Appendix F: plain-language glossary",
+      "anchor": "appendix-f-plain-language-glossary",
+      "level": 2
+    },
+    {
+      "title": "Appendix G: worksheet index",
+      "anchor": "appendix-g-worksheet-index",
+      "level": 2
+    },
+    {
+      "title": "Further reading and source notes",
+      "anchor": "further-reading-and-source-notes",
+      "level": 2
+    },
+    {
+      "title": "[C1] NIST. Artificial Intelligence Risk Management Framework (AI RMF 1.0), January 26, 2023. Voluntary framework. https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10",
+      "anchor": "c1-nist-artificial-intelligence-risk-management-framework-ai-rmf-10-january-26-2023-voluntary-framework-httpswwwnistgovpublicationsartificial-intelligence-risk-management-framework-ai-rmf-10",
+      "level": 4
+    },
+    {
+      "title": "[C2] NIST AI 600-1. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, July 26, 2024. https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+      "anchor": "c2-nist-ai-600-1-artificial-intelligence-risk-management-framework-generative-artificial-intelligence-profile-july-26-2024-httpswwwnistgovpublicationsartificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+      "level": 4
+    },
+    {
+      "title": "[C3] NIST. AI RMF Playbook, complete version 2023. Suggested actions rather than a mandatory checklist. https://airc.nist.gov/airmf-resources/playbook/",
+      "anchor": "c3-nist-ai-rmf-playbook-complete-version-2023-suggested-actions-rather-than-a-mandatory-checklist-httpsaircnistgovairmf-resourcesplaybook",
+      "level": 4
+    },
+    {
+      "title": "[C4] ISO. ISO/IEC 42001:2023 AI management systems, free official summary. https://www.iso.org/standard/42001",
+      "anchor": "c4-iso-isoiec-420012023-ai-management-systems-free-official-summary-httpswwwisoorgstandard42001",
+      "level": 4
+    },
+    {
+      "title": "[C5] OECD. Recommendation of the Council on Artificial Intelligence, adopted 2019 and amended 2024. https://www.oecd.org/en/topics/ai-principles.html",
+      "anchor": "c5-oecd-recommendation-of-the-council-on-artificial-intelligence-adopted-2019-and-amended-2024-httpswwwoecdorgentopicsai-principleshtml",
+      "level": 4
+    },
+    {
+      "title": "[C6] European Union. Regulation (EU) 2024/1689, the Artificial Intelligence Act. https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=en",
+      "anchor": "c6-european-union-regulation-eu-20241689-the-artificial-intelligence-act-httpseur-lexeuropaeuelireg20241689ojlocaleen",
+      "level": 4
+    },
+    {
+      "title": "[C7] European Union. AI Omnibus Regulation, July 2026. Consult the final legal text alongside the Commission timeline in C8. https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32026R1744",
+      "anchor": "c7-european-union-ai-omnibus-regulation-july-2026-consult-the-final-legal-text-alongside-the-commission-timeline-in-c8-httpseur-lexeuropaeulegal-contentenalluricelex3a32026r1744",
+      "level": 4
+    },
+    {
+      "title": "[C8] European Commission. AI Act implementation timeline, accessed October 1, 2026. https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "anchor": "c8-european-commission-ai-act-implementation-timeline-accessed-october-1-2026-httpsdigital-strategyeceuropaeuenpoliciesregulatory-framework-ai",
+      "level": 4
+    },
+    {
+      "title": "[C9] European Commission. AI literacy questions and answers. Further reading; page body unavailable at the October 1, 2026 check. https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers",
+      "anchor": "c9-european-commission-ai-literacy-questions-and-answers-further-reading-page-body-unavailable-at-the-october-1-2026-check-httpsdigital-strategyeceuropaeuenfaqsai-literacy-questions-answers",
+      "level": 4
+    },
+    {
+      "title": "[C10] European Union. Regulation (EU) 2016/679, General Data Protection Regulation. https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "anchor": "c10-european-union-regulation-eu-2016679-general-data-protection-regulation-httpseur-lexeuropaeuelireg2016679oj",
+      "level": 4
+    },
+    {
+      "title": "[C11] European Data Protection Board. Opinion 28/2024 on AI models and personal data. https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-282024-on-certain-data-protection-aspects-related-to_en",
+      "anchor": "c11-european-data-protection-board-opinion-282024-on-ai-models-and-personal-data-httpswwwedpbeuropaeudocumentsopinion-of-the-board-art-64opinion-282024-on-certain-data-protection-aspects-related-to_en",
+      "level": 4
+    },
+    {
+      "title": "[C12] NIST. Cybersecurity Framework 2.0, 2024. https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20",
+      "anchor": "c12-nist-cybersecurity-framework-20-2024-httpswwwnistgovpublicationsnist-cybersecurity-framework-csf-20",
+      "level": 4
+    },
+    {
+      "title": "[C13] NIST SP 800-218A. Secure Software Development Practices for Generative AI, 2024. https://csrc.nist.gov/pubs/sp/800/218/a/final",
+      "anchor": "c13-nist-sp-800-218a-secure-software-development-practices-for-generative-ai-2024-httpscsrcnistgovpubssp800218afinal",
+      "level": 4
+    },
+    {
+      "title": "[C14] CISA and UK NCSC. Guidelines for Secure AI System Development, 2023. https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development",
+      "anchor": "c14-cisa-and-uk-ncsc-guidelines-for-secure-ai-system-development-2023-httpswwwncscgovukcollectionguidelines-secure-ai-system-development",
+      "level": 4
+    },
+    {
+      "title": "[C15] OWASP. Top 10 for LLM Applications 2025, released November 2024. https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/",
+      "anchor": "c15-owasp-top-10-for-llm-applications-2025-released-november-2024-httpsgenaiowasporgresourceowasp-top-10-for-llm-applications-2025",
+      "level": 4
+    },
+    {
+      "title": "[C16] UK Government. Artificial Intelligence Playbook for the UK Government, 2025. https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+      "anchor": "c16-uk-government-artificial-intelligence-playbook-for-the-uk-government-2025-httpswwwgovukgovernmentpublicationsai-playbook-for-the-uk-governmentartificial-intelligence-playbook-for-the-uk-government-html",
+      "level": 4
+    },
+    {
+      "title": "[C17] UK Government. Guidance for evaluating the impact of AI tools, 2025. https://www.gov.uk/government/news/new-guidance-for-evaluating-the-impact-of-ai-tools",
+      "anchor": "c17-uk-government-guidance-for-evaluating-the-impact-of-ai-tools-2025-httpswwwgovukgovernmentnewsnew-guidance-for-evaluating-the-impact-of-ai-tools",
+      "level": 4
+    },
+    {
+      "title": "[C18] U.S. Government Accountability Office. AI Accountability Framework, 2021. https://www.gao.gov/products/gao-21-519sp",
+      "anchor": "c18-us-government-accountability-office-ai-accountability-framework-2021-httpswwwgaogovproductsgao-21-519sp",
+      "level": 4
+    },
+    {
+      "title": "[C19] OECD. The Adoption of Artificial Intelligence in Firms, 2025. https://www.oecd.org/en/publications/the-adoption-of-artificial-intelligence-in-firms_f9ef33c3-en/full-report.html",
+      "anchor": "c19-oecd-the-adoption-of-artificial-intelligence-in-firms-2025-httpswwwoecdorgenpublicationsthe-adoption-of-artificial-intelligence-in-firms_f9ef33c3-enfull-reporthtml",
+      "level": 4
+    },
+    {
+      "title": "[C20] European Commission. Updated EU AI Model Contractual Clauses, March 5, 2025. Adapt these examples to the current law and contract; they are not a compliance certificate. https://public-buyers-community.ec.europa.eu/communities/procurement-ai/resources/updated-eu-ai-model-contractual-clauses",
+      "anchor": "c20-european-commission-updated-eu-ai-model-contractual-clauses-march-5-2025-adapt-these-examples-to-the-current-law-and-contract-they-are-not-a-compliance-certificate-httpspublic-buyers-communityeceuropaeucommunitiesprocurement-airesourcesupdated-eu-ai-model-contractual-clauses",
+      "level": 4
+    },
+    {
+      "title": "[C21] NIST SP 1326. Cybersecurity Supply Chain Risk Management: Due Diligence Assessment Quick-Start Guide, July 2026. https://csrc.nist.gov/pubs/sp/1326/final",
+      "anchor": "c21-nist-sp-1326-cybersecurity-supply-chain-risk-management-due-diligence-assessment-quick-start-guide-july-2026-httpscsrcnistgovpubssp1326final",
+      "level": 4
+    },
+    {
+      "title": "[C22] UK Government. Guidelines for AI Procurement, 2020. https://www.gov.uk/government/publications/guidelines-for-ai-procurement/guidelines-for-ai-procurement",
+      "anchor": "c22-uk-government-guidelines-for-ai-procurement-2020-httpswwwgovukgovernmentpublicationsguidelines-for-ai-procurementguidelines-for-ai-procurement",
+      "level": 4
+    },
+    {
+      "title": "[C23] OpenAI. Evaluation best practices, living documentation accessed October 1, 2026. https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "anchor": "c23-openai-evaluation-best-practices-living-documentation-accessed-october-1-2026-httpsdevelopersopenaicomapidocsguidesevaluation-best-practices",
+      "level": 4
+    },
+    {
+      "title": "[C24] U.S. Department of Labor. Artificial Intelligence Literacy Framework, 2026. Further reading; source body unavailable at this edition check. https://www.dol.gov/agencies/eta/advisories/ten-07-25",
+      "anchor": "c24-us-department-of-labor-artificial-intelligence-literacy-framework-2026-further-reading-source-body-unavailable-at-this-edition-check-httpswwwdolgovagenciesetaadvisoriesten-07-25",
+      "level": 4
+    },
+    {
+      "title": "[C25] Government of Canada. Algorithmic Impact Assessment tool, current page accessed October 1, 2026. https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making/algorithmic-impact-assessment.html",
+      "anchor": "c25-government-of-canada-algorithmic-impact-assessment-tool-current-page-accessed-october-1-2026-httpswwwcanadacaengovernmentsystemdigital-governmentdigital-government-innovationsresponsible-use-aiautomated-decision-makingalgorithmic-impact-assessmenthtml",
+      "level": 4
+    },
+    {
+      "title": "[C26] U.S. Department of Labor. Artificial Intelligence and Worker Well-being: Principles for Developers and Employers, 2024. Further reading; source body unavailable at this edition check. https://www.dol.gov/newsroom/releases/osec/osec20240516",
+      "anchor": "c26-us-department-of-labor-artificial-intelligence-and-worker-well-being-principles-for-developers-and-employers-2024-further-reading-source-body-unavailable-at-this-edition-check-httpswwwdolgovnewsroomreleasesosecosec20240516",
+      "level": 4
+    },
+    {
+      "title": "[C27] OECD. OECD Due Diligence Guidance for Responsible AI, February 19, 2026. https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-responsible-ai_41671712-en.html",
+      "anchor": "c27-oecd-oecd-due-diligence-guidance-for-responsible-ai-february-19-2026-httpswwwoecdorgenpublicationsoecd-due-diligence-guidance-for-responsible-ai_41671712-enhtml",
+      "level": 4
+    },
+    {
+      "title": "[C28] W3C. Web Content Accessibility Guidelines (WCAG) 2.2. Testable web criteria; evaluate the actual workflow. https://www.w3.org/TR/WCAG22/",
+      "anchor": "c28-w3c-web-content-accessibility-guidelines-wcag-22-testable-web-criteria-evaluate-the-actual-workflow-httpswwww3orgtrwcag22",
+      "level": 4
+    },
+    {
+      "title": "[C29] European Commission. The enforcement framework of the AI Act. Updated December 2, 2026. https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
+      "anchor": "c29-european-commission-the-enforcement-framework-of-the-ai-act-updated-december-2-2026-httpsdigital-strategyeceuropaeuenpoliciesenforcement-ai-act",
+      "level": 4
+    },
+    {
+      "title": "[C30] European Commission. Guidelines for providers and deployers of AI high-risk systems. Updated December 1, 2026. Draft, non-binding guidance. https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-high-risk-systems",
+      "anchor": "c30-european-commission-guidelines-for-providers-and-deployers-of-ai-high-risk-systems-updated-december-1-2026-draft-non-binding-guidance-httpsdigital-strategyeceuropaeuenpoliciesguidelines-ai-high-risk-systems",
+      "level": 4
+    },
+    {
+      "title": "[C31] U.S. National Security Agency. NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems. December 2, 2026. https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "anchor": "c31-us-national-security-agency-nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-national-security-systems-december-2-2026-httpswwwnsagovpress-roompress-releases-statementspress-release-viewarticle4662430nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
+      "level": 4
+    },
+    {
+      "title": "[C32] Anthropic and OpenAI. Joint statement on recent advances in cryptography. December 5, 2026. https://www.anthropic.com/news/joint-statement-cryptography",
+      "anchor": "c32-anthropic-and-openai-joint-statement-on-recent-advances-in-cryptography-december-5-2026-httpswwwanthropiccomnewsjoint-statement-cryptography",
+      "level": 4
+    },
+    {
+      "title": "Changelog",
+      "anchor": "changelog",
+      "level": 2
+    }
+  ],
+  "prompts": 0,
+  "figures": []
+}

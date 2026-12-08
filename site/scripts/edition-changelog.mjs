@@ -18,7 +18,8 @@ export async function editionChangelog(source, edition, record) {
     return `<li><p class="edition-change-label">${escape(item.classificationLabel || item.classification)} · ${escape(item.section)}</p><h2>${escape(item.title)}</h2><p>${escape(item.whatChanged)}</p><p>${escape(item.why)}</p>${item.sources?.length ? `<p class="edition-change-sources">Sources: ${item.sources.map(s => {
       const url = new URL(s.url);
       if (!['https:','http:'].includes(url.protocol)) throw Error('Invalid changelog source URL');
-      return `<a href="${escape(s.url)}" target="_blank" rel="noopener noreferrer">${escape(s.authority)}: ${escape(s.title)}</a>`;
+      const label = s.label?.trim() || `${s.authority}: ${s.title}`;
+      return `<a href="${escape(s.url)}" target="_blank" rel="noopener noreferrer">${escape(label)}</a>`;
     }).join(' · ')}</p>` : ''}</li>`;
   }).join('')}</ol>`;
 }

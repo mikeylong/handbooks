@@ -1,157 +1,178 @@
 {
   "id": "production-ai-engineering",
   "title": "Production AI Engineering",
-  "version": "1.4.5",
+  "version": "1.4.6",
   "date": "2026-12-08",
-  "pdf": "output/pdf/production-ai-engineering-v1.4.5-2026-12-08.pdf",
-  "sha256": "8cc682588e538db0b4540fb17c85ee05db22d08e1cfa930140df58656d677597",
-  "pages": 101,
+  "pdf": "output/pdf/production-ai-engineering-v1.4.6-2026-12-08.pdf",
+  "sha256": "b3de1548aa74f72077d5c9979e1788956ea2e6687572f41b4d5c06466a415587",
+  "pages": 100,
   "approvalStatus": "approved",
   "publicationApproved": true,
-  "previous_public_edition": "1.4.4",
+  "previous_public_edition": "1.4.5",
   "comparison_basis": "approved public edition",
   "baseline": {
     "title": "Production AI Engineering",
-    "version": "1.4.4",
-    "date": "2026-11-23",
-    "pdf": "output/pdf/production-ai-engineering-v1.4.4-2026-11-23.pdf",
-    "sha256": "663e99e0c12130808da297cd28a1d757e3fedbb0b12e58eaa115dd3c1d86d1f4",
-    "pages": 100,
+    "version": "1.4.5",
+    "date": "2026-12-08",
+    "pdf": "output/pdf/production-ai-engineering-v1.4.5-2026-12-08.pdf",
+    "sha256": "8cc682588e538db0b4540fb17c85ee05db22d08e1cfa930140df58656d677597",
+    "pages": 101,
     "manifest": {
-      "path": "baselines/v1.4.4/weekly-review/release-manifest.json",
-      "sha256": "46f3ed4903b2571fda5167a9e303e471533b58092e6a5f0c925866e836121a8c"
+      "path": "baselines/v1.4.5/weekly-review/release-manifest.json",
+      "sha256": "e0c9155608b56d7d3da1372f3c7d7c5e3553cad062a5696af7a289d14373b4aa",
+      "bytes": 6174
     },
-    "originalPdfPath": "output/pdf/production-ai-engineering-v1.4.4-2026-11-23.pdf"
+    "originalPdfPath": "output/pdf/production-ai-engineering-v1.4.5-2026-12-08.pdf"
   },
-  "candidate_validation": "qa/v1.4.5/weekly-review/lightValidation.json",
+  "candidate_validation": "qa/v1.4.6/weekly-review/lightValidation.json",
   "candidateEvidence": {
     "lightValidation": {
-      "path": "qa/v1.4.5/weekly-review/lightValidation.json",
-      "sha256": "c26b8c7eed18353e62842fed57b08d9b384c037707fb2411eb5da2499a113c73",
-      "bytes": 871
-    },
-    "darkValidation": {
-      "path": "qa/v1.4.5/weekly-review/darkValidation.json",
-      "sha256": "aee00ffafc40ec3e0a317fe230c9855457a6a993634e77ed0e1e41c701282229",
-      "bytes": 869
-    },
-    "changelogDecision": {
-      "path": "qa/v1.4.5/weekly-review/changelogDecision.json",
-      "sha256": "35047a2b3e00a0c9c8b5bd2bf172526f0c833f530f9a0930940c261469075cd1",
-      "bytes": 671
-    },
-    "editionDiff": {
-      "path": "qa/v1.4.5/weekly-review/editionDiff.json",
-      "sha256": "382d2ac48bf241dd91aae4b46a0493027b031caff82da87804d1e07f6651f950",
-      "bytes": 2537
-    },
-    "productionChangelog": {
-      "path": "qa/v1.4.5/weekly-review/productionChangelog.json",
-      "sha256": "96924ad2cda1f0c5922aae9dac2fac6f877fe7a7e02c458816fd83b1594338be",
-      "bytes": 3160
-    },
-    "lightValidationValidator": {
-      "path": "qa/v1.4.5/weekly-review/lightValidationValidator.py",
-      "sha256": "0029aeacef44216d6340cc582e320ce4a80c9dc2b71d34ebe50a6136fd9d654a",
-      "bytes": 35922
+      "path": "qa/v1.4.6/weekly-review/lightValidation.json",
+      "sha256": "3b858ac4d31d75cc93dee1148947bed5bcf584d20139f0732a92e9b914a93964",
+      "bytes": 7668
     },
     "lightValidationLog": {
-      "path": "qa/v1.4.5/weekly-review/lightValidationLog.log",
-      "sha256": "e73755870255be64dae377297643a8e4c326adc62d0706e2c770a41ea33297ac",
+      "path": "qa/v1.4.6/weekly-review/lightValidationLog.log",
+      "sha256": "81170ec119ca793732ff2b737ec75b703d2455d359a83a5464e5f0ae40d4337e",
       "bytes": 214
     },
-    "darkValidationValidator": {
-      "path": "qa/v1.4.5/weekly-review/darkValidationValidator.py",
+    "darkValidation": {
+      "path": "qa/v1.4.6/weekly-review/darkValidation.json",
+      "sha256": "4a6e957bad192f88235c9a9e4dc793e1f938a3c81f9d8668ebfb62ce40479983",
+      "bytes": 7667
+    },
+    "darkValidationLog": {
+      "path": "qa/v1.4.6/weekly-review/darkValidationLog.log",
+      "sha256": "81170ec119ca793732ff2b737ec75b703d2455d359a83a5464e5f0ae40d4337e",
+      "bytes": 214
+    },
+    "productionValidator": {
+      "path": "handbook/validate-pdf.py",
       "sha256": "0029aeacef44216d6340cc582e320ce4a80c9dc2b71d34ebe50a6136fd9d654a",
       "bytes": 35922
     },
-    "darkValidationLog": {
-      "path": "qa/v1.4.5/weekly-review/darkValidationLog.log",
-      "sha256": "e73755870255be64dae377297643a8e4c326adc62d0706e2c770a41ea33297ac",
-      "bytes": 214
+    "changelogDecision": {
+      "path": "qa/v1.4.6/weekly-review/changelogDecision.json",
+      "sha256": "c999b50fb2fb2291621f64824831bb52af2670d4b491726fe50c1b715833ad72",
+      "bytes": 1162
     },
-    "editionDiffPdfTextPatch": {
-      "path": "qa/v1.4.5/weekly-review/exact-pdf-text.patch",
-      "sha256": "a4ec0ddcb39003ba0e5c0d301e93887209154a529d663a3221713be1dcbdbd29",
-      "bytes": 29196
+    "displayDecision": {
+      "path": "qa/v1.4.6/weekly-review/display-decision.json",
+      "sha256": "16fefc455bdc3e5bb0dbb77038cd6c65da76e3d0d67f74441f5b93afe733a911",
+      "bytes": 1359
     },
-    "editionDiffReaderFacingContentPatch": {
-      "path": "qa/v1.4.5/weekly-review/reader-facing-content.patch",
-      "sha256": "0f97e2deb3f22d466276ad1a972a1201da57acd68a781954cd09a47b00b5da12",
-      "bytes": 17938
+    "editionDiff": {
+      "path": "qa/v1.4.6/weekly-review/editionDiff.json",
+      "sha256": "756b3efd3940a99bc6d5982cde0950e42d594f8eec19f986f000629dd230e131",
+      "bytes": 2527
     },
-    "editionDiffSourcePatch": {
-      "path": "qa/v1.4.5/weekly-review/exact-source.patch",
-      "sha256": "7b80a36a5d558d21f7d19dcaf6175337784b2b415c2d572e9213cf4c9ca91381",
-      "bytes": 3206
+    "productionChangelog": {
+      "path": "qa/v1.4.6/weekly-review/productionChangelog.json",
+      "sha256": "55290ac33b7a1c8bf5f7c2fbfed903ab5479b77ab86e93368617a30fbff73385",
+      "bytes": 1850
+    },
+    "changes": {
+      "path": "qa/v1.4.6/weekly-review/changes.json",
+      "sha256": "d2415f33d06edee30ba546a8c77a214c6456e9f0a12878fbe763b692d7f06c6d",
+      "bytes": 817
     },
     "parity": {
-      "path": "qa/v1.4.5/weekly-review/parity.json",
-      "sha256": "a977ab27a6dfd0ad3cf437f36cdc20fe702cb95e42c6fcbd021a94fe2dca006c"
+      "path": "qa/v1.4.6/weekly-review/parity.json",
+      "sha256": "887b9e030e6ba3a45efd4bbeee45cb2e7552a0751f7495d2e8f2542420534b22",
+      "bytes": 311
     },
     "appearanceAudit": {
-      "path": "qa/v1.4.5/weekly-review/appearance.json",
-      "sha256": "df5dc53d37e269d0d99190505849c676ed32b8319ba2bf5dc38a9ba85901e69a",
-      "bytes": 2317757
+      "path": "qa/v1.4.6/weekly-review/appearance.json",
+      "sha256": "7cfda77097d0537a646e78e8d2ae3298547d4b6468a312146ae046d38f753199",
+      "bytes": 2307533
+    },
+    "printRuntime": {
+      "path": "qa/v1.4.6/weekly-review/print-runtime.json",
+      "sha256": "26c4baabe0287c63df25a95d200f809a2dc80382ed53a6925298c0fc6cbfa6be",
+      "bytes": 2090
+    },
+    "editionDiffPdfTextPatch": {
+      "path": "qa/v1.4.6/weekly-review/exact-pdf-text.patch",
+      "sha256": "d1e3bcfab322dccb5cf06712867d06a0db442484fc0902c13476173086d34a1f",
+      "bytes": 10487
+    },
+    "editionDiffReaderFacingContentPatch": {
+      "path": "qa/v1.4.6/weekly-review/reader-facing-content.patch",
+      "sha256": "f59ee9263c7483ff3415f9b64950f7fa97d0906b9de0fb7dd71aeab3c77e6f64",
+      "bytes": 8261
+    },
+    "editionDiffSourcePatch": {
+      "path": "qa/v1.4.6/weekly-review/exact-source.patch",
+      "sha256": "4cba977f094aff8fe696cff80553b5596639d6a6b929bd554370b05f2b03774f",
+      "bytes": 4026
     }
   },
   "evidenceMode": "production",
   "pageMaps": {
     "light": {
-      "path": "qa/v1.4.5/weekly-review/light-page-map.json",
-      "sha256": "b8c970c10c51788bdb6d8bb9ed3ce5849eb379e5d59b5e9ef5882ebc6b39ffb3"
+      "path": "qa/v1.4.6/weekly-review/light-page-map.json",
+      "sha256": "4a23047f97a364fb9bb3b5a13b6658ad5e59558db4092cd1f5399e6b2326ef6d",
+      "bytes": 53728
     },
     "dark": {
-      "path": "qa/v1.4.5/weekly-review/dark-page-map.json",
-      "sha256": "bb21b1bb4539621e4455a786ac94ec8d5176ab9601583182c1c027c43a2381e9"
+      "path": "qa/v1.4.6/weekly-review/dark-page-map.json",
+      "sha256": "5e1c87455bc14ec54c6f8ac305df229b8b60ead774c9402772c00453161da5a5",
+      "bytes": 53731
     }
   },
   "classifiedChangeIds": [
-    "CHG-002",
     "CHG-001"
   ],
   "readerFacingContentChanged": true,
   "changelog": {
     "weeklyDecision": {
-      "path": "qa/v1.4.5/weekly-review/changelogDecision.json",
-      "sha256": "35047a2b3e00a0c9c8b5bd2bf172526f0c833f530f9a0930940c261469075cd1",
-      "bytes": 671
+      "path": "qa/v1.4.6/weekly-review/changelogDecision.json",
+      "sha256": "c999b50fb2fb2291621f64824831bb52af2670d4b491726fe50c1b715833ad72",
+      "bytes": 1162
     },
     "pdfDecision": {
-      "path": "qa/v1.4.5/weekly-review/productionChangelog.json",
-      "sha256": "96924ad2cda1f0c5922aae9dac2fac6f877fe7a7e02c458816fd83b1594338be",
-      "bytes": 3160
+      "path": "qa/v1.4.6/weekly-review/productionChangelog.json",
+      "sha256": "55290ac33b7a1c8bf5f7c2fbfed903ab5479b77ab86e93368617a30fbff73385",
+      "bytes": 1850
     },
     "retainedHistoricalChangelog": false
   },
   "appearances": {
     "light": {
-      "pdf": "output/pdf/production-ai-engineering-v1.4.5-2026-12-08.pdf",
-      "sha256": "8cc682588e538db0b4540fb17c85ee05db22d08e1cfa930140df58656d677597",
-      "pages": 101
+      "pdf": "output/pdf/production-ai-engineering-v1.4.6-2026-12-08.pdf",
+      "sha256": "b3de1548aa74f72077d5c9979e1788956ea2e6687572f41b4d5c06466a415587",
+      "pages": 100
     },
     "dark": {
-      "pdf": "output/pdf/production-ai-engineering-v1.4.5-2026-12-08-late-night-r1.pdf",
-      "sha256": "6beef3884da4449308d2c3823afbbaf23eb136316fd40d231ad8357bfc59cd26",
-      "pages": 101
+      "pdf": "output/pdf/production-ai-engineering-v1.4.6-2026-12-08-late-night-r1.pdf",
+      "sha256": "dd2201ed260015e66c4896039eb80cf3557628b785112a8cae87c0936d448665",
+      "pages": 100
     }
   },
   "retainedProvenance": {
     "status": "historical_only_not_reverified",
-    "sourceEdition": "1.4.4",
-    "manifest": "baselines/v1.4.4/weekly-review/release-manifest.json"
+    "sourceEdition": "1.4.5",
+    "manifest": "baselines/v1.4.5/weekly-review/release-manifest.json"
   },
   "publicationApproval": {
     "kind": "explicit-user-release",
-    "command": "list what changed, make sure the sites are published and there are no visual regressions use another session to critique the prose to make sure it reads well for a person",
+    "command": "Apply the seven prose improvements and clean up the repetitive changelog copy, then republish both handbooks and check for visual regressions.",
     "date": "2026-12-08",
-    "version": "1.4.5",
-    "daytimeSha256": "8cc682588e538db0b4540fb17c85ee05db22d08e1cfa930140df58656d677597"
+    "version": "1.4.6",
+    "daytimeSha256": "b3de1548aa74f72077d5c9979e1788956ea2e6687572f41b4d5c06466a415587"
   },
   "releaseValidationKind": "weekly-exact-artifact",
   "generationToolkitArchive": {
-    "collectionPath": "releases/2026-12-08/production-reader.zip",
-    "sha256": "8c19257dbb50520684b27a485eb24e547d5f261023834b8d27fa28aeaf25bbf7",
-    "purpose": "Frozen generation toolkit used for the exact review artifacts."
+    "collectionPath": "releases/2026-12-08/prose-toolkit.zip",
+    "sha256": "c4ec7a0058fec8d9b03f62cce01948e59eba2d9dcb50a8eebd0904b22e872a3a",
+    "purpose": "Shared toolkit for the December 8 prose patches."
+  },
+  "editorialReview": {
+    "cycleId": "a3c67b45-006e-4d5e-ab6a-3a4b0f4f99ee",
+    "cutoff": "2026-12-07T09:00:00-08:00",
+    "ledgerSha256": "fb21bbc87d5b6a8939fc8aa2944b2a96aa00969814472fc6bc2af5420d2d4ef3",
+    "researchLedgerSha256": "45c5d36bcc626a0bee013bb1c7d585ce75ab41415d033f4ce45ea56ae19ff0cb",
+    "critiqueSha256": "f83052f1a6646bce9c2c8ce2c1be0619cc21496b99a8347563c35a14f58db732",
+    "scope": "Clarify traffic encryption, signature verification, migration priorities and changelog"
   }
 }

@@ -1,0 +1,138 @@
+{
+  "id": "ai-consulting",
+  "title": "AI Consulting Playbook",
+  "version": "1.0.3",
+  "date": "2026-12-07",
+  "pdf": "output/pdf/ai-consulting-v1.0.3-2026-12-07-daytime-r1.pdf",
+  "sha256": "bec3b733bb2712f5beae1b53f52b9af1ae997aeb6d3982736aa8dbbd4f451426",
+  "pages": 145,
+  "approvalStatus": "approved",
+  "publicationApproved": true,
+  "previous_public_edition": "1.0.2",
+  "comparison_basis": "approved public edition",
+  "baseline": {
+    "title": "AI Consulting Playbook",
+    "version": "1.0.2",
+    "date": "2026-11-08",
+    "pdf": "output/pdf/ai-consulting-v1.0.2-2026-11-08-daytime-r1.pdf",
+    "sha256": "cd1c8e8b7704a4f6497027454f858247fdc98bfc7356ca5833630135048f59d4",
+    "pages": 141,
+    "manifest": {
+      "path": "baselines/v1.0.2/weekly-review/release-manifest.json",
+      "sha256": "fd321c3ea03cf3ecc310692ac42a4cbc51868612f3fcb94c8cf787913559d6e2"
+    },
+    "originalPdfPath": "output/pdf/ai-consulting-v1.0.2-2026-11-08-daytime-r1.pdf"
+  },
+  "candidate_validation": "qa/v1.0.3/weekly-review/lightValidation.json",
+  "candidateEvidence": {
+    "lightValidation": {
+      "path": "qa/v1.0.3/weekly-review/lightValidation.json",
+      "sha256": "79eaf8ae4cad787240a92d0c6f3db5c222e55ec11495988fe1ea4722ad29d944",
+      "bytes": 8439
+    },
+    "darkValidation": {
+      "path": "qa/v1.0.3/weekly-review/darkValidation.json",
+      "sha256": "ba215e664f50a4b75d691348be3b7566eaa6e04264f586cfb588b870d2d3dce9",
+      "bytes": 8433
+    },
+    "changelogDecision": {
+      "path": "qa/v1.0.3/weekly-review/changelogDecision.json",
+      "sha256": "1d49b722839f123a78ec2a7141ef38854164c5636cad7594dd15207db6fdcd47",
+      "bytes": 2518
+    },
+    "editionDiff": {
+      "path": "qa/v1.0.3/weekly-review/editionDiff.json",
+      "sha256": "35d0a4d4cd07ec608d0c32effab9035051a50444a448bee7504fa085d9c8175d",
+      "bytes": 2429
+    },
+    "changes": {
+      "path": "qa/v1.0.3/weekly-review/changes.json",
+      "sha256": "5af0114cb58707cca5342a4df31532be9db0bbd5dc9daec53c7fd03dde8040c8",
+      "bytes": 2348
+    },
+    "editionDiffPdfTextPatch": {
+      "path": "qa/v1.0.3/weekly-review/exact-pdf-text.patch",
+      "sha256": "a7dd270a5552c919a5c7c0974e0972dfaf4dd025a25a1a5f7bd45fb40dcd5a5d",
+      "bytes": 51578
+    },
+    "editionDiffReaderFacingContentPatch": {
+      "path": "qa/v1.0.3/weekly-review/reader-facing-content.patch",
+      "sha256": "63bc3a098648303af15ebd37268729b7e247e4cc4ac12c3a0c0898953cecc08e",
+      "bytes": 49036
+    },
+    "editionDiffSourcePatch": {
+      "path": "qa/v1.0.3/weekly-review/exact-source.patch",
+      "sha256": "113132939f5ddb3d0c68dfdaa4a4b3de538fbcd5f2b1ec35be5899fbc40f2002",
+      "bytes": 13823
+    },
+    "parity": {
+      "path": "qa/v1.0.3/weekly-review/parity.json",
+      "sha256": "55e3f7fb8587e4a0ef32ae14d333cdc293e00f1a114e86f33f3d6484fa63a074"
+    },
+    "appearanceAudit": {
+      "path": "qa/v1.0.3/weekly-review/appearance.json",
+      "sha256": "0104126744dbbe68b361aaa93d68bebebbf04dc5308b6789c45e4d008b6818f7",
+      "bytes": 20439
+    }
+  },
+  "evidenceMode": "standard",
+  "pageMaps": {
+    "light": {
+      "path": "qa/v1.0.3/weekly-review/light-page-map.json",
+      "sha256": "5a5f36bbd5a6499b5cee1d139846ed13621a490d39a2a713de2e5c2d4a8413b0"
+    },
+    "dark": {
+      "path": "qa/v1.0.3/weekly-review/dark-page-map.json",
+      "sha256": "3b2d027bd9d5d51e11fc863918b9ae9779721451bed957292272783fd83d2ae8"
+    }
+  },
+  "classifiedChangeIds": [
+    "U06",
+    "U07",
+    "AC-01"
+  ],
+  "readerFacingContentChanged": true,
+  "changelog": {
+    "weeklyDecision": {
+      "path": "qa/v1.0.3/weekly-review/changelogDecision.json",
+      "sha256": "1d49b722839f123a78ec2a7141ef38854164c5636cad7594dd15207db6fdcd47",
+      "bytes": 2518
+    },
+    "pdfDecision": {
+      "path": "qa/v1.0.3/weekly-review/changelogDecision.json",
+      "sha256": "1d49b722839f123a78ec2a7141ef38854164c5636cad7594dd15207db6fdcd47",
+      "bytes": 2518
+    },
+    "retainedHistoricalChangelog": false
+  },
+  "appearances": {
+    "light": {
+      "pdf": "output/pdf/ai-consulting-v1.0.3-2026-12-07-daytime-r1.pdf",
+      "sha256": "bec3b733bb2712f5beae1b53f52b9af1ae997aeb6d3982736aa8dbbd4f451426",
+      "pages": 145
+    },
+    "dark": {
+      "pdf": "output/pdf/ai-consulting-v1.0.3-2026-12-07-late-night-r1.pdf",
+      "sha256": "0e34d9dccc47920411b8b7a15d8e6f58e24bc462e01096ca74c6e93982ca83b3",
+      "pages": 145
+    }
+  },
+  "retainedProvenance": {
+    "status": "historical_only_not_reverified",
+    "sourceEdition": "1.0.2",
+    "manifest": "baselines/v1.0.2/weekly-review/release-manifest.json"
+  },
+  "publicationApproval": {
+    "kind": "explicit-user-release",
+    "command": "list what changed, make sure the sites are published and there are no visual regressions use another session to critique the prose to make sure it reads well for a person",
+    "date": "2026-12-08",
+    "version": "1.0.3",
+    "daytimeSha256": "bec3b733bb2712f5beae1b53f52b9af1ae997aeb6d3982736aa8dbbd4f451426"
+  },
+  "releaseValidationKind": "weekly-exact-artifact",
+  "generationToolkitArchive": {
+    "collectionPath": "releases/2026-12-07/collection-candidate.zip",
+    "sha256": "8c19257dbb50520684b27a485eb24e547d5f261023834b8d27fa28aeaf25bbf7",
+    "purpose": "Frozen generation toolkit used for the exact review artifacts."
+  }
+}
