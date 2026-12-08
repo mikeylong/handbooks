@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "readerFacingContentChanged": true,
+  "summary": "Version 1.0.3. Compared with edition 1.0.2, published November 8, 2026.",
+  "previousVersion": "1.0.2",
+  "previousDate": "2026-11-08",
+  "previousPdfSha256": "cd1c8e8b7704a4f6497027454f858247fdc98bfc7356ca5833630135048f59d4",
+  "changes": [
+    {
+      "id": "U06",
+      "updateId": "U06",
+      "category": "Correction or clarification",
+      "section": "Chapter 5, Use law as a jurisdictional overlay",
+      "text": "Check the December 2, 2026 EU AI Act prohibitions before a pilot starts.",
+      "rationale": "The later high-risk dates do not tell you whether the proposed use is allowed today.",
+      "sources": [
+        "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
+        "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-high-risk-systems"
+      ],
+      "sourceIds": [
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "id": "U07",
+      "updateId": "U07",
+      "category": "Addition",
+      "section": "Chapter 5, vendor evidence, and Appendix E, Security",
+      "text": "Ask vendors for a cryptographic inventory and a dated post-quantum migration plan when the risk warrants it.",
+      "rationale": "Buyers need to know when a change of algorithm could force them to replace equipment.",
+      "sources": [
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "https://www.anthropic.com/news/joint-statement-cryptography"
+      ],
+      "sourceIds": [
+        "S08",
+        "S09"
+      ]
+    },
+    {
+      "id": "AC-01",
+      "category": "Correction or clarification",
+      "section": "Chapter 8, evaluation and engineering references",
+      "text": "Updated the AI Evaluation and Production AI Engineering links and displayed addresses in the PDFs.",
+      "rationale": "The previous host no longer resolved. Both links now open the current handbooks on Surfaces.",
+      "sources": [
+        "https://handbooks.surfaces.systems/ai-evaluation/",
+        "https://handbooks.surfaces.systems/production-ai-engineering/"
+      ],
+      "evidenceType": "delivery",
+      "sourceIds": [
+        "AC-01-Evaluation",
+        "AC-01-Engineering"
+      ]
+    }
+  ]
+}

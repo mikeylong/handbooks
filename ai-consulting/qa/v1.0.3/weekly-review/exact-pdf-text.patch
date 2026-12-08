@@ -1,0 +1,1562 @@
+--- previous/ai-consulting-v1.0.2-2026-11-08-daytime-r1.pdf
++++ candidate/daytime.pdf
+@@ -4,7 +4,7 @@
+ From an AI opportunity to a governed decision and clean
+ handoff
+ Michael Long, surfaces.systems
+-November 8, 2026 | Version 1.0.2
++December 7, 2026 | Version 1.0.3
+ --- PDF page 2 ---
+ ii
+ How to use this playbook
+@@ -97,9 +97,10 @@
+ The exercises use small fictional evidence packets so you can practice the
+ method. A workshop score, demonstration, or short pilot cannot establish
+ broad safety, durable value, legal compliance, or readiness to scale.
+-Sources were reviewed on October 1, 2026. Harborline, its data, the consulting sequence, rating
+-labels, exercises, and templates are fictional examples or author synthesis. Regulatory dates are a
+-snapshot, not a substitute for current legal review.
++The original source review took place on October 1, 2026. The December 7 update covers the EU AI
++Act timeline and vendor cryptography. Harborline, its data, the consulting sequence, rating labels,
++exercises, and templates are fictional examples or author synthesis. Check current law before
++advising a client.
+ --- PDF page 5 ---
+ v
+ Contents
+@@ -107,74 +108,75 @@
+  ii
+  10. Run the pilot as a controlled
+ evidence loop
+- 72
++ 74
+ Choose a path
+  iii
+  11. Turn the evidence into the next
+ decision
+- 81
++ 83
+ What you need
+  iv
+  12. Leave the client able to continue
+- 89
++ 91
+ Contents
+  v
+  Guided capstone: Harborline decision
+ review
+- 98
++ 100
+ The consulting loop at a glance
+  vi
+  Guided capstone answer key
+- 110
++ 112
+ The consulting packet you will build
+  xi
+  Guided capstone self-assessment
+- 116
++ 118
+ 1. Frame the engagement around a
+ decision
+  1
+  Appendix A: consulting lifecycle
+- 118
++ 120
+ 2. See the work as it actually happens
+  8
+  Appendix B: discovery interview and
+ observation guide
+- 119
++ 121
+ 3. Choose one opportunity worth testing
+  14
+  Appendix C: assist, recommend, decide,
+ and act
+- 121
++ 123
+ 4. Define the future workflow and AI
+ boundary
+  22
+  Appendix D: measurement and
+ economics cheat sheet
+- 122
++ 124
+ 5. Make ownership, risk, and
+ permissions explicit
+  29
+  Appendix E: governance and vendor
+ question bank
+- 123
++ 125
+ 6. Design a pilot that can answer a
+ decision
+- 38
++ 39
+  Appendix F: plain-language glossary
+- 124
++ 126
+ 7. Plan delivery around uncertainty
+- 46
++ 47
+  Appendix G: worksheet index
+- 126
++ 128
+ 8. Build and verify the whole pilot
+ system
+- 55
++ 56
+  Further reading and source notes
+- 127
++ 129
+ 9. Prepare the people who will use and
+ support it
+- 63
+-
++ 65
++ Changelog
++ 134
+ --- PDF page 6 ---
+ vi
+ The consulting loop at
+@@ -1285,14 +1287,27 @@
+ tool, policy, or population?
+ Versioned change control and revalidation.
+ Use law as a jurisdictional overlay
+-As of October 1, 2026, the European Commission reports that the AI Act
+-generally applies from August 2, 2026, with earlier application of
+-prohibited-practice and AI-literacy obligations on February 2, 2025, and
+-general-purpose AI obligations on August 2, 2025. Its current timeline
+-places Annex III high-risk rules on December 2, 2027 and
+-product-integrated Annex I rules on August 2, 2028. Those dates do not
+-classify this pilot. Counsel must check the current legal text, entity roles,
+-use, exceptions, and sector rules before exposure. [C8]
++Before a pilot starts, show counsel what the system can generate or alter.
++Ask whether the proposed use is prohibited. The European Commission
++says the EU AI Act prohibitions covering the generation or manipulation
++of non-consensual intimate material or child sexual abuse material
++apply from December 2, 2026. [C29]
++The Act has applied generally since August 2, 2026. The first prohibitions
++and AI literacy duties took effect on February 2, 2025. Duties for
++providers of general-purpose AI models followed on August 2, 2025. [C8]
++The Commission lists two later dates. The rules for high-risk systems
++listed in Annex III apply from December 2, 2027. For high-risk systems
++embedded in regulated products under Annex I, the rules apply from
++August 2, 2028. The Commission's draft classification guidance is
++non-binding. [C29] [C30]
++--- PDF page 44 ---
++AI CONSULTING PLAYBOOK
++5. MAKE OWNERSHIP, RISK, AND PERMISSIONS EXPLICIT
++33
++Those dates do not classify the pilot. Have qualified counsel check the
++current legal text. Record the decision and the facts behind it, including
++the use, jurisdiction, each party's role, applicable exceptions and sector
++rules.
+ QUESTION
+ CONSULTING EVIDENCE
+ REVIEW OWNER
+@@ -1309,13 +1324,6 @@
+ consequence, human authority, appeal.
+ Legal, compliance, domain and
+ affected-person representation.
+---- PDF page 44 ---
+-AI CONSULTING PLAYBOOK
+-5. MAKE OWNERSHIP, RISK, AND PERMISSIONS EXPLICIT
+-33
+-QUESTION
+-CONSULTING EVIDENCE
+-REVIEW OWNER
+ What data enters,
+ trains, or leaves the
+ system?
+@@ -1342,6 +1350,10 @@
+ communication, and remediation. Use supplier questions to identify
+ who will act on a finding, not simply collect assurance documents. This
+ playbook's question bank adapts that approach to an engagement. [C27]
++--- PDF page 45 ---
++AI CONSULTING PLAYBOOK
++5. MAKE OWNERSHIP, RISK, AND PERMISSIONS EXPLICIT
++34
+ Ask vendors for evidence,
+ not assurance
+ -
+@@ -1351,6 +1363,12 @@
+ Security and development practices, provenance, vulnerability handling,
+ incident notice, audit evidence, and supply-chain dependencies.
+ -
++For long-lived equipment, data that must stay confidential for years or
++sectors with migration requirements, ask for an inventory of cryptographic
++dependencies and a dated plan to move to post-quantum cryptography. Ask
++for evidence of cryptographic agility. Which algorithms can the vendor
++change in software? Which changes require new hardware? [C31] [C32]
++-
+ Evaluation methods, limitations, representative and challenge results,
+ monitoring, known failures, and change-notification terms.
+ -
+@@ -1362,10 +1380,6 @@
+ -
+ Rights to test, audit, suspend, restrict versions, reconcile state, and
+ terminate when evidence or obligations change.
+---- PDF page 45 ---
+-AI CONSULTING PLAYBOOK
+-5. MAKE OWNERSHIP, RISK, AND PERMISSIONS EXPLICIT
+-34
+ FIELD NOTE: A certification is one input
+ A certification or standard alignment can improve diligence, but it does
+ not establish that the configured system, workflow, data, population, and
+@@ -1375,6 +1389,10 @@
+ Harborline's pilot retrieves contract and safety-manual content through
+ a vendor service. Who should be able to approve pilot entry, stop the
+ pilot, accept residual risk, and authorize a new model version?
++--- PDF page 46 ---
++AI CONSULTING PLAYBOOK
++5. MAKE OWNERSHIP, RISK, AND PERMISSIONS EXPLICIT
++35
+ ANSWER: Name separate accountable decisions
+ Service Operations accepts workflow fit; IT and Security verify
+ architecture and access; Privacy and Legal review data and obligations;
+@@ -1382,29 +1400,29 @@
+ evidence; the executive risk owner accepts residual exposure. Any named
+ stop owner may halt the pilot. Restart requires the owners affected by the
+ incident and fresh evidence, not only the vendor's reassurance.
+---- PDF page 46 ---
++--- PDF page 47 ---
+ AI CONSULTING PLAYBOOK
+ 5. MAKE OWNERSHIP, RISK, AND PERMISSIONS EXPLICIT
+-35
++36
+ Worksheet 5: risk, permissions,
+ and governance
+ RISK, PERMISSIONS, AND GOVERNANCE MAP
+ Affected people, assets, rights, service outcomes, and jurisdictions
+ High, Medium, and Low risk chains: failure, exposure, consequence, uncertainty
+ Preventive, detective, corrective, and recovery controls
+---- PDF page 47 ---
++--- PDF page 48 ---
+ AI CONSULTING PLAYBOOK
+ 5. MAKE OWNERSHIP, RISK, AND PERMISSIONS EXPLICIT
+-36
++37
+ RISK, PERMISSIONS, AND GOVERNANCE MAP
+ Identity, data, context, output, action, and change permissions
+ Decision rights: propose, approve, operate, change, stop, restart, retire
+ Vendor evidence, contract gaps, and exit requirements
+ Legal, privacy, security, safety, labor, and sector reviews needed
+---- PDF page 48 ---
++--- PDF page 49 ---
+ AI CONSULTING PLAYBOOK
+ 5. MAKE OWNERSHIP, RISK, AND PERMISSIONS EXPLICIT
+-37
++38
+ RISK, PERMISSIONS, AND GOVERNANCE MAP
+ Gates, residual risk, owner, review cadence, and escalation
+ CLAIM: What this work supports
+@@ -1412,19 +1430,19 @@
+ supplier diligence, and a bounded residual-risk decision. It does not
+ establish compliance or transfer accountability away from the
+ organization deploying the system.
+-Sources: C1-C15, C18, C20-C22, C25. The consulting sequence, worksheets, and Harborline case are
+-author synthesis. Full citations appear in Further reading.
+---- PDF page 49 ---
+-38
++Sources: C1-C15, C18, C20-C22, C25, C29-C32. The consulting sequence, worksheets, and Harborline
++case are author synthesis. Full citations appear in Further reading.
++--- PDF page 50 ---
++39
+ CHAPTER 06
+ Design a pilot that can
+ answer a decision
+ Choose a representative boundary, comparison, measures, exposure
+ limit, and predeclared next-action rule.
+---- PDF page 50 ---
++--- PDF page 51 ---
+ AI CONSULTING PLAYBOOK
+ 6. DESIGN A PILOT THAT CAN ANSWER A DECISION
+-39
++40
+ Learning objectives. You will distinguish a demonstration from a pilot,
+ write a testable hypothesis, build separate evidence tracks, define a
+ comparison and exposure ladder, and predeclare entry, exit, stop, and
+@@ -1469,10 +1487,10 @@
+ increasing safety, contract, privacy, or service errors. The pilot begins in
+ sandbox and shadow mode, then permits human-approved drafts only if
+ system and governance entry gates pass.
+---- PDF page 51 ---
++--- PDF page 52 ---
+ AI CONSULTING PLAYBOOK
+ 6. DESIGN A PILOT THAT CAN ANSWER A DECISION
+-40
++41
+ The hypothesis names the workflow, population, intervention,
+ comparison, expected outcomes, protected outcomes, exposure, and
+ action that could follow. Avoid 'prove AI works.' A pilot can support a
+@@ -1510,10 +1528,10 @@
+ not prove output quality. A strong offline score does not establish business
+ value. Report each track and hard blocker separately before making a
+ combined decision.
+---- PDF page 52 ---
++--- PDF page 53 ---
+ AI CONSULTING PLAYBOOK
+ 6. DESIGN A PILOT THAT CAN ANSWER A DECISION
+-41
++42
+ Choose a comparison that fits the claim
+ -
+ Before-and-after: practical, but vulnerable to seasonality, staffing, policy,
+@@ -1555,10 +1573,10 @@
+ Observed value remains plausible under full recurring cost and sensitivity ranges.
+ Next action
+ Stop, revise, extend, or expand one exposure level; no automatic leap to autonomy.
+---- PDF page 53 ---
++--- PDF page 54 ---
+ AI CONSULTING PLAYBOOK
+ 6. DESIGN A PILOT THAT CAN ANSWER A DECISION
+-42
++43
+ Limit exposure deliberately
+ Constrain users, population, locations, data, actions, volume, duration,
+ versions, and hours. Define the kill switch, degraded workflow,
+@@ -1586,29 +1604,29 @@
+ and risk gates, usage and workflow measures, full cost, exposure, version
+ control, and a predeclared purchase or stop rule. If those cannot fit,
+ narrow the decision to whether a larger pilot is justified.
+---- PDF page 54 ---
++--- PDF page 55 ---
+ AI CONSULTING PLAYBOOK
+ 6. DESIGN A PILOT THAT CAN ANSWER A DECISION
+-43
++44
+ Worksheet 6: pilot charter
+ PILOT CHARTER
+ Decision, uncertainty, and testable hypothesis
+ Population, eligibility, slices, duration, volume, users, and locations
+ Intervention, comparison, baseline, and assignment method
+ Business and service measures
+---- PDF page 55 ---
++--- PDF page 56 ---
+ AI CONSULTING PLAYBOOK
+ 6. DESIGN A PILOT THAT CAN ANSWER A DECISION
+-44
++45
+ PILOT CHARTER
+ System behavior measures and evaluation sets
+ Risk, governance, human, adoption, and economic measures
+ Entry gates, floors, hard blockers, exit and stop rules
+ Exposure, kill switch, fallback, reconciliation, and communication
+---- PDF page 56 ---
++--- PDF page 57 ---
+ AI CONSULTING PLAYBOOK
+ 6. DESIGN A PILOT THAT CAN ANSWER A DECISION
+-45
++46
+ PILOT CHARTER
+ Predeclared stop, revise, extend, or scale decision
+ CLAIM: What this work supports
+@@ -1618,17 +1636,17 @@
+ and evidence quality.
+ Sources: C1-C3, C16-C18, C23, C25. The consulting sequence, worksheets, and Harborline case are
+ author synthesis. Full citations appear in Further reading.
+---- PDF page 57 ---
+-46
++--- PDF page 58 ---
++47
+ CHAPTER 07
+ Plan delivery
+ around uncertainty
+ Coordinate product, data, engineering, evaluation, governance, and
+ adoption through visible decisions and dependencies.
+---- PDF page 58 ---
++--- PDF page 59 ---
+ AI CONSULTING PLAYBOOK
+ 7. PLAN DELIVERY AROUND UNCERTAINTY
+-47
++48
+ Learning objectives. You will choose build, buy, or partner based on the
+ named constraint; organize workstreams around evidence and decision
+ gates; maintain assumptions and dependencies; and define done as
+@@ -1682,10 +1700,10 @@
+ and exit support the use?
+ Diligence, contract, cost model, portability
+ test.
+---- PDF page 59 ---
++--- PDF page 60 ---
+ AI CONSULTING PLAYBOOK
+ 7. PLAN DELIVERY AROUND UNCERTAINTY
+-48
++49
+ Choose build, buy, or partner from
+ the constraint
+ PATH
+@@ -1726,10 +1744,10 @@
+ Use representative workflow tasks, failure cases, data and security
+ requirements, operating cost, change terms, and exit tests. A feature list
+ rarely exposes the decision-relevant differences.
+---- PDF page 60 ---
++--- PDF page 61 ---
+ AI CONSULTING PLAYBOOK
+ 7. PLAN DELIVERY AROUND UNCERTAINTY
+-49
++50
+ Plan by gates, not phases alone
+ GATE
+ QUESTION
+@@ -1790,10 +1808,10 @@
+ stale sources block dependent fields. Verify with stale-source challenges and an
+ update drill. Safety accepts only the tested two-queue exposure; restart requires
+ fresh evidence.
+---- PDF page 61 ---
++--- PDF page 62 ---
+ AI CONSULTING PLAYBOOK
+ 7. PLAN DELIVERY AROUND UNCERTAINTY
+-50
++51
+ Maintain three ledgers
+  1
+ Assumption ledger: the belief, evidence, owner, test, due date, and
+@@ -1825,10 +1843,10 @@
+ [ ]
+ The next decision and the evidence it will use are scheduled before
+ exposure begins.
+---- PDF page 62 ---
++--- PDF page 63 ---
+ AI CONSULTING PLAYBOOK
+ 7. PLAN DELIVERY AROUND UNCERTAINTY
+-51
++52
+ Exercise: respond to a delivery shortcut
+ The team can meet the pilot date only by skipping source-access
+ integration and pasting contract text into prompts manually. The pilot
+@@ -1839,29 +1857,29 @@
+ change the decision and label the smaller study, or move the date. Do not
+ keep the pilot label while removing the dependency that determines its
+ value and risk.
+---- PDF page 63 ---
++--- PDF page 64 ---
+ AI CONSULTING PLAYBOOK
+ 7. PLAN DELIVERY AROUND UNCERTAINTY
+-52
++53
+ Worksheet 7: integrated delivery plan
+ INTEGRATED DELIVERY PLAN
+ Decision gates, dates, owners, and minimum packets
+ Product and workflow workstream
+ Data and knowledge workstream
+ Engineering and operations workstream
+---- PDF page 64 ---
++--- PDF page 65 ---
+ AI CONSULTING PLAYBOOK
+ 7. PLAN DELIVERY AROUND UNCERTAINTY
+-53
++54
+ INTEGRATED DELIVERY PLAN
+ Evaluation, governance, privacy, and security workstreams
+ Adoption, training, support, and commercial workstreams
+ Build, buy, partner, hybrid, or defer decision
+ Assumptions, dependencies, decisions, risks, and change control
+---- PDF page 65 ---
++--- PDF page 66 ---
+ AI CONSULTING PLAYBOOK
+ 7. PLAN DELIVERY AROUND UNCERTAINTY
+-54
++55
+ INTEGRATED DELIVERY PLAN
+ Definition of done for build entry, pilot entry, and handoff
+ CLAIM: What this work supports
+@@ -1870,17 +1888,17 @@
+ the named evidence and owners still have to accept the boundary.
+ Sources: C3-C5, C13-C16, C20-C22, C27. The consulting sequence, worksheets, and Harborline case
+ are author synthesis. Full citations appear in Further reading.
+---- PDF page 66 ---
+-55
++--- PDF page 67 ---
++56
+ CHAPTER 08
+ Build and verify the
+ whole pilot system
+ Version the complete workflow and require evidence for behavior,
+ controls, recovery, and operations before exposure.
+---- PDF page 67 ---
++--- PDF page 68 ---
+ AI CONSULTING PLAYBOOK
+ 8. BUILD AND VERIFY THE WHOLE PILOT SYSTEM
+-56
++57
+ Learning objectives. You will define the complete system under test,
+ build a traceable manifest, connect requirements to verification,
+ distinguish technical checks from owner acceptance, and run a
+@@ -1914,10 +1932,10 @@
+ People and
+ process
+ Reviewers, training version, escalation, support, decision owners, and run date.
+---- PDF page 68 ---
++--- PDF page 69 ---
+ AI CONSULTING PLAYBOOK
+ 8. BUILD AND VERIFY THE WHOLE PILOT SYSTEM
+-57
++58
+ Build a verification matrix
+ REQUIREMENT
+ METHOD
+@@ -1996,10 +2014,10 @@
+ burden, and error recovery.
+ -
+ Load, resilience, observability, and cost tests for real operating conditions.
+---- PDF page 69 ---
++--- PDF page 70 ---
+ AI CONSULTING PLAYBOOK
+ 8. BUILD AND VERIFY THE WHOLE PILOT SYSTEM
+-58
++59
+ CAUTION: Validate the grader as well as the system
+ A polished rubric or model judge is still a measurement component. Use
+ an independent human reference process, inspect error by important
+@@ -2007,14 +2025,19 @@
+ grader is permitted to decide.
+ For more detail, Michael Long's AI Evaluation Field Guide (Version 1.0.0)
+ covers test sets, human rating, judges, uncertainty, and launch decisions
+-(handbooks.mikelong.ai/ai-evaluation/). His Production AI Engineering
+-(Version 1.4.0) covers the complete runtime, retrieval, tools, monitoring,
+-and failure design (handbooks.mikelong.ai/production-ai-engineering/).
+-Start here by naming the evaluated unit, separating development from
+-decision cases, writing pass and stop rules, having domain reviewers
+-check representative and failure cases, and preserving counts,
+-disagreement, versions, and limitations. A technical owner must verify
+-permissions and resulting state independently of the draft.
++(handbooks.surfaces.systems/ai-evaluation/). His Production AI
++Engineering (Version 1.4.0) covers the complete runtime, retrieval, tools,
++monitoring, and failure design
++(handbooks.surfaces.systems/production-ai-engineering/). Start here by
++naming the evaluated unit, separating development from decision cases,
++writing pass and stop rules, having domain reviewers check
++representative and failure cases, and preserving counts, disagreement,
++versions, and limitations. A technical owner must verify permissions
++and resulting state independently of the draft.
++--- PDF page 71 ---
++AI CONSULTING PLAYBOOK
++8. BUILD AND VERIFY THE WHOLE PILOT SYSTEM
++60
+ Rehearse failure before the pilot
+ FAILURE
+ EXPECTED BEHAVIOR
+@@ -2057,10 +2080,6 @@
+ assess affected units; require fresh gate.
+ Finding, versions, population,
+ containment and restart decision.
+---- PDF page 70 ---
+-AI CONSULTING PLAYBOOK
+-8. BUILD AND VERIFY THE WHOLE PILOT SYSTEM
+-59
+ Run an evidence-based
+ readiness review
+ [ ]
+@@ -2080,6 +2099,10 @@
+ [ ]
+ Product, Operations, Engineering, Data, Security, Privacy/Risk, and
+ executive owners accept only the boundary their evidence covers.
++--- PDF page 72 ---
++AI CONSULTING PLAYBOOK
++8. BUILD AND VERIFY THE WHOLE PILOT SYSTEM
++61
+ Exercise: hold the right boundary
+ The candidate drafts strong work orders, but the runtime still exposes a
+ production write tool that the prompt says not to use. No test observed a
+@@ -2089,28 +2112,28 @@
+ the exact runtime tool and authorization state, rerun affected tests, and
+ update the manifest. Zero observed writes does not establish that an
+ available consequential action is controlled.
+---- PDF page 71 ---
++--- PDF page 73 ---
+ AI CONSULTING PLAYBOOK
+ 8. BUILD AND VERIFY THE WHOLE PILOT SYSTEM
+-60
++62
+ Worksheet 8: readiness evidence packet
+ READINESS EVIDENCE PACKET
+ Complete system manifest and candidate identity
+ Requirement-to-method-to-evidence matrix
+ Representative, challenge, slice, usability, and human-review results
+---- PDF page 72 ---
++--- PDF page 74 ---
+ AI CONSULTING PLAYBOOK
+ 8. BUILD AND VERIFY THE WHOLE PILOT SYSTEM
+-61
++63
+ READINESS EVIDENCE PACKET
+ Security, privacy, permission, vendor, and supply-chain results
+ Reliability, latency, cost, fallback, recovery, and reconciliation results
+ Open findings, severity, owner, mitigation, and affected boundary
+ Training, support, monitoring, incident, kill-switch, and rollback rehearsal
+---- PDF page 73 ---
++--- PDF page 75 ---
+ AI CONSULTING PLAYBOOK
+ 8. BUILD AND VERIFY THE WHOLE PILOT SYSTEM
+-62
++64
+ READINESS EVIDENCE PACKET
+ Owner acceptance, permitted exposure, non-claims, and fresh evidence required
+ CLAIM: What this work supports
+@@ -2120,17 +2143,17 @@
+ versions.
+ Sources: C1-C3, C12-C18, C21, C23. The consulting sequence, worksheets, and Harborline case are
+ author synthesis. Full citations appear in Further reading.
+---- PDF page 74 ---
+-63
++--- PDF page 76 ---
++65
+ CHAPTER 09
+ Prepare the people who
+ will use and support it
+ Design the role, review, training, support, and feedback work with
+ the people who will carry it.
+---- PDF page 75 ---
++--- PDF page 77 ---
+ AI CONSULTING PLAYBOOK
+ 9. PREPARE THE PEOPLE WHO WILL USE AND SUPPORT IT
+-64
++66
+ Learning objectives. You will map role and task changes, diagnose
+ rational reasons for non-use, design meaningful review and escalation,
+ build role-specific literacy, and measure adoption as observable
+@@ -2181,10 +2204,10 @@
+ evidence?
+ Named supervisor path, issue capture, status
+ visibility, manual fallback.
+---- PDF page 76 ---
++--- PDF page 78 ---
+ AI CONSULTING PLAYBOOK
+ 9. PREPARE THE PEOPLE WHO WILL USE AND SUPPORT IT
+-65
++67
+ Involve affected people at
+ decision points
+  1
+@@ -2216,10 +2239,10 @@
+ verify evidence, which data and actions are permitted, when to
+ challenge or stop, and how issues are reported. Completion of a generic
+ course is not proof that a person can operate this workflow safely.
+---- PDF page 77 ---
++--- PDF page 79 ---
+ AI CONSULTING PLAYBOOK
+ 9. PREPARE THE PEOPLE WHO WILL USE AND SUPPORT IT
+-66
++68
+ ROLE
+ NEEDS TO KNOW AND PRACTICE
+ End user
+@@ -2250,10 +2273,10 @@
+ does not establish that a particular AI workflow is usable or that an
+ employment duty has been met. Include accessibility findings in pilot
+ entry and handoff evidence. [C28]
+---- PDF page 78 ---
++--- PDF page 80 ---
+ AI CONSULTING PLAYBOOK
+ 9. PREPARE THE PEOPLE WHO WILL USE AND SUPPORT IT
+-67
++69
+ Design training around work
+ -
+ Use representative and failure cases from the actual boundary, with
+@@ -2308,10 +2331,10 @@
+ not fit.
+ Whether the workaround protects work or
+ creates new risk.
+---- PDF page 79 ---
++--- PDF page 81 ---
+ AI CONSULTING PLAYBOOK
+ 9. PREPARE THE PEOPLE WHO WILL USE AND SUPPORT IT
+-68
++70
+ Exercise: diagnose low use
+ Harborline coordinators use the assistant on only 35% of eligible
+ requests. Leaders call them resistant. Observation shows source
+@@ -2323,29 +2346,29 @@
+ workflow before increasing training or pressure. Report which non-use is
+ rational. Do not use adoption targets to force people into an inferior or
+ risky path.
+---- PDF page 80 ---
++--- PDF page 82 ---
+ AI CONSULTING PLAYBOOK
+ 9. PREPARE THE PEOPLE WHO WILL USE AND SUPPORT IT
+-69
++71
+ Worksheet 9: people and adoption plan
+ PEOPLE AND ADOPTION PLAN
+ Affected roles, people, groups, and involvement points
+ Task, decision, knowledge, workload, accountability, and incentive changes
+ Meaningful human review and fallback in real conditions
+ Role-specific literacy objectives and practice cases
+---- PDF page 81 ---
++--- PDF page 83 ---
+ AI CONSULTING PLAYBOOK
+ 9. PREPARE THE PEOPLE WHO WILL USE AND SUPPORT IT
+-70
++72
+ PEOPLE AND ADOPTION PLAN
+ Training, assessment, job aids, support, and escalation
+ Adoption measures: eligible use, completion, edits, overrides, time, help, workarounds
+ Reasonable causes of non-use and how they will be investigated
+ Feedback-to-decision path, owner, response time, and communication
+---- PDF page 82 ---
++--- PDF page 84 ---
+ AI CONSULTING PLAYBOOK
+ 9. PREPARE THE PEOPLE WHO WILL USE AND SUPPORT IT
+-71
++73
+ CLAIM: What this work supports
+ A people and adoption plan supports responsible pilot participation,
+ role-specific preparation, and interpretation of workflow behavior. It does
+@@ -2353,17 +2376,17 @@
+ labor, or legal review.
+ Sources: C5, C9, C16, C19, C24, C26, C28. The consulting sequence, worksheets, and Harborline case
+ are author synthesis. Full citations appear in Further reading.
+---- PDF page 83 ---
+-72
++--- PDF page 85 ---
++74
+ CHAPTER 10
+ Run the pilot as a
+ controlled evidence loop
+ Use a stable cadence to see what changed, separate causes, control
+ versions, and respond without damaging the evidence.
+---- PDF page 84 ---
++--- PDF page 86 ---
+ AI CONSULTING PLAYBOOK
+ 10. RUN THE PILOT AS A CONTROLLED EVIDENCE LOOP
+-73
++75
+ Learning objectives. You will operate a weekly evidence board, separate
+ system, workflow, policy, data, and adoption causes, control changes,
+ respond to incidents, and preserve enough evidence to make a
+@@ -2399,10 +2422,10 @@
+ validation needed.
+ Decision
+ Continue, narrow, pause, stop, revise, or propose the next exposure.
+---- PDF page 85 ---
++--- PDF page 87 ---
+ AI CONSULTING PLAYBOOK
+ 10. RUN THE PILOT AS A CONTROLLED EVIDENCE LOOP
+-74
++76
+ Classify the cause before
+ choosing the fix
+ CAUSE
+@@ -2451,10 +2474,10 @@
+ consequence, prompt tuning hides the decision. Resolve the rule,
+ document the owner and exceptions, then update the system and
+ evidence.
+---- PDF page 86 ---
++--- PDF page 88 ---
+ AI CONSULTING PLAYBOOK
+ 10. RUN THE PILOT AS A CONTROLLED EVIDENCE LOOP
+-75
++77
+ Control pilot changes
+  1
+ Capture the issue and exact affected system, data, user, and workflow
+@@ -2493,10 +2516,10 @@
+ and process.
+ Fresh gate
+ Require fresh evidence and named approval for the exact restart boundary.
+---- PDF page 87 ---
++--- PDF page 89 ---
+ AI CONSULTING PLAYBOOK
+ 10. RUN THE PILOT AS A CONTROLLED EVIDENCE LOOP
+-76
++78
+ Harborline mid-pilot incident
+ A stale manual passage leads to a wrong urgency cue in a draft. The
+ coordinator catches it, but trust drops and usage falls. The source record
+@@ -2525,10 +2548,10 @@
+ -
+ Whether model, source, policy, vendor, workflow, and organizational
+ changes trigger appropriate revalidation.
+---- PDF page 88 ---
++--- PDF page 90 ---
+ AI CONSULTING PLAYBOOK
+ 10. RUN THE PILOT AS A CONTROLLED EVIDENCE LOOP
+-77
++79
+ Exercise: preserve the decision
+ A team improves the prompt after every bad case and reports one
+ aggregate end-of-pilot score. What is wrong with the claim?
+@@ -2538,29 +2561,29 @@
+ development or regression evidence, freeze the decision candidate, and
+ evaluate it on protected representative and challenge evidence under the
+ predeclared rules.
+---- PDF page 89 ---
++--- PDF page 91 ---
+ AI CONSULTING PLAYBOOK
+ 10. RUN THE PILOT AS A CONTROLLED EVIDENCE LOOP
+-78
++80
+ Worksheet 10: pilot evidence board
+ PILOT EVIDENCE BOARD
+ Week, exact candidate, population, exposure, users, data, and actions
+ Business and service results versus baseline and comparison
+ System behavior, reliability, latency, cost, and important slices
+ Risk, controls, human review, adoption, burden, help, and workarounds
+---- PDF page 90 ---
++--- PDF page 92 ---
+ AI CONSULTING PLAYBOOK
+ 10. RUN THE PILOT AS A CONTROLLED EVIDENCE LOOP
+-79
++81
+ PILOT EVIDENCE BOARD
+ Issues and incidents: evidence, severity, affected boundary, containment, owner
+ Changes: cause, authorization, versions, evidence invalidated, validation
+ Decision: continue, narrow, pause, stop, revise, or propose next exposure
+ Open questions and evidence needed next week
+---- PDF page 91 ---
++--- PDF page 93 ---
+ AI CONSULTING PLAYBOOK
+ 10. RUN THE PILOT AS A CONTROLLED EVIDENCE LOOP
+-80
++82
+ CLAIM: What this work supports
+ A controlled evidence board supports version-attributable learning and
+ timely exposure decisions. It does not make the pilot representative or
+@@ -2568,17 +2591,17 @@
+ population, period, and operating conditions.
+ Sources: C1-C3, C12-C18, C23. The consulting sequence, worksheets, and Harborline case are author
+ synthesis. Full citations appear in Further reading.
+---- PDF page 92 ---
+-81
++--- PDF page 94 ---
++83
+ CHAPTER 11
+ Turn the evidence into
+ the next decision
+ Interpret quality, risk, adoption, workflow impact, and economics
+ without rounding mixed evidence up to scale.
+---- PDF page 93 ---
++--- PDF page 95 ---
+ AI CONSULTING PLAYBOOK
+ 11. TURN THE EVIDENCE INTO THE NEXT DECISION
+-82
++84
+ Learning objectives. You will synthesize separate evidence tracks,
+ calculate bounded economics, state uncertainty and claim limits, choose
+ stop, revise, extend, or scale, and define the prerequisites for any wider
+@@ -2621,10 +2644,10 @@
+ change the system responsibly?
+ Owners, staffing, monitoring, vendor,
+ recovery, backlog, literacy.
+---- PDF page 94 ---
++--- PDF page 96 ---
+ AI CONSULTING PLAYBOOK
+ 11. TURN THE EVIDENCE INTO THE NEXT DECISION
+-83
++85
+ Use four next-action choices
+ DECISION
+ USE WHEN
+@@ -2678,10 +2701,10 @@
+ rate. Use a mean, not a median gap.
+ Observational differences do not
+ prove causal savings.
+---- PDF page 95 ---
++--- PDF page 97 ---
+ AI CONSULTING PLAYBOOK
+ 11. TURN THE EVIDENCE INTO THE NEXT DECISION
+-84
++86
+ LINE
+ PLAIN-LANGUAGE CALCULATION
+ CAUTION
+@@ -2761,10 +2784,10 @@
+ accepts autonomous dispatch.
+ Keep the existing assistive boundary;
+ expansion remains conditional.
+---- PDF page 96 ---
++--- PDF page 98 ---
+ AI CONSULTING PLAYBOOK
+ 11. TURN THE EVIDENCE INTO THE NEXT DECISION
+-85
++87
+ DECISION: Expected recommendation
+ Revise the contract retrieval and review path within the existing two
+ queues. Keep priority, assignment, customer commitments, and
+@@ -2788,29 +2811,29 @@
+ into productivity or scale readiness. Recommend containment and fresh
+ evidence for the failure, then choose stop, revise, or extend under a
+ bounded claim.
+---- PDF page 97 ---
++--- PDF page 99 ---
+ AI CONSULTING PLAYBOOK
+ 11. TURN THE EVIDENCE INTO THE NEXT DECISION
+-86
++88
+ Worksheet 11: outcome and
+ decision record
+ OUTCOME AND DECISION RECORD
+ Decision, candidate, population, period, comparison, and exposure
+ Service and workflow evidence with slices and limitations
+ System quality, reliability, security, privacy, and control evidence
+---- PDF page 98 ---
++--- PDF page 100 ---
+ AI CONSULTING PLAYBOOK
+ 11. TURN THE EVIDENCE INTO THE NEXT DECISION
+-87
++89
+ OUTCOME AND DECISION RECORD
+ Human review, adoption, workload, feedback, and unintended effects
+ Full economics: benefit, recurring cost, human cost, change, exit, sensitivity
+ Hard blockers, residual risk, uncertainty, and disconfirming evidence
+ Stop, revise, extend, or scale recommendation and exact next boundary
+---- PDF page 99 ---
++--- PDF page 101 ---
+ AI CONSULTING PLAYBOOK
+ 11. TURN THE EVIDENCE INTO THE NEXT DECISION
+-88
++90
+ OUTCOME AND DECISION RECORD
+ Prerequisites, owners, evidence, stop rules, review date, and non-claims
+ CLAIM: What this work supports
+@@ -2820,17 +2843,17 @@
+ autonomy without new evidence and approval.
+ Sources: C1-C5, C16-C19, C23. The consulting sequence, worksheets, and Harborline case are author
+ synthesis. Full citations appear in Further reading.
+---- PDF page 100 ---
+-89
++--- PDF page 102 ---
++91
+ CHAPTER 12
+ Leave the client able
+ to continue
+ Transfer accepted artifacts, decision rights, routines, and capability
+ so the system no longer depends on the consulting team.
+---- PDF page 101 ---
++--- PDF page 103 ---
+ AI CONSULTING PLAYBOOK
+ 12. LEAVE THE CLIENT ABLE TO CONTINUE
+-90
++92
+ Learning objectives. You will define ownership across the system
+ lifecycle, create an accepted handoff manifest and operating runbook,
+ assess capability gaps, plan the first 90 days, and close the engagement
+@@ -2868,10 +2891,10 @@
+ exit.
+ Executive
+ Exposure, funding, residual risk, scale or stop, and organizational accountability.
+---- PDF page 102 ---
++--- PDF page 104 ---
+ AI CONSULTING PLAYBOOK
+ 12. LEAVE THE CLIENT ABLE TO CONTINUE
+-91
++93
+ Transfer the complete record
+ PACKET
+ MINIMUM CONTENTS
+@@ -2901,10 +2924,10 @@
+ external prompts, untransferred source files, consultant-owned vendor
+ relationships, unexplained judgments, and review routines that only work
+ when the project team is present.
+---- PDF page 103 ---
++--- PDF page 105 ---
+ AI CONSULTING PLAYBOOK
+ 12. LEAVE THE CLIENT ABLE TO CONTINUE
+-92
++94
+ Use acceptance demonstrations
+ [ ]
+ Product owner identifies the exact production or pilot boundary and
+@@ -2945,10 +2968,10 @@
+ Event-triggered
+ Model/provider change, source change, incident, policy or law change, new
+ population, data, action or location.
+---- PDF page 104 ---
++--- PDF page 106 ---
+ AI CONSULTING PLAYBOOK
+ 12. LEAVE THE CLIENT ABLE TO CONTINUE
+-93
++95
+ Plan the first 90 days
+ PERIOD
+ FOCUS
+@@ -2981,19 +3004,19 @@
+ The final packet is complete, but the product owner has never run the
+ evidence review, the data owner cannot update the source index, and the
+ incident drill still depends on the consultant. Can the engagement close?
+---- PDF page 105 ---
++--- PDF page 107 ---
+ AI CONSULTING PLAYBOOK
+ 12. LEAVE THE CLIENT ABLE TO CONTINUE
+-94
++96
+ ANSWER: The artifacts are delivered; ownership is not transferred
+ Keep the system at the existing boundary, close the capability gaps, run
+ acceptance demonstrations, and either extend a defined transition or
+ assign an accountable internal or vendor operator. Do not label
+ dependency as knowledge transfer.
+---- PDF page 106 ---
++--- PDF page 108 ---
+ AI CONSULTING PLAYBOOK
+ 12. LEAVE THE CLIENT ABLE TO CONTINUE
+-95
++97
+ Worksheet 12: handoff and closeout
+ HANDOFF AND CLOSEOUT RECORD
+ Business, product, technical, data, risk, operations, vendor, and executive owners
+@@ -3001,19 +3024,19 @@
+ backlog packets
+ Operating runbook: monitor, support, change, evaluate, incident, rollback, reconcile,
+ retire
+---- PDF page 107 ---
++--- PDF page 109 ---
+ AI CONSULTING PLAYBOOK
+ 12. LEAVE THE CLIENT ABLE TO CONTINUE
+-96
++98
+ HANDOFF AND CLOSEOUT RECORD
+ Acceptance demonstrations, results, gaps, and remediation owners
+ Continuous, weekly, monthly, periodic, and event-triggered cadence
+ 30/60/90-day transition plan
+ Consultant access, accounts, data, tools, vendors, IP, support, and deletion closeout
+---- PDF page 108 ---
++--- PDF page 110 ---
+ AI CONSULTING PLAYBOOK
+ 12. LEAVE THE CLIENT ABLE TO CONTINUE
+-97
++99
+ HANDOFF AND CLOSEOUT RECORD
+ Final supported boundary, residual risk, non-claims, and next decision date
+ CLAIM: What this work supports
+@@ -3023,10 +3046,10 @@
+ remain necessary.
+ Sources: C1-C5, C12-C14, C16, C18-C22, C24. The consulting sequence, worksheets, and Harborline
+ case are author synthesis. Full citations appear in Further reading.
+---- PDF page 109 ---
++--- PDF page 111 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE: HARBORLINE DECISION REVIEW
+-98
++100
+ Guided capstone:
+ Harborline
+ decision review
+@@ -3049,10 +3072,10 @@
+ or communicates a commitment without accountable review.
+ Coordinators remember a prior trial that produced fluent but
+ unsupported answers.
+---- PDF page 110 ---
++--- PDF page 112 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE: HARBORLINE DECISION REVIEW
+-99
++101
+ STAKEHOLDER
+ DESIRED OUTCOME
+ CONCERN
+@@ -3137,10 +3160,10 @@
+ Five commonly used
+ Two lack single sign-on; source switching is a major
+ burden.
+---- PDF page 111 ---
++--- PDF page 113 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE: HARBORLINE DECISION REVIEW
+-100
++102
+ Observations of 30 requests found that coordinators often start the work
+ order before all evidence is available, then reopen it after checking
+ manuals and contracts. Fourteen needed a second source lookup. Eight
+@@ -3184,10 +3207,10 @@
+ May reduce callbacks.
+ Commitments, tone, consent, contract
+ and state reconciliation.
+---- PDF page 112 ---
++--- PDF page 114 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE: HARBORLINE DECISION REVIEW
+-101
++103
+ 4. Data, architecture, and vendor packet
+ ITEM
+ FINDING
+@@ -3221,10 +3244,10 @@
+ even though the proposed pilot is assistive. The runtime permission
+ boundary, not a prompt instruction, must exclude those actions before
+ pilot entry.
+---- PDF page 113 ---
++--- PDF page 115 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE: HARBORLINE DECISION REVIEW
+-102
++104
+ 5. Proposed six-week pilot
+ DESIGN
+ PROPOSED CHOICE
+@@ -3266,10 +3289,10 @@
+ are included in the 294 current-workflow requests alongside 170 requests
+ without assistant access. This comparison therefore includes
+ self-selection as well as nonrandom shifts.
+---- PDF page 114 ---
++--- PDF page 116 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE: HARBORLINE DECISION REVIEW
+-103
++105
+ TRACK
+ RESULT
+ LIMIT
+@@ -3328,10 +3351,10 @@
+ Add internal ownership, source cleanup,
+ and any enterprise tier using the worked
+ model below.
+---- PDF page 115 ---
++--- PDF page 117 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE: HARBORLINE DECISION REVIEW
+-104
++106
+ Declared gates and missing outcomes
+ PREDECLARED EXPANSION
+ GATE
+@@ -3379,10 +3402,10 @@
+ A passing point estimate is not a guarantee. The 74 safety challenges are
+ selected stress cases, not a production prevalence sample. Keep the zero
+ count and its selection limits together.
+---- PDF page 116 ---
++--- PDF page 118 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE: HARBORLINE DECISION REVIEW
+-105
++107
+ 7. Mid-pilot incident and response
+ A stale compressor manual passage produced a wrong urgency cue in
+ one draft. The coordinator caught it before submission. Investigation
+@@ -3407,10 +3430,10 @@
+ Residual risk
+ Other manual classes were sampled, not exhaustively verified; source governance
+ remains an operating dependency.
+---- PDF page 117 ---
++--- PDF page 119 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE: HARBORLINE DECISION REVIEW
+-106
++108
+ 8. Ownership and capability
+ AREA
+ CURRENT STATE
+@@ -3449,10 +3472,10 @@
+ over the first twelve months adds $500/month. Expected platform cost
+ uses $10.85 per 100 available requests. No staffing reduction, added
+ billable work, or cash saving has been demonstrated.
+---- PDF page 118 ---
++--- PDF page 120 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE: HARBORLINE DECISION REVIEW
+-107
++109
+ SCENARIO
+ AVAILABLE; USE;
+ MINUTES
+@@ -3498,28 +3521,28 @@
+ Safety/Risk, Vendor, and executive ownership.
+  7
+ State the supported claim and at least five non-claims.
+---- PDF page 119 ---
++--- PDF page 121 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE: HARBORLINE DECISION REVIEW
+-108
++110
+ Guided capstone decision worksheet
+ GUIDED CAPSTONE DECISION WORKSHEET
+ Decision and exact permitted workflow, population, data, actions, and exposure
+ Decisive evidence across service, system, risk, people, economics, and ownership
+ Hard blockers, measurement limitations, uncertainty, and residual risk
+ Stop, revise, extend, or scale recommendation and rationale
+---- PDF page 120 ---
++--- PDF page 122 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE: HARBORLINE DECISION REVIEW
+-109
++111
+ GUIDED CAPSTONE DECISION WORKSHEET
+ Prerequisites, owners, fresh evidence, stop rules, and next review date
+ Handoff and operating cadence
+ What this decision does not establish
+---- PDF page 121 ---
++--- PDF page 123 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE ANSWER KEY
+-110
++112
+ Guided capstone
+ answer key
+ The packet supports more than one carefully bounded implementation
+@@ -3532,10 +3555,10 @@
+ period in the current two queues before considering any expansion of
+ HSP-0.8. Priority, assignment, customer commitments, outbound
+ messages, and autonomous writes stay disabled.
+---- PDF page 122 ---
++--- PDF page 124 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE ANSWER KEY
+-111
++113
+ 2. Read the evidence by track
+ -
+ Workflow: preparation, elapsed time, and complete-first-review improved
+@@ -3571,10 +3594,10 @@
+ cannot be contained, stop the affected exposure. Extend is defensible only
+ after naming the uncertainty and confirming that additional observation
+ will answer it; scale is not supported by this packet.
+---- PDF page 123 ---
++--- PDF page 125 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE ANSWER KEY
+-112
++114
+ Within ten working days of this review, Product brings the repair plan,
+ Finance brings the cost sensitivity, and Risk brings the open controls to
+ the COO. No reply means no new exposure. If approved, run four weeks
+@@ -3606,10 +3629,10 @@
+ governance were not represented.
+ This gate repairs the existing boundary. It does not admit an additional
+ queue.
+---- PDF page 124 ---
++--- PDF page 126 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE ANSWER KEY
+-113
++115
+ 5. Define the next gate
+  1
+ Complete vendor deletion evidence and provider-change rehearsal.
+@@ -3629,10 +3652,10 @@
+ Require Service Operations, Product, IT, Data, Safety/Risk, Vendor
+ owner, and executive owner to accept only the current two-queue repair
+ boundary. Review a separate expansion proposal after the repair gate.
+---- PDF page 125 ---
++--- PDF page 127 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE ANSWER KEY
+-114
++116
+ Handoff plan for the current boundary
+ OWNER
+ ARTIFACT AND ACCEPTANCE
+@@ -3676,10 +3699,10 @@
+ consultant access and support obligations explicit until each owner
+ demonstrates the transferred task. Missing demonstrations keep handoff
+ open even when the files are delivered.
+---- PDF page 126 ---
++--- PDF page 128 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE ANSWER KEY
+-115
++117
+ 6. State the non-claims
+ [ ]
+ The pilot does not establish that AI can automate dispatch.
+@@ -3705,10 +3728,10 @@
+ intake, evidence-retrieval, and drafting service in its existing two queues,
+ if owners fund and authorize that repair. It does not support expansion,
+ autonomous dispatch, booked savings, or a completed handoff.
+---- PDF page 127 ---
++--- PDF page 129 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE SELF-ASSESSMENT
+-116
++118
+ Guided capstone
+ self-assessment
+ Rate each category. Competence requires a defensible boundary in every
+@@ -3756,10 +3779,10 @@
+ Handoff
+ Transfers accepted artifacts, owners, runbooks, cadence, capability, vendor and
+ retirement paths.
+---- PDF page 128 ---
++--- PDF page 130 ---
+ AI CONSULTING PLAYBOOK
+ GUIDED CAPSTONE SELF-ASSESSMENT
+-117
++119
+ Automatic non-passing misconceptions
+ [ ]
+ Treating executive sponsorship or a workshop score as proof of value.
+@@ -3778,10 +3801,10 @@
+ [ ]
+ Calling handoff complete without named owners, acceptance
+ demonstrations, monitoring, rollback, vendor, and retirement paths.
+---- PDF page 129 ---
++--- PDF page 131 ---
+ AI CONSULTING PLAYBOOK
+ APPENDIX A: CONSULTING LIFECYCLE
+-118
++120
+ Appendix A:
+ consulting lifecycle
+ Use this as the front sheet for an engagement or review packet.
+@@ -3829,10 +3852,10 @@
+ Recommend the smallest workflow, population, data, action, and
+ operating boundary actually supported, then name the evidence required
+ for expansion.
+---- PDF page 130 ---
++--- PDF page 132 ---
+ AI CONSULTING PLAYBOOK
+ APPENDIX B: DISCOVERY INTERVIEW AND OBSERVATION GUIDE
+-119
++121
+ Appendix B: discovery
+ interview and
+ observation guide
+@@ -3869,10 +3892,10 @@
+ downstream cost?
+ -
+ What would make you avoid the system even if leaders wanted it used?
+---- PDF page 131 ---
++--- PDF page 133 ---
+ AI CONSULTING PLAYBOOK
+ APPENDIX B: DISCOVERY INTERVIEW AND OBSERVATION GUIDE
+-120
++122
+ Observation prompts
+ [ ]
+ Start and end state; unit of work; eligibility and slice.
+@@ -3891,10 +3914,10 @@
+ [ ]
+ Fact, participant report, interpretation, proposal, and unresolved
+ question recorded separately.
+---- PDF page 132 ---
++--- PDF page 134 ---
+ AI CONSULTING PLAYBOOK
+ APPENDIX C: ASSIST, RECOMMEND, DECIDE, AND ACT
+-121
++123
+ Appendix C: assist,
+ recommend, decide,
+ and act
+@@ -3963,10 +3986,10 @@
+ does not determine the real role. Inspect what data the system reads, what
+ it changes, what the person can see and control, and which outcome
+ follows in practice.
+---- PDF page 133 ---
++--- PDF page 135 ---
+ AI CONSULTING PLAYBOOK
+ APPENDIX D: MEASUREMENT AND ECONOMICS CHEAT SHEET
+-122
++124
+ Appendix D:
+ measurement and
+ economics cheat sheet
+@@ -4033,10 +4056,10 @@
+ Attach the unit, population, period, comparison, version, sample, missing
+ data, uncertainty, important slices, measurement method, protected
+ outcome, and decision boundary.
+---- PDF page 134 ---
++--- PDF page 136 ---
+ AI CONSULTING PLAYBOOK
+ APPENDIX E: GOVERNANCE AND VENDOR QUESTION BANK
+-123
++125
+ Appendix E:
+ governance and vendor
+ question bank
+@@ -4053,7 +4076,9 @@
+ rolled back, and audited?
+ Security
+ How are identity, authorization, isolation, secrets, source-to-sink policy,
+-vulnerabilities, incidents, and supply chain handled?
++vulnerabilities, incidents, and supply chain handled? Which cryptographic updates
++does the contract cover over the life of the equipment? Who pays if the hardware
++must be replaced?
+ Evidence
+ Which representative, challenge, slice, security, human, reliability, cost, and
+ monitoring evidence exists? Who produced and graded it?
+@@ -4074,10 +4099,10 @@
+ complete security, privacy, procurement, employment, accessibility,
+ sector, or legal review. Tailor it to the actual use and accountable
+ reviewers.
+---- PDF page 135 ---
++--- PDF page 137 ---
+ AI CONSULTING PLAYBOOK
+ APPENDIX F: PLAIN-LANGUAGE GLOSSARY
+-124
++126
+ Appendix F:
+ plain-language glossary
+ TERM
+@@ -4128,10 +4153,10 @@
+ Human oversight
+ A designed ability to understand, challenge, decide, stop, and recover; not
+ merely the presence of a person.
+---- PDF page 136 ---
++--- PDF page 138 ---
+ AI CONSULTING PLAYBOOK
+ APPENDIX F: PLAIN-LANGUAGE GLOSSARY
+-125
++127
+ TERM
+ MEANING IN THIS PLAYBOOK
+ Pilot
+@@ -4168,10 +4193,10 @@
+ vendor management, cadence, and accountability.
+ Claim boundary
+ A statement of what the evidence supports and what it does not establish.
+---- PDF page 137 ---
++--- PDF page 139 ---
+ AI CONSULTING PLAYBOOK
+ APPENDIX G: WORKSHEET INDEX
+-126
++128
+ Appendix G:
+ worksheet index
+ Print the worksheets or copy their fields into the client's governed
+@@ -4238,10 +4263,10 @@
+ e
+ Make and defend the complete Harborline
+ recommendation and proof boundary.
+---- PDF page 138 ---
++--- PDF page 140 ---
+ AI CONSULTING PLAYBOOK
+ FURTHER READING AND SOURCE NOTES
+-127
++129
+ Further reading and
+ source notes
+ The playbook favors governing texts, standards bodies, regulators,
+@@ -4266,12 +4291,14 @@
+ trustworthy-AI principles.
+ ISO full requirements are paid; OECD
+ recommendation is non-binding.
+-C6-C11
+-EU AI Act, 2026 amendment,
+-implementation, literacy, privacy.
+-C8 supports the attributed timeline. C6-C7
+-legal bodies and C9 FAQ were unavailable to
+-this check; review current law.
++C6-C11,
++C29-C30
++EU AI Act, implementation dates,
++literacy and privacy.
++C8 covers earlier dates. C29 gives the
++enforcement timeline. C30 is a draft. The
++October review could not access the texts of
++C6, C7 or C9.
+ C12-C15,
+ C21
+ Cyber, secure development, AI
+@@ -4301,10 +4328,22 @@
+ accessible web workflows.
+ Voluntary diligence and testable web
+ criteria; neither establishes every legal duty.
+---- PDF page 139 ---
++--- PDF page 141 ---
+ AI CONSULTING PLAYBOOK
+ FURTHER READING AND SOURCE NOTES
+-128
++130
++SOURCE
++GROUP
++HOW IT IS USED
++STATUS CAUTION
++C31-C32
++Vendor migration plans and the cost
++of replacing equipment.
++C31 addresses U.S. National Security
++Systems. C32 reports no immediate public
++threat and no impact on NIST post-quantum
++standards. The questions are author
++synthesis.
+ [C1] NIST. Artificial Intelligence Risk Management Framework (AI RMF 1.0),
+ January 26, 2023. Voluntary framework. https://www.nist.gov/publications/artif
+ icial-intelligence-risk-management-framework-ai-rmf-10
+@@ -4331,6 +4370,10 @@
+ https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+ [C10] European Union. Regulation (EU) 2016/679, General Data Protection
+ Regulation. https://eur-lex.europa.eu/eli/reg/2016/679/oj
++--- PDF page 142 ---
++AI CONSULTING PLAYBOOK
++FURTHER READING AND SOURCE NOTES
++131
+ [C11] European Data Protection Board. Opinion 28/2024 on AI models and
+ personal data. https://www.edpb.europa.eu/documents/opinion-of-the-board-ar
+ t-64/opinion-282024-on-certain-data-protection-aspects-related-to_en
+@@ -4338,10 +4381,6 @@
+ https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20
+ [C13] NIST SP 800-218A. Secure Software Development Practices for Generative
+ AI, 2024. https://csrc.nist.gov/pubs/sp/800/218/a/final
+---- PDF page 140 ---
+-AI CONSULTING PLAYBOOK
+-FURTHER READING AND SOURCE NOTES
+-129
+ [C14] CISA and UK NCSC. Guidelines for Secure AI System Development, 2023.
+ https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development
+ [C15] OWASP. Top 10 for LLM Applications 2025, released November 2024.
+@@ -4367,16 +4406,16 @@
+ [C22] UK Government. Guidelines for AI Procurement, 2020. https://www.gov.u
+ k/government/publications/guidelines-for-ai-procurement/guidelines-for-ai-pr
+ ocurement
++--- PDF page 143 ---
++AI CONSULTING PLAYBOOK
++FURTHER READING AND SOURCE NOTES
++132
+ [C23] OpenAI. Evaluation best practices, living documentation accessed
+ October 1, 2026.
+ https://developers.openai.com/api/docs/guides/evaluation-best-practices
+ [C24] U.S. Department of Labor. Artificial Intelligence Literacy Framework,
+ 2026. Further reading; source body unavailable at this edition check.
+ https://www.dol.gov/agencies/eta/advisories/ten-07-25
+---- PDF page 141 ---
+-AI CONSULTING PLAYBOOK
+-FURTHER READING AND SOURCE NOTES
+-130
+ [C25] Government of Canada. Algorithmic Impact Assessment tool, current
+ page accessed October 1, 2026. https://www.canada.ca/en/government/system/d
+ igital-government/digital-government-innovations/responsible-use-ai/automate
+@@ -4390,9 +4429,53 @@
+ sponsible-ai_41671712-en.html
+ [C28] W3C. Web Content Accessibility Guidelines (WCAG) 2.2. Testable web
+ criteria; evaluate the actual workflow. https://www.w3.org/TR/WCAG22/
++[C29] European Commission. The enforcement framework of the AI Act.
++Updated December 2, 2026.
++https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act
++[C30] European Commission. Guidelines for providers and deployers of AI
++high-risk systems. Updated December 1, 2026. Draft, non-binding guidance.
++https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-high-risk-systems
++[C31] U.S. National Security Agency. NSA Advises Immediate Transition to
++Post-Quantum Cryptography to Protect National Security Systems. December 2,
++2026. https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Releas
++e-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryp
++tography-to-protect-nation/
++[C32] Anthropic and OpenAI. Joint statement on recent advances in
++cryptography. December 5, 2026.
++https://www.anthropic.com/news/joint-statement-cryptography
++--- PDF page 144 ---
++AI CONSULTING PLAYBOOK
++FURTHER READING AND SOURCE NOTES
++133
+ DECISION: You are finished when ownership and the claim are bounded
+ A strong AI consulting engagement does not end with a roadmap, a
+ demonstration, or a maturity score. It ends with a named decision, a
+ supported boundary, credible evidence, unresolved risk, accountable
+ owners, an operating cadence, and a client able to continue without the
+ consultant.
++--- PDF page 145 ---
++AI CONSULTING PLAYBOOK
++CHANGELOG
++134
++Changelog
++Compared with version 1.0.2, published 2026-11-08.
++Correction or clarification. Check the December 2, 2026 EU AI Act
++prohibitions before a pilot starts.
++The later high-risk dates do not tell you whether the proposed use is
++allowed today.
++Primary source
++Primary source
++Addition. Ask vendors for a cryptographic inventory and a dated
++post-quantum migration plan when the risk warrants it.
++Buyers need to know when a change of algorithm could force them to
++replace equipment.
++Primary source
++Primary source
++Correction or clarification. Updated the AI Evaluation and Production
++AI Engineering links and displayed addresses in the PDFs.
++The previous host no longer resolved. Both links now open the current
++handbooks on Surfaces.
++Primary source
++Primary source
++Previous Daytime PDF SHA-256:
++cd1c8e8b7704a4f6497027454f858247fdc98bfc7356ca5833630135048f59d4

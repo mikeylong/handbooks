@@ -561,6 +561,18 @@ export const CITATION_GROUPS = [
         "accessed": false
       },
       {
+        "label": "SAFE-19",
+        "citation": "National Security Agency. \"NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems.\" 2 December 2026.",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "accessed": true
+      },
+      {
+        "label": "SAFE-20",
+        "citation": "Anthropic and OpenAI. \"Joint statement from Anthropic and OpenAI on recent advances in cryptography.\" 5 December 2026.",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "accessed": true
+      },
+      {
         "label": "PRIV-01",
         "citation": "developers.openai.com. \"OpenAI data controls.\" not stated.",
         "url": "https://developers.openai.com/api/docs/guides/your-data",
@@ -606,7 +618,7 @@ export const CITATION_GROUPS = [
         "label": "NOV23-25",
         "citation": "platform.claude.com. Self-hosted Claude Managed Agents.",
         "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted",
-        "accessed": true
+        "accessed": false
       }
     ]
   },
@@ -830,8 +842,11 @@ export const SECTION_SOURCES = {
       "SAFE-09",
       "MOD-04",
       "ORIG-14",
-      "ORIG-15"
-    ]
+      "ORIG-15",
+      "SAFE-19",
+      "SAFE-20"
+    ],
+    "note": "Author synthesis. The migration owner and vendor test are practical ways to apply NSA guidance to an AI deployment."
   },
   "20": {
     "labels": [

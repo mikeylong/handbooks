@@ -1677,5 +1677,12 @@ export const INDEX_ENTRIES = [
       "multimodal-input-budgets",
       "quotas"
     ]
+  },
+  {
+    "id": "post-quantum-cryptography",
+    "label": "Post-quantum cryptography",
+    "sections": [
+      19
+    ]
   }
 ];

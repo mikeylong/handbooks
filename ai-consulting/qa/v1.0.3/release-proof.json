@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "crossRenderer": [
+    {
+      "theme": "light",
+      "sha256": "bec3b733bb2712f5beae1b53f52b9af1ae997aeb6d3982736aa8dbbd4f451426",
+      "pages": 145,
+      "status": "passed",
+      "renderers": [
+        "poppler",
+        "pdfkit"
+      ]
+    },
+    {
+      "theme": "dark",
+      "sha256": "0e34d9dccc47920411b8b7a15d8e6f58e24bc462e01096ca74c6e93982ca83b3",
+      "pages": 145,
+      "status": "passed",
+      "renderers": [
+        "poppler",
+        "pdfkit"
+      ]
+    }
+  ],
+  "crossRendererReportSha256": "d0e78a3465de0588eed0e4f5e2e45f4ba8ea1e8acdc70d8f1323c315c529f409",
+  "visualReview": "passed",
+  "visualReportSha256": "9f9206c30a2563ad763c022c5a7ee5b660ee9ba58b5e523ece6482cc93589e68",
+  "visualFindings": [
+    "AC-02",
+    "AC-03"
+  ],
+  "browser": {
+    "status": "passed",
+    "version": "1.0.3",
+    "daytimeSha256": "bec3b733bb2712f5beae1b53f52b9af1ae997aeb6d3982736aa8dbbd4f451426",
+    "lateNightSha256": "0e34d9dccc47920411b8b7a15d8e6f58e24bc462e01096ca74c6e93982ca83b3",
+    "lifecycle": {
+      "vm_deleted": true,
+      "runtime_deleted": true,
+      "evidence_complete": true,
+      "evidence_verified": true
+    },
+    "report": {
+      "path": "qa/v1.0.3/weekly-review/browser-report.json",
+      "sha256": "2f28553188549ddb386a7d4681d53a2cdf4c59ca7457baaed12f095fd12f375b"
+    }
+  }
+}

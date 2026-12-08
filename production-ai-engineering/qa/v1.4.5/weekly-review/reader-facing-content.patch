@@ -1,0 +1,479 @@
+--- previous/production-ai-engineering-v1.4.4-2026-11-23.pdf
++++ candidate/daytime.pdf
+@@ -2,7 +2,7 @@
+ ProductionAIEngineering
+ A Handbook for Building Reliable LLM Systems
+ Michael Long, surfaces.systems
+-November 23, 2026 · Version 1.4.4
++December 8, 2026 · Version 1.4.5
+ --- PDF page 2 ---
+ Engineering the whole system
+ Production AI engineering is a systems discipline. This handbook lays
+@@ -1637,6 +1637,27 @@
+ API changelog[MOD-04] now documents expiry and maximum-lifetime
+ controls, turning credential age from an inventory field into an
+ enforceable policy.
++If your vendor changes the algorithm it uses to sign firmware, can the
++servers you already own verify the next update? Inventory the public-
++key algorithms you rely on to protect model traffic and stored data and to
++verify signatures on model artifacts and firmware. Record how long the
++data must stay confidential and how long each device will remain in
++service. Name a migration owner for each dependency. Ask each
++provider what it can update in place, what requires new hardware, and
++how it tested the transition.
++The NSA[SAFE-19] urges owners, operators, and vendors of National
++Security Systems to accelerate the move to post-quantum cryptography.
++For other deployments, apply your sector's requirements and assess
++which dependencies are vulnerable to quantum attacks. Give priority to
++data that must stay confidential for years and devices you cannot update
++PRODUCTION AI ENGINEERING
++BUILD SAFETY INTO THE ARCHITECTURE
++59
++--- PDF page 63 ---
++in the field. Anthropic and OpenAI[SAFE-20] reported mathematical
++weaknesses in some existing cryptography. They said the weaknesses
++pose no immediate threat to the public and do not affect NIST's post-
++quantum standards.
+ Treat agent skills, instruction bundles, and reusable workflow packages
+ as executable supply-chain inputs. Pin the exact source and digest.
+ Review transitive files and scripts, minimize installation and runtime
+@@ -1650,10 +1671,6 @@
+ tokens and per-client consent. Treat OAuth metadata, discovery
+ documents, and registration endpoints as untrusted network input.
+ Allowlist schemes and destinations, block private and link-local ranges
+-PRODUCTION AI ENGINEERING
+-BUILD SAFETY INTO THE ARCHITECTURE
+-59
+---- PDF page 63 ---
+ after DNS resolution, disable unsafe redirect following, and revalidate
+ every redirect hop. The MCP authorization specification[AUTH-01] and
+ security best practices[AUTH-02] make these boundaries explicit.
+@@ -1663,7 +1680,13 @@
+ and human approval. For the broader governance and risk context, use
+ the NIST Generative AI Profile[SAFE-03].
+ SOURCES [SAFE-01] [SAFE-02] [SAFE-03] [AUTH-01] [AUTH-02] [AUTH-03] [EVAL-06] [ORIG-05]
+-[SAFE-09] [MOD-04] [ORIG-14] [ORIG-15]
++[SAFE-09] [MOD-04] [ORIG-14] [ORIG-15] [SAFE-19] [SAFE-20]
++Author synthesis. The migration owner and vendor test are practical ways to apply NSA guidance to an AI
++deployment.
++PRODUCTION AI ENGINEERING
++BUILD SAFETY INTO THE ARCHITECTURE
++60
++--- PDF page 64 ---
+ Multi-tenant isolation and cache safety
+ Carry tenant identity through every layer of the system. Appending it at
+ the UI does not create an isolation boundary.
+@@ -1680,10 +1703,6 @@
+ response-affecting policy, corpus, prompt, model, schema, and
+ freshness version; reauthorize provenance on every hit and purge
+ entries after ACL, role, user, or document changes;
+-PRODUCTION AI ENGINEERING
+-BUILD SAFETY INTO THE ARCHITECTURE
+-60
+---- PDF page 64 ---
+ require exact-token matching plus runtime ownership and refcount
+ isolation for prefix/KV reuse; a provider organization or project is not
+ an application tenant boundary;
+@@ -1692,6 +1711,10 @@
+ scoped until verified, inventory every reachable route, disable
+ unused compatibility, administration, metrics, and profiling APIs,
+ and negative-test access;
++PRODUCTION AI ENGINEERING
++BUILD SAFETY INTO THE ARCHITECTURE
++61
++--- PDF page 65 ---
+ treat model repositories, processor and tokenizer code, custom
+ operators, and conversion steps as executable supply-chain inputs;
+ allow only reviewed, digest-pinned artifacts, and load or convert
+@@ -1716,13 +1739,13 @@
+ regression-test the affected endpoints under concurrent tenants; the
+ vLLM negative-token-ID advisory[SAFE-11] demonstrates why checking
+ only the upper bound is insufficient;
+-PRODUCTION AI ENGINEERING
+-BUILD SAFETY INTO THE ARCHITECTURE
+-61
+---- PDF page 65 ---
+ do not let request fields select a decoder, kernel, plugin, adapter, or
+ other privileged backend unless an operator allowlisted it and
+ included it in startup resource reservation and isolation policy;
++PRODUCTION AI ENGINEERING
++BUILD SAFETY INTO THE ARCHITECTURE
++62
++--- PDF page 66 ---
+ treat agent runtimes, sandbox provisioners, gateways and proxies,
+ bridges, installers, updaters, and inference services as privileged
+ policy-enforcement code; pin and patch them, verify certificates and
+@@ -1752,12 +1775,12 @@
+ and request-local state before reuse;
+ isolate background jobs, queues, temporary files, sandboxes, logs,
+ traces, and eval environments;
+-PRODUCTION AI ENGINEERING
+-BUILD SAFETY INTO THE ARCHITECTURE
+-62
+---- PDF page 66 ---
+ enforce tenant quotas for requests, context, KV memory, tools, and
+ cost;
++PRODUCTION AI ENGINEERING
++BUILD SAFETY INTO THE ARCHITECTURE
++63
++--- PDF page 67 ---
+ test deleted users, changed roles, revoked documents, cache hits
+ after ACL changes, and concurrent tenants;
+ seed cross-tenant canaries and alert if they are retrieved, generated,
+@@ -1773,15 +1796,15 @@
+ Author synthesis: the isolation checklist spans the cited permission and tenancy boundaries.
+ PRODUCTION AI ENGINEERING
+ BUILD SAFETY INTO THE ARCHITECTURE
+-63
+---- PDF page 67 ---
++64
++--- PDF page 68 ---
+ CHAPTER 11
+ Choose Whatto Change
+ Measure the constraint first. Change the part of the system that
+ causes it, then verify what happened to quality, latency, cost,
+ and reliability.
+-64
+---- PDF page 68 ---
++65
++--- PDF page 69 ---
+ In-context learning, RAG, fine-tuning, and
+ distillation
+ Choose the method based on what has to change.
+@@ -1854,8 +1877,8 @@
+ capability loss
+ PRODUCTION AI ENGINEERING
+ CHOOSE WHAT TO CHANGE
+-65
+---- PDF page 69 ---
++66
++--- PDF page 70 ---
+ 4. Route simpler cases to smaller models only when evals show that it
+ is safe.
+ 5. Fine-tune persistent behavior gaps with clean representative data.
+@@ -1913,8 +1936,8 @@
+ loss
+ PRODUCTION AI ENGINEERING
+ CHOOSE WHAT TO CHANGE
+-66
+---- PDF page 70 ---
++67
++--- PDF page 71 ---
+ Change one major variable at a time when you can. If you combine a
+ model swap with a prompt rewrite, a new retriever, quantization, and a
+ router change, you will have almost no way to attribute a regression.
+@@ -1960,15 +1983,15 @@
+ cost
+ PRODUCTION AI ENGINEERING
+ CHOOSE WHAT TO CHANGE
+-67
+---- PDF page 71 ---
++68
++--- PDF page 72 ---
+ CHAPTER 12
+ Design forProductionFailure
+ Production systems fail in predictable ways. The final chapter turns
+ those patterns into checks, operating decisions, and a practical
+ learning order.
+-68
+---- PDF page 72 ---
++69
++--- PDF page 73 ---
+ Production failure matrix
+ Before launch, define a detection signal, containment path, and
+ regression test for every known failure.
+@@ -2062,8 +2085,8 @@
+ progress evals
+ PRODUCTION AI ENGINEERING
+ DESIGN FOR PRODUCTION FAILURE
+-69
+---- PDF page 73 ---
++70
++--- PDF page 74 ---
+ SOURCES [OUT-01] [TOOL-01] [SERV-01] [EVAL-02] [SAFE-01] [TEN-01]
+ Author synthesis: the failure matrix combines the controls in sections 4–20.
+ Production readiness checklist
+@@ -2122,8 +2145,8 @@
+ release gates
+ PRODUCTION AI ENGINEERING
+ DESIGN FOR PRODUCTION FAILURE
+-70
+---- PDF page 74 ---
++71
++--- PDF page 75 ---
+ Contract and harness
+ Success, partial, refused, blocked, degraded, and failed states are
+ defined.
+@@ -2153,8 +2176,8 @@
+ regression suite.
+ PRODUCTION AI ENGINEERING
+ DESIGN FOR PRODUCTION FAILURE
+-71
+---- PDF page 75 ---
++72
++--- PDF page 76 ---
+ Outputs, tools, and agents
+ Structured outputs pass syntax, schema, semantic, authorization,
+ and result checks.
+@@ -2181,8 +2204,8 @@
+ Drift dashboards and rollback procedures are exercised.
+ PRODUCTION AI ENGINEERING
+ DESIGN FOR PRODUCTION FAILURE
+-72
+---- PDF page 76 ---
++73
++--- PDF page 77 ---
+ Security and tenancy
+ Untrusted content is never treated as authority merely because it is
+ in context.
+@@ -2203,8 +2226,8 @@
+ Author synthesis: the operating guidance is recast as a production-readiness checklist.
+ PRODUCTION AI ENGINEERING
+ DESIGN FOR PRODUCTION FAILURE
+-73
+---- PDF page 77 ---
++74
++--- PDF page 78 ---
+ Recommended learning order
+ 1. Define success and build a small golden set.
+ 2. Build the deterministic harness: state, schemas, tools, budgets, and
+@@ -2223,8 +2246,8 @@
+ Author synthesis: the learning order follows the sequence I would use to build the system.
+ PRODUCTION AI ENGINEERING
+ DESIGN FOR PRODUCTION FAILURE
+-74
+---- PDF page 78 ---
++75
++--- PDF page 79 ---
+ APPENDIX A
+ Notes and Sources
+ This handbook grew out of my Production AI Engineering Field Guide, which
+@@ -2252,8 +2275,8 @@
+ The KV footprint example follows directly from the model architecture.
+ Continuous batching, paged attention, and goodput
+ [SERV-02] [SERV-03] [SERV-04] [SERV-07]
+-75
+---- PDF page 79 ---
++76
++--- PDF page 80 ---
+ Speculative decoding, quantization, and distillation
+ [SPEC-01] [QUANT-02] [DIST-01] [REV-52]
+ Author synthesis: the comparison maps each technique to the bottleneck it changes.
+@@ -2285,13 +2308,15 @@
+ Attribute cost to the whole workflow
+ [COST-01] [COST-02] [OBS-01] [OBS-03] [COST-03] [MOD-04] [CACHE-01] [PRIV-01]
+ Author synthesis: the journey-cost formula ties spend to a completed user outcome.
++PRODUCTION AI ENGINEERING
++NOTES AND SOURCES
++77
++--- PDF page 81 ---
+ Safety engineering and permission boundaries
+ [SAFE-01] [SAFE-02] [SAFE-03] [AUTH-01] [AUTH-02] [AUTH-03] [EVAL-06] [ORIG-05] [SAFE-09] [MOD-04] [ORIG-14]
+-[ORIG-15]
+-PRODUCTION AI ENGINEERING
+-NOTES AND SOURCES
+-76
+---- PDF page 80 ---
++[ORIG-15] [SAFE-19] [SAFE-20]
++Author synthesis. The migration owner and vendor test are practical ways to apply NSA guidance to
++an AI deployment.
+ Multi-tenant isolation and cache safety
+ [TEN-01] [AUTH-01] [AUTH-02] [SAFE-03] [SAFE-04] [SAFE-05] [SAFE-06] [SAFE-07] [SAFE-08] [SAFE-09] [SERV-08]
+ [MOD-02] [MOD-04] [SAFE-11] [SAFE-12] [SAFE-13] [SAFE-14] [SAFE-15] [SAFE-16] [SAFE-17] [SAFE-18] [MOD-01] [REV-
+@@ -2318,14 +2343,14 @@
+ anthropic.com/engineering/effective-context-engineering-for-ai-agents
+ Cited in The full system, Context engineering, not long prompts, In-context learning, RAG, fine-tuning,
+ and distillation
++PRODUCTION AI ENGINEERING
++NOTES AND SOURCES
++78
++--- PDF page 82 ---
+ [CTX-02] Liu, Nelson F., et al. "Lost in the Middle: How Language Models Use
+ Long Contexts." Transactions of the Association for Computational
+ Linguistics 12 (2024): 157-173.
+ aclanthology.org/2024.tacl-1.9 Cited in Context engineering, not long prompts
+-PRODUCTION AI ENGINEERING
+-NOTES AND SOURCES
+-77
+---- PDF page 81 ---
+ [AGT-01] Anthropic. "Building effective agents." 19 December 2024.
+ anthropic.com/engineering/building-effective-agents
+ Cited in The full system, Prompt engineering is one part of the harness, Agent guardrails, budgets, and
+@@ -2356,14 +2381,14 @@
+ [TOOL-04] Kujanpaa, Kalle, et al. "Compiling Agentic Workflows into Deterministic
+ Tools for Production Reliability." arXiv:2607.08010, 2026.
+ arxiv.org/abs/2607.08010 Cited in Reliable function and tool calling
++PRODUCTION AI ENGINEERING
++NOTES AND SOURCES
++79
++--- PDF page 83 ---
+ [MCP-01] Model Context Protocol. "Key Changes in the 2026-07-28 Specification."
+ 28 July 2026.
+ blog.modelcontextprotocol.io/posts/2026-07-28
+ Cited in Reliable function and tool calling, Model routing and degraded mode
+-PRODUCTION AI ENGINEERING
+-NOTES AND SOURCES
+-78
+---- PDF page 82 ---
+ [MCP-02] Model Context Protocol. "Key Changes." Protocol specification, 28 July
+ 2026.
+ modelcontextprotocol.io/specification/2026-07-28/changelog
+@@ -2395,16 +2420,16 @@
+ documentation.
+ platform.claude.com/docs/en/release-notes/overview
+ Cited in Model routing and degraded mode, Multi-tenant isolation and cache safety
++PRODUCTION AI ENGINEERING
++NOTES AND SOURCES
++80
++--- PDF page 84 ---
+ [MOD-03] Amazon Web Services. "Amazon Bedrock model lifecycle." AWS
+ documentation.
+ docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle.html
+ Cited in Model routing and degraded mode
+-PRODUCTION AI ENGINEERING
+-NOTES AND SOURCES
+-79
+---- PDF page 83 ---
+-[MOD-04] OpenAI. "API changelog." OpenAI API documentation. Accessed 23
+-November 2026.
++[MOD-04] OpenAI. "API changelog." OpenAI API documentation. Accessed 8
++December 2026.
+ developers.openai.com/api/docs/changelog
+ Cited in Model routing and degraded mode, Attribute cost to the whole workflow, Safety engineering
+ and permission boundaries, Multi-tenant isolation and cache safety
+@@ -2435,8 +2460,8 @@
+ Cited in Model routing and degraded mode
+ PRODUCTION AI ENGINEERING
+ NOTES AND SOURCES
+-80
+---- PDF page 84 ---
++81
++--- PDF page 85 ---
+ Serving and compression
+ [SERV-01] Kwon, Woosuk, et al. "Efficient Memory Management for Large
+ Language Model Serving with PagedAttention." SOSP 2023.
+@@ -2470,8 +2495,8 @@
+ github.com/vllm-project/vllm/releases/tag/v0.28.0 Cited in Multi-tenant isolation and cache safety
+ PRODUCTION AI ENGINEERING
+ NOTES AND SOURCES
+-81
+---- PDF page 85 ---
++82
++--- PDF page 86 ---
+ [SPEC-01] Leviathan, Yaniv, Matan Kalman, and Yossi Matias. "Fast Inference from
+ Transformers via Speculative Decoding." ICML 2023.
+ proceedings.mlr.press/v202/leviathan23a.html
+@@ -2507,8 +2532,8 @@
+ Cited in RAG architecture, In-context learning, RAG, fine-tuning, and distillation
+ PRODUCTION AI ENGINEERING
+ NOTES AND SOURCES
+-82
+---- PDF page 86 ---
++83
++--- PDF page 87 ---
+ [RAG-02] Elastic. "Hybrid search." Elastic documentation.
+ elastic.co/docs/solutions/search/hybrid-search Cited in RAG architecture
+ [RAG-03] Microsoft. "Grounding Data Design for AI Workloads on Azure." Azure
+@@ -2543,8 +2568,8 @@
+ aclanthology.org/2023.emnlp-main.398 Cited in Retrieval and answer evals
+ PRODUCTION AI ENGINEERING
+ NOTES AND SOURCES
+-83
+---- PDF page 87 ---
++84
++--- PDF page 88 ---
+ [EVAL-01] Zheng, Lianmin, et al. "Judging LLM-as-a-Judge with MT-Bench and
+ Chatbot Arena." NeurIPS 2023 Datasets and Benchmarks.
+ papers.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef225...
+@@ -2583,8 +2608,8 @@
+ arxiv.org/abs/2609.04198 Cited in Evals as the release contract
+ PRODUCTION AI ENGINEERING
+ NOTES AND SOURCES
+-84
+---- PDF page 88 ---
++85
++--- PDF page 89 ---
+ [ORIG-13] "Agents' Overreliance on Unreliable Tools." arXiv:2609.05587v2, 26
+ September 2026.
+ arxiv.org/abs/2609.05587 Cited in Reliable function and tool calling
+@@ -2616,8 +2641,8 @@
+ arxiv.org/abs/2608.28044 Cited in Attribute cost to the whole workflow
+ PRODUCTION AI ENGINEERING
+ NOTES AND SOURCES
+-85
+---- PDF page 89 ---
++86
++--- PDF page 90 ---
+ [OBS-02] National Institute of Standards and Technology. "Measure." AI Risk
+ Management Framework Playbook.
+ airc.nist.gov/airmf-resources/playbook/measure
+@@ -2649,8 +2674,8 @@
+ Cited in Multi-tenant isolation and cache safety
+ PRODUCTION AI ENGINEERING
+ NOTES AND SOURCES
+-86
+---- PDF page 90 ---
++87
++--- PDF page 91 ---
+ [SAFE-05] vLLM Project. "LlavaOnevision2 processor loader executes attacker
+ model code with trust_remote_code=False." GHSA-3c86-2m5g-59q7, 28
+ August 2026.
+@@ -2688,8 +2713,8 @@
+ Cited in Multi-tenant isolation and cache safety
+ PRODUCTION AI ENGINEERING
+ NOTES AND SOURCES
+-87
+---- PDF page 91 ---
++88
++--- PDF page 92 ---
+ [SAFE-13] vLLM Project. "Audio compressed-size path can bypass resource limits."
+ GHSA-jcq2-4gch-5qhf, September 2026.
+ github.com/vllm-project/vllm/security/advisories/GHSA-jcq2-4gch-5qhf
+@@ -2714,6 +2739,20 @@
+ pfhr-6j48, September 2026.
+ github.com/vllm-project/vllm/security/advisories/GHSA-5fj9-pfhr-6j48
+ Cited in Multi-tenant isolation and cache safety
++[SAFE-19] National Security Agency. "NSA Advises Immediate Transition to Post-
++Quantum Cryptography to Protect National Security Systems." 2
++December 2026. Accessed 8 December 2026.
++nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Artic...
++Cited in Safety engineering and permission boundaries
++[SAFE-20] Anthropic and OpenAI. "Joint statement from Anthropic and OpenAI on
++recent advances in cryptography." 5 December 2026. Accessed 8
++December 2026.
++anthropic.com/news/joint-statement-cryptography
++Cited in Safety engineering and permission boundaries
++PRODUCTION AI ENGINEERING
++NOTES AND SOURCES
++89
++--- PDF page 93 ---
+ [PRIV-01] developers.openai.com. "OpenAI data controls." not stated.
+ developers.openai.com/api/docs/guides/your-data Cited in Attribute cost to the whole workflow
+ [REV-52] github.com/vllm-project/vllm. "vLLM v0.33.0 release." 2026-11-
+@@ -2724,10 +2763,6 @@
+ 2026-10-29.
+ alignment.openai.com/how-we-detect-frontier-model-misalignment
+ Cited in LLM observability as a first-class discipline
+-PRODUCTION AI ENGINEERING
+-NOTES AND SOURCES
+-88
+---- PDF page 92 ---
+ [REV-50] openai.com. "OpenAI frontier training containment." 2026-10-23.
+ openai.com/index/securing-our-frontier-model-training-environment
+ Cited in LLM observability as a first-class discipline
+@@ -2740,8 +2775,7 @@
+ [NOV09-62] OpenAI Alignment Research. "Eval-production behavior gaps in agent
+ safety and the role of eval-awareness." 2026-11-03.
+ alignment.openai.com/eval-production-behavior-gap Cited in Evals as the release contract
+-[NOV23-25] platform.claude.com. Self-hosted Claude Managed Agents. Accessed 23
+-November 2026.
++[NOV23-25] platform.claude.com. Self-hosted Claude Managed Agents.
+ platform.claude.com/docs/en/managed-agents/self-hosted
+ Cited in Model routing and degraded mode
+ Model adaptation
+@@ -2751,4 +2785,4 @@
+ Diagnosing the four-way tradeoff, Recommended learning order
+ PRODUCTION AI ENGINEERING
+ NOTES AND SOURCES
+-89
++90
