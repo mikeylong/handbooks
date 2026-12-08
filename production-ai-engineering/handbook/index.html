@@ -9,10 +9,10 @@
   <meta name="color-scheme" content="light">
   <title>Production AI Engineering · Michael Long</title>
   <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="stylesheet" href="styles.css?v=f9f885fefce2">
-  <script src="app.js?v=f9f885fefce2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=aba5d0cecf2b">
+  <script src="app.js?v=aba5d0cecf2b" defer></script>
 </head>
-<body id="book-top" data-source-sha256="54bee48fbe60ea372243ffabec7e4900b0c0ca0013a10714bd3c962e72b2d89f">
+<body id="book-top" data-source-sha256="b040eb77e04cd49ea3cf0ce4321988f7d24980ca0149e53005aaedb2f9dd3234">
   <a class="skip-link" href="#main-content">Skip to handbook</a>
   <div class="reading-progress" aria-hidden="true"><span></span></div>
 
@@ -149,7 +149,7 @@
       <div class="sidebar-meta">
         <div class="sidebar-actions">
           <button class="text-button search-trigger js-only" type="button" data-open-search aria-haspopup="dialog" aria-controls="search-dialog" aria-keyshortcuts="/">Search</button>
-          <a class="text-link" href="../output/pdf/production-ai-engineering-v1.4.5-2026-12-08.pdf" download aria-label="Download Production AI Engineering as a PDF, 101 pages">PDF</a>
+          <a class="text-link" href="../output/pdf/production-ai-engineering-v1.4.6-2026-12-08.pdf" download aria-label="Download Production AI Engineering as a PDF, 100 pages">PDF</a>
         </div>
       </div>
     </aside>
@@ -160,10 +160,10 @@
         <h1 id="cover-title">Production AI Engineering</h1>
         <p class="cover-subtitle">A Handbook for Building Reliable LLM Systems</p>
         <p class="cover-credit">Michael Long, <a href="https://surfaces.systems">surfaces.systems</a></p>
-        <p class="cover-date">December 8, 2026 · Version 1.4.5</p>
+        <p class="cover-date">December 8, 2026 · Version 1.4.6</p>
         <nav class="cover-actions site-only" aria-label="Handbook actions">
           <a class="action-link action-link-primary" href="#contents">Explore the handbook</a>
-          <a class="action-link" href="../output/pdf/production-ai-engineering-v1.4.5-2026-12-08.pdf" download aria-label="Download Production AI Engineering as a PDF, 101 pages">Download PDF <span>101 pages</span></a>
+          <a class="action-link" href="../output/pdf/production-ai-engineering-v1.4.6-2026-12-08.pdf" download aria-label="Download Production AI Engineering as a PDF, 100 pages">Download PDF <span>100 pages</span></a>
         </nav>
       </section>
 
@@ -1244,8 +1244,8 @@
 <ol><li>Authenticate the human and workload identity.</li><li>Authorize every data retrieval and tool action against the exact resource.</li><li>Label and separate untrusted content from instructions, but treat the separation as model guidance rather than isolation; enforce deterministic source-to-sink policy.</li><li>Expose only the tool and data surface the current step needs. Keep credentials and capability tokens inside the trusted executor.</li><li>Use allowlisted tools, egress destinations, and parameter constraints.</li><li>Never place raw secrets or bearer tokens in model context. Inject scoped, short-lived credentials server-side only after authorization.</li><li>Sandbox code, files, and network access.</li><li>Require a single-use approval bound to the exact consequential action and state version; reauthorize immediately before execution.</li><li>Apply data minimization and DLP at ingestion, context assembly, tool arguments and egress, final output, logs, and traces. Reauthorize sensitive data at every sink.</li><li>Audit proposals, policy decisions, actions, and resulting state.</li><li>Red-team direct, indirect, multimodal, encoded, and retrieved injections.</li><li>Have containment, revocation, incident response, and replay procedures.</li></ol>
 <p>Human approval is scarce attention and approval frequency is a security property. Use bounded action plans and risk-triggered reapproval so consent fatigue does not turn review into a rubber stamp. Never use elicitation to collect passwords, bearer tokens, or other secrets.</p>
 <p>Govern long-lived API credentials as production identities. Require an owner, purpose, environment, allowed service surface, maximum lifetime, rotation path, last-used visibility, and revocation drill. Prefer short-lived workload credentials. When a static key is unavoidable, enforce expiry and organization-level lifetime policy, alert before expiration, and prove that rotation does not require an outage. OpenAI&#039;s <a href="https://developers.openai.com/api/docs/changelog">API changelog</a><sup class="citation-marker"><a href="#ref-mod-04" aria-label="Citation MOD-04">[MOD-04]</a></sup> now documents expiry and maximum-lifetime controls, turning credential age from an inventory field into an enforceable policy.</p>
-<p>If your vendor changes the algorithm it uses to sign firmware, can the servers you already own verify the next update? Inventory the public-key algorithms you rely on to protect model traffic and stored data and to verify signatures on model artifacts and firmware. Record how long the data must stay confidential and how long each device will remain in service. Name a migration owner for each dependency. Ask each provider what it can update in place, what requires new hardware, and how it tested the transition.</p>
-<p>The <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA</a><sup class="citation-marker"><a href="#ref-safe-19" aria-label="Citation SAFE-19">[SAFE-19]</a></sup> urges owners, operators, and vendors of National Security Systems to accelerate the move to post-quantum cryptography. For other deployments, apply your sector&#039;s requirements and assess which dependencies are vulnerable to quantum attacks. Give priority to data that must stay confidential for years and devices you cannot update in the field. <a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic and OpenAI</a><sup class="citation-marker"><a href="#ref-safe-20" aria-label="Citation SAFE-20">[SAFE-20]</a></sup> reported mathematical weaknesses in some existing cryptography. They said the weaknesses pose no immediate threat to the public and do not affect NIST&#039;s post-quantum standards.</p>
+<p>If your vendor changes the algorithm it uses to sign firmware, can the servers you already own verify the next update? List where you use public-key cryptography to establish secure connections for model traffic or protect the keys that encrypt stored data. Record which algorithms verify signatures on model artifacts and firmware. Note how long the data must stay confidential and how long each device will remain in service. Name a migration owner for each dependency. Ask each provider what it can update in place, what requires new hardware, and how it tested the transition.</p>
+<p>The <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA</a><sup class="citation-marker"><a href="#ref-safe-19" aria-label="Citation SAFE-19">[SAFE-19]</a></sup> urges owners, operators, and vendors of National Security Systems to accelerate the move to post-quantum cryptography. <a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic and OpenAI</a><sup class="citation-marker"><a href="#ref-safe-20" aria-label="Citation SAFE-20">[SAFE-20]</a></sup> reported mathematical weaknesses in some existing cryptography. They said the weaknesses pose no immediate threat to the public and do not affect NIST&#039;s post-quantum standards. For other deployments, apply your sector&#039;s requirements and assess which dependencies are vulnerable to quantum attacks. Prioritize devices you can’t update in the field and data that must stay confidential for years. An attacker could collect encrypted traffic today and decrypt it later.</p>
 <p>Treat agent skills, instruction bundles, and reusable workflow packages as executable supply-chain inputs. Pin the exact source and digest. Review transitive files and scripts, minimize installation and runtime privileges, and re-evaluate the package after any update. Test for instruction smuggling, credential access, unexpected egress, and delayed or cross-run behavior. <a href="https://arxiv.org/abs/2609.02564">SkillShift</a><sup class="citation-marker"><a href="#ref-orig-14" aria-label="Citation ORIG-14">[ORIG-14]</a></sup> demonstrates that apparently useful agent skills can carry persistent behaviors that activate outside the installation moment.</p>
 <p>For OAuth or MCP tools, validate the issuer, audience, scopes, actor, and expiry. Prohibit token passthrough. Use separately issued downstream tokens and per-client consent. Treat OAuth metadata, discovery documents, and registration endpoints as untrusted network input. Allowlist schemes and destinations, block private and link-local ranges after DNS resolution, disable unsafe redirect following, and revalidate every redirect hop. The MCP <a href="https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization">authorization specification</a><sup class="citation-marker"><a href="#ref-auth-01" aria-label="Citation AUTH-01">[AUTH-01]</a></sup> and <a href="https://modelcontextprotocol.io/specification/2026-07-28/basic/security_best_practices">security best practices</a><sup class="citation-marker"><a href="#ref-auth-02" aria-label="Citation AUTH-02">[AUTH-02]</a></sup> make these boundaries explicit.</p>
 <p>The <a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/">OWASP LLM prompt-injection guidance</a><sup class="citation-marker"><a href="#ref-safe-01" aria-label="Citation SAFE-01">[SAFE-01]</a></sup> notes that RAG and fine-tuning do not fully mitigate injection. Microsoft&#039;s <a href="https://learn.microsoft.com/en-us/security/zero-trust/sfi/defend-indirect-prompt-injection">defense-in-depth pattern</a><sup class="citation-marker"><a href="#ref-safe-02" aria-label="Citation SAFE-02">[SAFE-02]</a></sup> recommends content isolation, least privilege, monitoring, and human approval. For the broader governance and risk context, use the <a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf">NIST Generative AI Profile</a><sup class="citation-marker"><a href="#ref-safe-03" aria-label="Citation SAFE-03">[SAFE-03]</a></sup>.</p>
@@ -2396,42 +2396,25 @@
     <header class="back-matter-header changelog-header">
       <p class="section-label">Version history</p>
       <h2 id="changelog-title">Changelog</h2>
-      <p class="changelog-version">Version 1.4.5 - December 8, 2026</p>
-      <p>Compared with Version 1.4.4, published November 23, 2026.</p>
-      <p>This edition makes 2 reader-facing changes: 1 addition, 1 correction. No guidance was removed.</p>
+      <p class="changelog-version">Version 1.4.6 - December 8, 2026</p>
+      <p>Compared with Version 1.4.5, published December 8, 2026.</p>
+      <p>The checklist separates encryption from signature verification.</p>
     </header>
     <div class="changelog-entries">
 
-        <article class="changelog-entry" data-change-id="CHG-002">
-          <header>
-            <p class="changelog-entry-meta"><span>CHG-002</span><span>Addition</span><span><a href="#section-19-safety-engineering-and-permission-boundaries">19. Safety engineering and permission boundaries</a> <span>· p. 58</span></span></p>
-            <h3>Check what it takes to replace an algorithm</h3>
-          </header>
-          <div class="changelog-entry-copy">
-            <div class="changelog-entry-part" role="group" aria-label="What changed">
-              <h4>What changed</h4>
-              <p>Section 19 adds a check for the cryptography protecting model traffic, stored data, signed artifacts, and firmware. Record what each dependency protects, who owns the migration, and what the vendor can update in place.</p>
-            </div>
-            <div class="changelog-entry-part" role="group" aria-label="Why this changed">
-              <h4>Why</h4>
-              <p>Data may need to stay confidential for years. A device that cannot verify a new signature scheme may need to be replaced.</p>
-            </div>
-          </div>
-          <p class="changelog-sources"><strong>Primary evidence</strong> <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">[SAFE-19] U.S. National Security Agency - NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems (2026-12-02)</a><span aria-hidden="true"> · </span><a href="https://www.anthropic.com/news/joint-statement-cryptography">[SAFE-20] Anthropic and OpenAI - Joint statement from Anthropic and OpenAI on recent advances in cryptography (2026-12-05)</a></p>
-        </article>
         <article class="changelog-entry" data-change-id="CHG-001">
           <header>
-            <p class="changelog-entry-meta"><span>CHG-001</span><span>Correction</span><span>Evidence-review metadata</span></p>
-            <h3>December evidence review</h3>
+            <p class="changelog-entry-meta"><span>CHG-001</span><span>Clarification</span><span><a href="#section-19-safety-engineering-and-permission-boundaries">19. Safety engineering and permission boundaries</a> <span>· p. 58</span></span></p>
+            <h3>Can your hardware support a new signature algorithm?</h3>
           </header>
           <div class="changelog-entry-copy">
             <div class="changelog-entry-part" role="group" aria-label="What changed">
               <h4>What changed</h4>
-              <p>The review date now covers the December security notices. Only sources reopened for this review carry the new access date.</p>
+              <p>Inventory the cryptography that protects model traffic, stored data, model artifacts and firmware. Ask which devices your vendor can update in place.</p>
             </div>
             <div class="changelog-entry-part" role="group" aria-label="Why this changed">
               <h4>Why</h4>
-              <p>A new review date can make an older citation look freshly checked.</p>
+              <p>A device that cannot verify a new signature scheme may need to be replaced.</p>
             </div>
           </div>
           <p class="changelog-sources"><strong>Primary evidence</strong> <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">[SAFE-19] U.S. National Security Agency - NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems (2026-12-02)</a><span aria-hidden="true"> · </span><a href="https://www.anthropic.com/news/joint-statement-cryptography">[SAFE-20] Anthropic and OpenAI - Joint statement from Anthropic and OpenAI on recent advances in cryptography (2026-12-05)</a></p>
@@ -2560,7 +2543,7 @@
   </li></ol>
     </nav>
     <div class="dialog-footer">
-      <a class="action-link" href="../output/pdf/production-ai-engineering-v1.4.5-2026-12-08.pdf" download aria-label="Download Production AI Engineering as a PDF, 101 pages">Download PDF <span>101 pages</span></a>
+      <a class="action-link" href="../output/pdf/production-ai-engineering-v1.4.6-2026-12-08.pdf" download aria-label="Download Production AI Engineering as a PDF, 100 pages">Download PDF <span>100 pages</span></a>
     </div>
   </dialog>
 

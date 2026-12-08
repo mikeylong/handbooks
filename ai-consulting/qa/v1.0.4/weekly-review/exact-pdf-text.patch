@@ -1,0 +1,127 @@
+--- previous/ai-consulting-v1.0.3-2026-12-07-daytime-r1.pdf
++++ candidate/daytime.pdf
+@@ -4,7 +4,7 @@
+ From an AI opportunity to a governed decision and clean
+ handoff
+ Michael Long, surfaces.systems
+-December 7, 2026 | Version 1.0.3
++December 8, 2026 | Version 1.0.4
+ --- PDF page 2 ---
+ ii
+ How to use this playbook
+@@ -1287,23 +1287,25 @@
+ tool, policy, or population?
+ Versioned change control and revalidation.
+ Use law as a jurisdictional overlay
+-Before a pilot starts, show counsel what the system can generate or alter.
+-Ask whether the proposed use is prohibited. The European Commission
+-says the EU AI Act prohibitions covering the generation or manipulation
+-of non-consensual intimate material or child sexual abuse material
+-apply from December 2, 2026. [C29]
++Before a pilot, show counsel what the system can generate or change. At
++Harborline, bring a sample draft work order and explain which
++decisions stay with the coordinator. Ask whether the proposed use is
++prohibited.
++For example, the European Commission says the EU AI Act has
++prohibited generating or manipulating non-consensual intimate
++material or child sexual abuse material since December 2, 2026. [C29]
+ The Act has applied generally since August 2, 2026. The first prohibitions
+ and AI literacy duties took effect on February 2, 2025. Duties for
+ providers of general-purpose AI models followed on August 2, 2025. [C8]
+ The Commission lists two later dates. The rules for high-risk systems
+ listed in Annex III apply from December 2, 2027. For high-risk systems
+ embedded in regulated products under Annex I, the rules apply from
++--- PDF page 44 ---
++AI CONSULTING PLAYBOOK
++5. MAKE OWNERSHIP, RISK, AND PERMISSIONS EXPLICIT
++33
+ August 2, 2028. The Commission's draft classification guidance is
+ non-binding. [C29] [C30]
+---- PDF page 44 ---
+-AI CONSULTING PLAYBOOK
+-5. MAKE OWNERSHIP, RISK, AND PERMISSIONS EXPLICIT
+-33
+ Those dates do not classify the pilot. Have qualified counsel check the
+ current legal text. Record the decision and the facts behind it, including
+ the use, jurisdiction, each party's role, applicable exceptions and sector
+@@ -1363,11 +1365,11 @@
+ Security and development practices, provenance, vulnerability handling,
+ incident notice, audit evidence, and supply-chain dependencies.
+ -
+-For long-lived equipment, data that must stay confidential for years or
+-sectors with migration requirements, ask for an inventory of cryptographic
+-dependencies and a dated plan to move to post-quantum cryptography. Ask
+-for evidence of cryptographic agility. Which algorithms can the vendor
+-change in software? Which changes require new hardware? [C31] [C32]
++If equipment will stay in service for years, data must remain confidential for
++years, or your sector requires migration, ask the vendor for a list of
++cryptographic dependencies and a dated plan for moving to post-quantum
++cryptography. Ask for test results showing which changes work through
++software updates and which require new hardware. [C31] [C32]
+ -
+ Evaluation methods, limitations, representative and challenge results,
+ monitoring, known failures, and change-notification terms.
+@@ -2023,11 +2025,11 @@
+ an independent human reference process, inspect error by important
+ class and slice, test bias and injection sensitivity, and limit what the
+ grader is permitted to decide.
+-For more detail, Michael Long's AI Evaluation Field Guide (Version 1.0.0)
+-covers test sets, human rating, judges, uncertainty, and launch decisions
++For more detail, Michael Long's AI Evaluation Field Guide covers test
++sets, human rating, judges, uncertainty, and launch decisions
+ (handbooks.surfaces.systems/ai-evaluation/). His Production AI
+-Engineering (Version 1.4.0) covers the complete runtime, retrieval, tools,
+-monitoring, and failure design
++Engineering covers the complete runtime, retrieval, tools, monitoring,
++and failure design
+ (handbooks.surfaces.systems/production-ai-engineering/). Start here by
+ naming the evaluated unit, separating development from decision cases,
+ writing pass and stop rules, having domain reviewers check
+@@ -4077,7 +4079,7 @@
+ Security
+ How are identity, authorization, isolation, secrets, source-to-sink policy,
+ vulnerabilities, incidents, and supply chain handled? Which cryptographic updates
+-does the contract cover over the life of the equipment? Who pays if the hardware
++does the contract cover? Which require new hardware? Who pays if the hardware
+ must be replaced?
+ Evidence
+ Which representative, challenge, slice, security, human, reliability, cost, and
+@@ -4458,24 +4460,17 @@
+ CHANGELOG
+ 134
+ Changelog
+-Compared with version 1.0.2, published 2026-11-08.
+-Correction or clarification. Check the December 2, 2026 EU AI Act
+-prohibitions before a pilot starts.
+-The later high-risk dates do not tell you whether the proposed use is
+-allowed today.
+-Primary source
+-Primary source
+-Addition. Ask vendors for a cryptographic inventory and a dated
+-post-quantum migration plan when the risk warrants it.
+-Buyers need to know when a change of algorithm could force them to
+-replace equipment.
+-Primary source
+-Primary source
+-Correction or clarification. Updated the AI Evaluation and Production
+-AI Engineering links and displayed addresses in the PDFs.
+-The previous host no longer resolved. Both links now open the current
+-handbooks on Surfaces.
+-Primary source
+-Primary source
+-Previous Daytime PDF SHA-256:
+-cd1c8e8b7704a4f6497027454f858247fdc98bfc7356ca5833630135048f59d4
++Changes since version 1.0.3, published December 7, 2026.
++Correction or clarification
++What should counsel see? Show counsel a draft work order and explain
++which decisions stay with the coordinator. Later deadlines for high-risk
++systems do not tell you whether a pilot is allowed today.
++Commission enforcement timeline · Draft classification guidance
++Will a software update be enough? Ask vendors for test results showing
++which cryptographic changes require new hardware. Buyers need to
++know who will pay for replacements.
++NSA advisory · Joint statement
++Which guides do the links open? The guide titles now link to the current
++editions without version numbers. The old links stopped working. Both
++guides now open on Surfaces.
++AI Evaluation Field Guide · Production AI Engineering

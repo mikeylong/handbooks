@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 2,
+  "entryDate": "December 8, 2026",
+  "previousVersion": "Version 1.4.5",
+  "previousPublicationDate": "December 8, 2026",
+  "previousPdfSha256": "8cc682588e538db0b4540fb17c85ee05db22d08e1cfa930140df58656d677597",
+  "currentSourceSha256": "b040eb77e04cd49ea3cf0ce4321988f7d24980ca0149e53005aaedb2f9dd3234",
+  "summary": "The checklist separates encryption from signature verification.",
+  "items": [
+    {
+      "changeId": "CHG-001",
+      "classification": "clarification",
+      "classificationLabel": "Clarification",
+      "section": "19. Safety engineering and permission boundaries",
+      "title": "Can your hardware support a new signature algorithm?",
+      "whatChanged": "Inventory the cryptography that protects model traffic, stored data, model artifacts and firmware. Ask which devices your vendor can update in place.",
+      "why": "A device that cannot verify a new signature scheme may need to be replaced.",
+      "sources": [
+        {
+          "sourceId": "SAFE-19",
+          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+          "authority": "U.S. National Security Agency",
+          "publicationDate": "2026-12-02",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "label": "NSA advisory"
+        },
+        {
+          "sourceId": "SAFE-20",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "authority": "Anthropic and OpenAI",
+          "publicationDate": "2026-12-05",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "label": "Joint statement"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "includeChangelog": true,
+  "readerFacingContentChanged": true,
+  "summary": "The pilot and vendor checklists now spell out what to show counsel and what to request from suppliers.",
+  "entryCount": 3,
+  "failures": [],
+  "placement": "final-page",
+  "requiredPdfState": {
+    "changelogPages": 1,
+    "finalPage": true,
+    "navigationEntry": true,
+    "outlineEntry": true
+  },
+  "navigationLabels": [
+    "Changelog",
+    "Version history"
+  ],
+  "expectedEntries": [
+    {
+      "id": "AC-PROSE-1",
+      "category": "Correction or clarification",
+      "section": "Chapter 5, Legal review",
+      "text": "Show counsel a draft work order and explain which decisions stay with the coordinator.",
+      "rationale": "Later deadlines for high-risk systems do not tell you whether a pilot is allowed today.",
+      "sources": [
+        "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
+        "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-high-risk-systems"
+      ],
+      "sourceIds": [
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "id": "AC-PROSE-2",
+      "category": "Correction or clarification",
+      "section": "Chapter 5 and Appendix E, Vendor security",
+      "text": "Ask vendors for test results showing which cryptographic changes require new hardware.",
+      "rationale": "Buyers need to know who will pay for replacements.",
+      "sources": [
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "https://www.anthropic.com/news/joint-statement-cryptography"
+      ],
+      "sourceIds": [
+        "S08",
+        "S09"
+      ]
+    },
+    {
+      "id": "AC-PROSE-3",
+      "category": "Correction or clarification",
+      "section": "Chapter 8, Further reading",
+      "text": "The guide titles now link to the current editions without version numbers.",
+      "rationale": "The old links stopped working. Both guides now open on Surfaces.",
+      "sources": [
+        "https://handbooks.surfaces.systems/ai-evaluation/",
+        "https://handbooks.surfaces.systems/production-ai-engineering/"
+      ],
+      "evidenceType": "delivery",
+      "sourceIds": [
+        "AC-01-Evaluation",
+        "AC-01-Engineering"
+      ]
+    }
+  ]
+}

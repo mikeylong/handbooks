@@ -1,0 +1,101 @@
+--- previous/build_handbook.py
++++ candidate/build_handbook.py
+@@ -331,7 +331,7 @@
+             COVER_CREDIT,
+         ),
+         Spacer(1, 6 * mm),
+-        P("December 7, 2026 | Version 1.0.3", SMALL),
++        P("December 8, 2026 | Version 1.0.4", SMALL),
+         PageBreak(),
+         Spacer(1, 5 * mm),
+         P("ORIENTATION", CHAPTER_KICKER),
+@@ -1028,7 +1028,10 @@
+             ),
+             heading("Use law as a jurisdictional overlay", 2),
+             P(
+-                "Before a pilot starts, show counsel what the system can generate or alter. Ask whether the proposed use is prohibited. The European Commission says the EU AI Act prohibitions covering the generation or manipulation of non-consensual intimate material or child sexual abuse material apply from December 2, 2026. [C29]"
++                "Before a pilot, show counsel what the system can generate or change. At Harborline, bring a sample draft work order and explain which decisions stay with the coordinator. Ask whether the proposed use is prohibited."
++            ),
++            P(
++                "For example, the European Commission says the EU AI Act has prohibited generating or manipulating non-consensual intimate material or child sexual abuse material since December 2, 2026. [C29]"
+             ),
+             P(
+                 "The Act has applied generally since August 2, 2026. The first prohibitions and AI literacy duties took effect on February 2, 2025. Duties for providers of general-purpose AI models followed on August 2, 2025. [C8]"
+@@ -1057,7 +1060,7 @@
+                 [
+                     "Exact service, model, region, subprocessors, data flows, retention, training use, deletion, and access controls.",
+                     "Security and development practices, provenance, vulnerability handling, incident notice, audit evidence, and supply-chain dependencies.",
+-                    "For long-lived equipment, data that must stay confidential for years or sectors with migration requirements, ask for an inventory of cryptographic dependencies and a dated plan to move to post-quantum cryptography. Ask for evidence of cryptographic agility. Which algorithms can the vendor change in software? Which changes require new hardware? [C31] [C32]",
++                    "If equipment will stay in service for years, data must remain confidential for years, or your sector requires migration, ask the vendor for a list of cryptographic dependencies and a dated plan for moving to post-quantum cryptography. Ask for test results showing which changes work through software updates and which require new hardware. [C31] [C32]",
+                     "Evaluation methods, limitations, representative and challenge results, monitoring, known failures, and change-notification terms.",
+                     "Service levels, rate and cost behavior, support, continuity, export, portability, deletion, and exit assistance.",
+                     "Responsibility for documentation, downstream information, regulatory cooperation, intellectual property claims, and indemnity or liability terms.",
+@@ -1411,7 +1414,7 @@
+                 "A polished rubric or model judge is still a measurement component. Use an independent human reference process, inspect error by important class and slice, test bias and injection sensitivity, and limit what the grader is permitted to decide.",
+             ),
+             P(
+-                "For more detail, Michael Long's <link href='https://handbooks.surfaces.systems/ai-evaluation/'>AI Evaluation Field Guide (Version 1.0.0)</link> covers test sets, human rating, judges, uncertainty, and launch decisions (handbooks.surfaces.systems/ai-evaluation/). His <link href='https://handbooks.surfaces.systems/production-ai-engineering/'>Production AI Engineering (Version 1.4.0)</link> covers the complete runtime, retrieval, tools, monitoring, and failure design (handbooks.surfaces.systems/production-ai-engineering/). Start here by naming the evaluated unit, separating development from decision cases, writing pass and stop rules, having domain reviewers check representative and failure cases, and preserving counts, disagreement, versions, and limitations. A technical owner must verify permissions and resulting state independently of the draft."
++                "For more detail, Michael Long's <link href='https://handbooks.surfaces.systems/ai-evaluation/'>AI Evaluation Field Guide</link> covers test sets, human rating, judges, uncertainty, and launch decisions (handbooks.surfaces.systems/ai-evaluation/). His <link href='https://handbooks.surfaces.systems/production-ai-engineering/'>Production AI Engineering</link> covers the complete runtime, retrieval, tools, monitoring, and failure design (handbooks.surfaces.systems/production-ai-engineering/). Start here by naming the evaluated unit, separating development from decision cases, writing pass and stop rules, having domain reviewers check representative and failure cases, and preserving counts, disagreement, versions, and limitations. A technical owner must verify permissions and resulting state independently of the draft."
+             ),
+             heading("Rehearse failure before the pilot", 2),
+             data_table(
+@@ -2453,7 +2456,7 @@
+                     ["System role", "What is the intended and prohibited use? Who is provider, deployer, operator, affected person, and decision owner?"],
+                     ["Data", "What enters, leaves, persists, trains, logs, crosses regions, reaches subprocessors, or supports rights requests?"],
+                     ["Models", "Which service and version run? How are changes announced, constrained, tested, rolled back, and audited?"],
+-                    ["Security", "How are identity, authorization, isolation, secrets, source-to-sink policy, vulnerabilities, incidents, and supply chain handled? Which cryptographic updates does the contract cover over the life of the equipment? Who pays if the hardware must be replaced?"],
++                    ["Security", "How are identity, authorization, isolation, secrets, source-to-sink policy, vulnerabilities, incidents, and supply chain handled? Which cryptographic updates does the contract cover? Which require new hardware? Who pays if the hardware must be replaced?"],
+                     ["Evidence", "Which representative, challenge, slice, security, human, reliability, cost, and monitoring evidence exists? Who produced and graded it?"],
+                     ["Human oversight", "What can the person see, decide, override, appeal, stop, and recover under real workload?"],
+                     ["Operations", "Who monitors, supports, triages, changes, reconciles, communicates, and retires the system?"],
+@@ -2575,39 +2578,20 @@
+         ]
+     )
+ 
+-    story.extend([SetNextRunningHead('Changelog'),
+-        PageBreak(),
+-        heading('Changelog',1),
+-        P("Compared with version 1.0.2, published 2026-11-08."),
+-        P("<b>Correction or clarification.</b> Check the December 2, 2026 EU AI Act prohibitions before a pilot starts."),
+-        P("The later high-risk dates do not tell you whether the proposed use is allowed today."),
+-        P("<link href=\"https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act\">Primary source</link>",SMALL),
+-        P("<link href=\"https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-high-risk-systems\">Primary source</link>",SMALL),
+-        P("<b>Addition.</b> Ask vendors for a cryptographic inventory and a dated post-quantum migration plan when the risk warrants it."),
+-        P("Buyers need to know when a change of algorithm could force them to replace equipment."),
+-        P("<link href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">Primary source</link>",SMALL),
+-        P("<link href=\"https://www.anthropic.com/news/joint-statement-cryptography\">Primary source</link>",SMALL),
+-        P("<b>Correction or clarification.</b> Updated the AI Evaluation and Production AI Engineering links and displayed addresses in the PDFs."),
+-        P("The previous host no longer resolved. Both links now open the current handbooks on Surfaces."),
+-        P("<link href=\"https://handbooks.surfaces.systems/ai-evaluation/\">Primary source</link>",SMALL),
+-        P("<link href=\"https://handbooks.surfaces.systems/production-ai-engineering/\">Primary source</link>",SMALL),
+-        P("Previous Daytime PDF SHA-256: cd1c8e8b7704a4f6497027454f858247fdc98bfc7356ca5833630135048f59d4",SMALL)])
+-    return story
+-
+-
+-
+-def build_changelog() -> list[Flowable]:
+-    return [
++    story.extend([
+         SetNextRunningHead("Changelog"),
+         PageBreak(),
+         heading("Changelog", 1),
+-        P("Version 1.0.1. Compared with edition 1.0.0, published October 1, 2026."),
+-        P("Previous PDF SHA-256: 4a7055b53ec4e4db7dbafacb6895513b055b4adeb02354c9f38fe53999ed92b2", SMALL),
+-        P("Correction or clarification"),
+-        P("Add a fictional support-pilot example before the blank decision summary and twelve numbered questions for completing it."),
+-        P("Show what a completed summary contains and let readers work through each decision before filling the template."),
+-        P("Author synthesis; all example figures are fictional. Context: <link href='https://handbooks.surfaces.systems/ai-consulting/'><u>AI Consulting Playbook</u></link>."),
+-    ]
++        P("Changes since version 1.0.3, published December 7, 2026."),
++        P("<b>Correction or clarification</b>", SMALL),
++        P("<b>What should counsel see?</b> Show counsel a draft work order and explain which decisions stay with the coordinator. Later deadlines for high-risk systems do not tell you whether a pilot is allowed today."),
++        P("<link href='https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act'>Commission enforcement timeline</link> · <link href='https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-high-risk-systems'>Draft classification guidance</link>", SMALL),
++        P("<b>Will a software update be enough?</b> Ask vendors for test results showing which cryptographic changes require new hardware. Buyers need to know who will pay for replacements."),
++        P("<link href='https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/'>NSA advisory</link> · <link href='https://www.anthropic.com/news/joint-statement-cryptography'>Joint statement</link>", SMALL),
++        P("<b>Which guides do the links open?</b> The guide titles now link to the current editions without version numbers. The old links stopped working. Both guides now open on Surfaces."),
++        P("<link href='https://handbooks.surfaces.systems/ai-evaluation/'>AI Evaluation Field Guide</link> · <link href='https://handbooks.surfaces.systems/production-ai-engineering/'>Production AI Engineering</link>", SMALL),
++    ])
++    return story
+ 
+ 
+ def build_story() -> list[Flowable]:

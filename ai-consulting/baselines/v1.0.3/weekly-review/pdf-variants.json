@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "book": "ai-consulting",
+  "title": "AI Consulting Playbook",
+  "version": "1.0.3",
+  "date": "2026-12-07",
+  "pdf": "output/pdf/ai-consulting-v1.0.3-2026-12-07-daytime-r1.pdf",
+  "sha256": "bec3b733bb2712f5beae1b53f52b9af1ae997aeb6d3982736aa8dbbd4f451426",
+  "pages": 145,
+  "variants": [
+    {
+      "theme": "light",
+      "displayName": "Daytime version",
+      "appearanceRevision": 1,
+      "approvalStatus": "approved",
+      "path": "ai-consulting/output/pdf/ai-consulting-v1.0.3-2026-12-07-daytime-r1.pdf",
+      "publicUrl": "/ai-consulting/editions/v1.0.3/ai-consulting-v1.0.3-2026-12-07-daytime-r1.pdf",
+      "downloadFilename": "ai-consulting-v1.0.3-2026-12-07-daytime-r1.pdf",
+      "sha256": "bec3b733bb2712f5beae1b53f52b9af1ae997aeb6d3982736aa8dbbd4f451426",
+      "bytes": 24112199,
+      "pages": 145,
+      "pageMap": {
+        "path": "ai-consulting/qa/v1.0.3/weekly-review/light-page-map.json",
+        "sha256": "5a5f36bbd5a6499b5cee1d139846ed13621a490d39a2a713de2e5c2d4a8413b0"
+      }
+    },
+    {
+      "theme": "dark",
+      "displayName": "Late night version",
+      "appearanceRevision": 1,
+      "approvalStatus": "approved",
+      "path": "ai-consulting/output/pdf/ai-consulting-v1.0.3-2026-12-07-late-night-r1.pdf",
+      "publicUrl": "/ai-consulting/editions/v1.0.3/ai-consulting-v1.0.3-2026-12-07-late-night-r1.pdf",
+      "downloadFilename": "ai-consulting-v1.0.3-2026-12-07-late-night-r1.pdf",
+      "sha256": "0e34d9dccc47920411b8b7a15d8e6f58e24bc462e01096ca74c6e93982ca83b3",
+      "bytes": 90710827,
+      "pages": 145,
+      "pageMap": {
+        "path": "ai-consulting/qa/v1.0.3/weekly-review/dark-page-map.json",
+        "sha256": "3b2d027bd9d5d51e11fc863918b9ae9779721451bed957292272783fd83d2ae8"
+      },
+      "proof": {
+        "parity": {
+          "path": "ai-consulting/qa/v1.0.3/weekly-review/parity.json",
+          "sha256": "55e3f7fb8587e4a0ef32ae14d333cdc293e00f1a114e86f33f3d6484fa63a074"
+        },
+        "appearanceAudit": {
+          "path": "ai-consulting/qa/v1.0.3/weekly-review/appearance.json",
+          "sha256": "0104126744dbbe68b361aaa93d68bebebbf04dc5308b6789c45e4d008b6818f7"
+        },
+        "visualApproval": {
+          "status": "approved",
+          "sha256": "0e34d9dccc47920411b8b7a15d8e6f58e24bc462e01096ca74c6e93982ca83b3",
+          "date": "2026-12-08",
+          "authority": "Explicit release authorization for reviewed artifacts",
+          "agentReview": "ai-consulting/qa/v1.0.3/release-proof.json"
+        }
+      }
+    }
+  ]
+}

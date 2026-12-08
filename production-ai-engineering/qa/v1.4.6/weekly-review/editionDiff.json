@@ -1,0 +1,84 @@
+{
+  "artifacts": {
+    "pdfTextPatch": "exact-pdf-text.patch",
+    "readerFacingContentPatch": "reader-facing-content.patch",
+    "sourcePatch": "exact-source.patch"
+  },
+  "candidate": {
+    "ignoredChangelogPages": [
+      100
+    ],
+    "ignoredNavigationPages": [
+      3,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    "metadata": {
+      "author": "Michael Long",
+      "subject": "A Handbook for Building Reliable LLM Systems",
+      "title": "Production AI Engineering \u00b7 Daytime version"
+    },
+    "pages": 100,
+    "pdf": "candidate/light.pdf",
+    "pdfSha256": "b3de1548aa74f72077d5c9979e1788956ea2e6687572f41b4d5c06466a415587"
+  },
+  "comparisons": {
+    "contentMetadataChanged": false,
+    "metadataChanged": false,
+    "navigationTextChanged": false,
+    "normalizedSubstantiveTextChanged": true,
+    "outlineIncludingChangelogChanged": true,
+    "rawPdfTextChanged": true,
+    "sourceChanged": true,
+    "substantiveLinksChanged": false,
+    "substantiveOutlineChanged": true
+  },
+  "decisionProjection": {
+    "excludedSurfaces": [
+      "changelog pages",
+      "contents and index pages",
+      "changelog outline entries",
+      "exact PDF appearance title suffixes"
+    ],
+    "reason": "Derivative edition navigation and prior changelog history cannot determine whether substantive reader-facing content changed."
+  },
+  "limitations": [
+    "Rendering-only differences require visual comparison.",
+    "Semantic change categories and rationales must be authored from accepted exact diffs.",
+    "Pass page maps to avoid relying on heading heuristics for surface roles."
+  ],
+  "previous": {
+    "ignoredChangelogPages": [
+      100,
+      101
+    ],
+    "ignoredNavigationPages": [
+      3,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    "metadata": {
+      "author": "Michael Long",
+      "subject": "A Handbook for Building Reliable LLM Systems",
+      "title": "Production AI Engineering \u00b7 Daytime version"
+    },
+    "pages": 101,
+    "pdf": "previous/production-ai-engineering-v1.4.5-2026-12-08.pdf",
+    "pdfSha256": "8cc682588e538db0b4540fb17c85ee05db22d08e1cfa930140df58656d677597"
+  },
+  "readerFacingContentChanged": true,
+  "schemaVersion": 2,
+  "sourceSha256": {
+    "candidate": "b040eb77e04cd49ea3cf0ce4321988f7d24980ca0149e53005aaedb2f9dd3234",
+    "previous": "54bee48fbe60ea372243ffabec7e4900b0c0ca0013a10714bd3c962e72b2d89f"
+  },
+  "summary": "The candidate contains reader-facing changes that require semantic classification."
+}

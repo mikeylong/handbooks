@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "crossRenderer": [
+    {
+      "theme": "light",
+      "sha256": "b3de1548aa74f72077d5c9979e1788956ea2e6687572f41b4d5c06466a415587",
+      "pages": 100,
+      "status": "passed",
+      "renderers": [
+        "poppler",
+        "pdfkit"
+      ]
+    },
+    {
+      "theme": "dark",
+      "sha256": "dd2201ed260015e66c4896039eb80cf3557628b785112a8cae87c0936d448665",
+      "pages": 100,
+      "status": "passed",
+      "renderers": [
+        "poppler",
+        "pdfkit"
+      ]
+    }
+  ],
+  "crossRendererReportSha256": "bd95fafb6ee291c06f8b5ad574bf89f7f894fd37bd1dea8f32397da48d24cf86",
+  "visualReview": "passed",
+  "visualReportSha256": "57db30fdd46814790fc05b1b07f8753fe6499445c853801102c6f69c14059fa6",
+  "visualFindings": [
+    "The first rendering put algorithm alone on a line. The balanced heading in the approved pair keeps a new signature algorithm together.",
+    "The staged macOS print process uses the released Liberation font families. The chapter starts, references and index retain their page positions. Page 24 moves its final paragraph to page 25. Pages 57 and 58 move project to the next line. These changes preserve reading order and keep the text inside the margins.",
+    "All four full-document contact sheets and detailed two-theme checks on pages 24–25, 57–58, 62–63, 68 and 100 show clean boundaries, aligned art and readable headings. The chapter 11 label reads correctly in both appearances."
+  ],
+  "browser": {
+    "status": "passed",
+    "version": "1.4.6",
+    "daytimeSha256": "b3de1548aa74f72077d5c9979e1788956ea2e6687572f41b4d5c06466a415587",
+    "lateNightSha256": "dd2201ed260015e66c4896039eb80cf3557628b785112a8cae87c0936d448665",
+    "lifecycle": {
+      "vm_deleted": true,
+      "runtime_deleted": true,
+      "evidence_complete": true,
+      "evidence_verified": true
+    },
+    "report": {
+      "path": "qa/v1.4.6/weekly-review/browser-report.json",
+      "sha256": "17a7d670507e893c20abe3e92474c2410a6e94ad2b0f43866505caa45b0d171f"
+    }
+  }
+}

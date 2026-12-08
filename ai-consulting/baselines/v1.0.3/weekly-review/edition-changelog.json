@@ -1,0 +1,64 @@
+{
+  "version": "1.0.3",
+  "previousVersion": "1.0.2",
+  "summary": "Version 1.0.3. Compared with edition 1.0.2, published November 8, 2026.",
+  "items": [
+    {
+      "classificationLabel": "Correction or clarification",
+      "section": "Chapter 5, Use law as a jurisdictional overlay",
+      "title": "Chapter 5, Use law as a jurisdictional overlay",
+      "whatChanged": "Check the December 2, 2026 EU AI Act prohibitions before a pilot starts.",
+      "why": "The later high-risk dates do not tell you whether the proposed use is allowed today.",
+      "sources": [
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
+          "title": "The enforcement framework of the AI Act",
+          "authority": "digital-strategy.ec.europa.eu"
+        },
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-high-risk-systems",
+          "title": "Guidelines for providers and deployers of AI high-risk systems",
+          "authority": "digital-strategy.ec.europa.eu"
+        }
+      ]
+    },
+    {
+      "classificationLabel": "Addition",
+      "section": "Chapter 5, vendor evidence, and Appendix E, Security",
+      "title": "Chapter 5, vendor evidence, and Appendix E, Security",
+      "whatChanged": "Ask vendors for a cryptographic inventory and a dated post-quantum migration plan when the risk warrants it.",
+      "why": "Buyers need to know when a change of algorithm could force them to replace equipment.",
+      "sources": [
+        {
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+          "authority": "www.nsa.gov"
+        },
+        {
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "authority": "www.anthropic.com"
+        }
+      ]
+    },
+    {
+      "classificationLabel": "Correction or clarification",
+      "section": "Chapter 8, evaluation and engineering references",
+      "title": "Chapter 8, evaluation and engineering references",
+      "whatChanged": "Updated the AI Evaluation and Production AI Engineering links and displayed addresses in the PDFs.",
+      "why": "The previous host no longer resolved. Both links now open the current handbooks on Surfaces.",
+      "sources": [
+        {
+          "url": "https://handbooks.surfaces.systems/ai-evaluation/",
+          "title": "AI Evaluation Field Guide",
+          "authority": "handbooks.surfaces.systems"
+        },
+        {
+          "url": "https://handbooks.surfaces.systems/production-ai-engineering/",
+          "title": "Production AI Engineering",
+          "authority": "handbooks.surfaces.systems"
+        }
+      ]
+    }
+  ]
+}
