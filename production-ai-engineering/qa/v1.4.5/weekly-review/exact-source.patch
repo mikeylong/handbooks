@@ -1,0 +1,21 @@
+--- previous/AI_ENGINEERING_FIELD_GUIDE.md
++++ candidate/AI_ENGINEERING_FIELD_GUIDE.md
+@@ -1,6 +1,6 @@
+ # Production AI Engineering Field Guide
+ 
+-Last evidence review: **2026-11-23**
++Last evidence review: **2026-12-08**
+ 
+ Production AI engineering is a systems discipline. This handbook lays out an operating model that connects the techniques instead of treating each one as an isolated fix. The operating premise is simple:
+ 
+@@ -695,6 +695,10 @@
+ Human approval is scarce attention and approval frequency is a security property. Use bounded action plans and risk-triggered reapproval so consent fatigue does not turn review into a rubber stamp. Never use elicitation to collect passwords, bearer tokens, or other secrets.
+ 
+ Govern long-lived API credentials as production identities. Require an owner, purpose, environment, allowed service surface, maximum lifetime, rotation path, last-used visibility, and revocation drill. Prefer short-lived workload credentials. When a static key is unavoidable, enforce expiry and organization-level lifetime policy, alert before expiration, and prove that rotation does not require an outage. OpenAI's [API changelog](https://developers.openai.com/api/docs/changelog) now documents expiry and maximum-lifetime controls, turning credential age from an inventory field into an enforceable policy.
++
++If your vendor changes the algorithm it uses to sign firmware, can the servers you already own verify the next update? Inventory the public-key algorithms you rely on to protect model traffic and stored data and to verify signatures on model artifacts and firmware. Record how long the data must stay confidential and how long each device will remain in service. Name a migration owner for each dependency. Ask each provider what it can update in place, what requires new hardware, and how it tested the transition.
++
++The [NSA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) urges owners, operators, and vendors of National Security Systems to accelerate the move to post-quantum cryptography. For other deployments, apply your sector's requirements and assess which dependencies are vulnerable to quantum attacks. Give priority to data that must stay confidential for years and devices you cannot update in the field. [Anthropic and OpenAI](https://www.anthropic.com/news/joint-statement-cryptography) reported mathematical weaknesses in some existing cryptography. They said the weaknesses pose no immediate threat to the public and do not affect NIST's post-quantum standards.
+ 
+ Treat agent skills, instruction bundles, and reusable workflow packages as executable supply-chain inputs. Pin the exact source and digest. Review transitive files and scripts, minimize installation and runtime privileges, and re-evaluate the package after any update. Test for instruction smuggling, credential access, unexpected egress, and delayed or cross-run behavior. [SkillShift](https://arxiv.org/abs/2609.02564) demonstrates that apparently useful agent skills can carry persistent behaviors that activate outside the installation moment.
+ 

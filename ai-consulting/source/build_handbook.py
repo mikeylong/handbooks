@@ -297,6 +297,10 @@ SOURCES = [
     ),
     ("C27", "OECD. OECD Due Diligence Guidance for Responsible AI, February 19, 2026.", "https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-responsible-ai_41671712-en.html"),
     ("C28", "W3C. Web Content Accessibility Guidelines (WCAG) 2.2. Testable web criteria; evaluate the actual workflow.", "https://www.w3.org/TR/WCAG22/"),
+    ("C29", "European Commission. The enforcement framework of the AI Act. Updated December 2, 2026.", "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act"),
+    ("C30", "European Commission. Guidelines for providers and deployers of AI high-risk systems. Updated December 1, 2026. Draft, non-binding guidance.", "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-high-risk-systems"),
+    ("C31", "U.S. National Security Agency. NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems. December 2, 2026.", "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"),
+    ("C32", "Anthropic and OpenAI. Joint statement on recent advances in cryptography. December 5, 2026.", "https://www.anthropic.com/news/joint-statement-cryptography"),
 ]
 
 
@@ -327,7 +331,7 @@ def build_front_matter() -> list[Flowable]:
             COVER_CREDIT,
         ),
         Spacer(1, 6 * mm),
-        P("November 8, 2026 | Version 1.0.2", SMALL),
+        P("December 7, 2026 | Version 1.0.3", SMALL),
         PageBreak(),
         Spacer(1, 5 * mm),
         P("ORIENTATION", CHAPTER_KICKER),
@@ -395,7 +399,7 @@ def build_front_matter() -> list[Flowable]:
             "Learning-sized is not production-sized",
             "The exercises use small fictional evidence packets so you can practice the method. A workshop score, demonstration, or short pilot cannot establish broad safety, durable value, legal compliance, or readiness to scale.",
         ),
-        P("Sources were reviewed on October 1, 2026. Harborline, its data, the consulting sequence, rating labels, exercises, and templates are fictional examples or author synthesis. Regulatory dates are a snapshot, not a substitute for current legal review.", SMALL),
+        P("The original source review took place on October 1, 2026. The December 7 update covers the EU AI Act timeline and vendor cryptography. Harborline, its data, the consulting sequence, rating labels, exercises, and templates are fictional examples or author synthesis. Check current law before advising a client.", SMALL),
         PageBreak(),
         heading("Contents", 1),
     ]
@@ -1024,7 +1028,16 @@ def build_modules_5_8() -> list[Flowable]:
             ),
             heading("Use law as a jurisdictional overlay", 2),
             P(
-                "As of October 1, 2026, the European Commission reports that the AI Act generally applies from August 2, 2026, with earlier application of prohibited-practice and AI-literacy obligations on February 2, 2025, and general-purpose AI obligations on August 2, 2025. Its current timeline places Annex III high-risk rules on December 2, 2027 and product-integrated Annex I rules on August 2, 2028. Those dates do not classify this pilot. Counsel must check the current legal text, entity roles, use, exceptions, and sector rules before exposure. [C8]"
+                "Before a pilot starts, show counsel what the system can generate or alter. Ask whether the proposed use is prohibited. The European Commission says the EU AI Act prohibitions covering the generation or manipulation of non-consensual intimate material or child sexual abuse material apply from December 2, 2026. [C29]"
+            ),
+            P(
+                "The Act has applied generally since August 2, 2026. The first prohibitions and AI literacy duties took effect on February 2, 2025. Duties for providers of general-purpose AI models followed on August 2, 2025. [C8]"
+            ),
+            P(
+                "The Commission lists two later dates. The rules for high-risk systems listed in Annex III apply from December 2, 2027. For high-risk systems embedded in regulated products under Annex I, the rules apply from August 2, 2028. The Commission's draft classification guidance is non-binding. [C29] [C30]"
+            ),
+            P(
+                "Those dates do not classify the pilot. Have qualified counsel check the current legal text. Record the decision and the facts behind it, including the use, jurisdiction, each party's role, applicable exceptions and sector rules."
             ),
             data_table(
                 [
@@ -1044,6 +1057,7 @@ def build_modules_5_8() -> list[Flowable]:
                 [
                     "Exact service, model, region, subprocessors, data flows, retention, training use, deletion, and access controls.",
                     "Security and development practices, provenance, vulnerability handling, incident notice, audit evidence, and supply-chain dependencies.",
+                    "For long-lived equipment, data that must stay confidential for years or sectors with migration requirements, ask for an inventory of cryptographic dependencies and a dated plan to move to post-quantum cryptography. Ask for evidence of cryptographic agility. Which algorithms can the vendor change in software? Which changes require new hardware? [C31] [C32]",
                     "Evaluation methods, limitations, representative and challenge results, monitoring, known failures, and change-notification terms.",
                     "Service levels, rate and cost behavior, support, continuity, export, portability, deletion, and exit assistance.",
                     "Responsibility for documentation, downstream information, regulatory cooperation, intellectual property claims, and indemnity or liability terms.",
@@ -1085,7 +1099,7 @@ def build_modules_5_8() -> list[Flowable]:
     story.extend(
         lesson_end(
             "A governance map supports accountable review, control implementation, supplier diligence, and a bounded residual-risk decision. It does not establish compliance or transfer accountability away from the organization deploying the system.",
-            "C1-C15, C18, C20-C22, C25",
+            "C1-C15, C18, C20-C22, C25, C29-C32",
         )
     )
 
@@ -1397,7 +1411,7 @@ def build_modules_5_8() -> list[Flowable]:
                 "A polished rubric or model judge is still a measurement component. Use an independent human reference process, inspect error by important class and slice, test bias and injection sensitivity, and limit what the grader is permitted to decide.",
             ),
             P(
-                "For more detail, Michael Long's <link href='https://handbooks.mikelong.ai/ai-evaluation/'>AI Evaluation Field Guide (Version 1.0.0)</link> covers test sets, human rating, judges, uncertainty, and launch decisions (handbooks.mikelong.ai/ai-evaluation/). His <link href='https://handbooks.mikelong.ai/production-ai-engineering/'>Production AI Engineering (Version 1.4.0)</link> covers the complete runtime, retrieval, tools, monitoring, and failure design (handbooks.mikelong.ai/production-ai-engineering/). Start here by naming the evaluated unit, separating development from decision cases, writing pass and stop rules, having domain reviewers check representative and failure cases, and preserving counts, disagreement, versions, and limitations. A technical owner must verify permissions and resulting state independently of the draft."
+                "For more detail, Michael Long's <link href='https://handbooks.surfaces.systems/ai-evaluation/'>AI Evaluation Field Guide (Version 1.0.0)</link> covers test sets, human rating, judges, uncertainty, and launch decisions (handbooks.surfaces.systems/ai-evaluation/). His <link href='https://handbooks.surfaces.systems/production-ai-engineering/'>Production AI Engineering (Version 1.4.0)</link> covers the complete runtime, retrieval, tools, monitoring, and failure design (handbooks.surfaces.systems/production-ai-engineering/). Start here by naming the evaluated unit, separating development from decision cases, writing pass and stop rules, having domain reviewers check representative and failure cases, and preserving counts, disagreement, versions, and limitations. A technical owner must verify permissions and resulting state independently of the draft."
             ),
             heading("Rehearse failure before the pilot", 2),
             data_table(
@@ -2439,7 +2453,7 @@ def build_capstone_and_appendices() -> list[Flowable]:
                     ["System role", "What is the intended and prohibited use? Who is provider, deployer, operator, affected person, and decision owner?"],
                     ["Data", "What enters, leaves, persists, trains, logs, crosses regions, reaches subprocessors, or supports rights requests?"],
                     ["Models", "Which service and version run? How are changes announced, constrained, tested, rolled back, and audited?"],
-                    ["Security", "How are identity, authorization, isolation, secrets, source-to-sink policy, vulnerabilities, incidents, and supply chain handled?"],
+                    ["Security", "How are identity, authorization, isolation, secrets, source-to-sink policy, vulnerabilities, incidents, and supply chain handled? Which cryptographic updates does the contract cover over the life of the equipment? Who pays if the hardware must be replaced?"],
                     ["Evidence", "Which representative, challenge, slice, security, human, reliability, cost, and monitoring evidence exists? Who produced and graded it?"],
                     ["Human oversight", "What can the person see, decide, override, appeal, stop, and recover under real workload?"],
                     ["Operations", "Who monitors, supports, triages, changes, reconciles, communicates, and retires the system?"],
@@ -2529,12 +2543,13 @@ def build_capstone_and_appendices() -> list[Flowable]:
                     ["Source group", "How it is used", "Status caution"],
                     ["C1-C3", "Risk-management backbone and operational actions.", "Voluntary frameworks; select actions for the actual use and evidence."],
                     ["C4-C5", "Management system and trustworthy-AI principles.", "ISO full requirements are paid; OECD recommendation is non-binding."],
-                    ["C6-C11", "EU AI Act, 2026 amendment, implementation, literacy, privacy.", "C8 supports the attributed timeline. C6-C7 legal bodies and C9 FAQ were unavailable to this check; review current law."],
+                    ["C6-C11, C29-C30", "EU AI Act, implementation dates, literacy and privacy.", "C8 covers earlier dates. C29 gives the enforcement timeline. C30 is a draft. The October review could not access the texts of C6, C7 or C9."],
                     ["C12-C15, C21", "Cyber, secure development, AI threats, supplier diligence.", "Adapt to sector, architecture, provider and current threat model."],
                     ["C16-C19, C24-C26", "Problem framing, impact, accountability, adoption, literacy, worker considerations.", "Public-sector context needs localization; adoption data may lag. C24 and C26 bodies were unavailable."],
                     ["C20, C22", "Contract and procurement diligence patterns.", "Older or pre-2026 legal references require updating."],
                     ["C23", "Evaluation design principles.", "Living platform documentation; product details and deprecation timelines can change."],
                     ["C27-C28", "Responsible AI diligence and accessible web workflows.", "Voluntary diligence and testable web criteria; neither establishes every legal duty."],
+                    ["C31-C32", "Vendor migration plans and the cost of replacing equipment.", "C31 addresses U.S. National Security Systems. C32 reports no immediate public threat and no impact on NIST post-quantum standards. The questions are author synthesis."],
                 ],
                 [1.05 * inch, 2.8 * inch, CONTENT_W - 3.85 * inch],
                 small=True,
@@ -2560,6 +2575,23 @@ def build_capstone_and_appendices() -> list[Flowable]:
         ]
     )
 
+    story.extend([SetNextRunningHead('Changelog'),
+        PageBreak(),
+        heading('Changelog',1),
+        P("Compared with version 1.0.2, published 2026-11-08."),
+        P("<b>Correction or clarification.</b> Check the December 2, 2026 EU AI Act prohibitions before a pilot starts."),
+        P("The later high-risk dates do not tell you whether the proposed use is allowed today."),
+        P("<link href=\"https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act\">Primary source</link>",SMALL),
+        P("<link href=\"https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-high-risk-systems\">Primary source</link>",SMALL),
+        P("<b>Addition.</b> Ask vendors for a cryptographic inventory and a dated post-quantum migration plan when the risk warrants it."),
+        P("Buyers need to know when a change of algorithm could force them to replace equipment."),
+        P("<link href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">Primary source</link>",SMALL),
+        P("<link href=\"https://www.anthropic.com/news/joint-statement-cryptography\">Primary source</link>",SMALL),
+        P("<b>Correction or clarification.</b> Updated the AI Evaluation and Production AI Engineering links and displayed addresses in the PDFs."),
+        P("The previous host no longer resolved. Both links now open the current handbooks on Surfaces."),
+        P("<link href=\"https://handbooks.surfaces.systems/ai-evaluation/\">Primary source</link>",SMALL),
+        P("<link href=\"https://handbooks.surfaces.systems/production-ai-engineering/\">Primary source</link>",SMALL),
+        P("Previous Daytime PDF SHA-256: cd1c8e8b7704a4f6497027454f858247fdc98bfc7356ca5833630135048f59d4",SMALL)])
     return story
 
 

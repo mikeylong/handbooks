@@ -34,9 +34,9 @@
       "title": "Production AI Engineering",
       "directory": "production-ai-engineering",
       "status": "published",
-      "pages": 100,
+      "pages": 101,
       "source": "AI_ENGINEERING_FIELD_GUIDE.md",
-      "pdf": "output/pdf/production-ai-engineering-v1.4.4-2026-11-23.pdf",
+      "pdf": "output/pdf/production-ai-engineering-v1.4.5-2026-12-08.pdf",
       "build": [
         "npm",
         "run",
@@ -55,11 +55,11 @@
         ]
       ],
       "publicUrl": "https://handbooks.surfaces.systems/production-ai-engineering/",
-      "pdfSha256": "663e99e0c12130808da297cd28a1d757e3fedbb0b12e58eaa115dd3c1d86d1f4",
+      "pdfSha256": "8cc682588e538db0b4540fb17c85ee05db22d08e1cfa930140df58656d677597",
       "historicalRepository": "https://github.com/mikeylong/production-ai-engineering-book",
       "repository": "https://github.com/mikeylong/handbooks",
-      "version": "1.4.4",
-      "editionUrl": "https://handbooks.surfaces.systems/production-ai-engineering/editions/v1.4.4/",
+      "version": "1.4.5",
+      "editionUrl": "https://handbooks.surfaces.systems/production-ai-engineering/editions/v1.4.5/",
       "coverPlaceholder": "{{PRODUCTION_COVER}}"
     },
     {
@@ -130,9 +130,9 @@
       "title": "AI Consulting Playbook",
       "directory": "ai-consulting",
       "status": "published",
-      "pages": 141,
+      "pages": 145,
       "source": "source/build_handbook.py",
-      "pdf": "output/pdf/ai-consulting-v1.0.2-2026-11-08-daytime-r1.pdf",
+      "pdf": "output/pdf/ai-consulting-v1.0.3-2026-12-07-daytime-r1.pdf",
       "build": [
         "{python}",
         "source/build_handbook.py"
@@ -145,7 +145,7 @@
         ]
       ],
       "dependencies": [],
-      "pdfSha256": "cd1c8e8b7704a4f6497027454f858247fdc98bfc7356ca5833630135048f59d4",
+      "pdfSha256": "bec3b733bb2712f5beae1b53f52b9af1ae997aeb6d3982736aa8dbbd4f451426",
       "historicalDraft": {
         "directory": "ai-consulting",
         "source": "work/build_ai_consulting_playbook.py",
@@ -153,11 +153,11 @@
         "pages": 128,
         "pdfSha256": "7c27cd42a6b082d6d6aae278af7728b5b1af58d38a8c3709e46f1211265a64d9"
       },
-      "version": "1.0.2",
+      "version": "1.0.3",
       "publicUrl": "https://handbooks.surfaces.systems/ai-consulting/",
       "historicalRepository": "https://github.com/mikeylong/ai-consulting-playbook",
       "repository": "https://github.com/mikeylong/handbooks",
-      "editionUrl": "https://handbooks.surfaces.systems/ai-consulting/editions/v1.0.2/",
+      "editionUrl": "https://handbooks.surfaces.systems/ai-consulting/editions/v1.0.3/",
       "coverPlaceholder": "{{CONSULTING_COVER}}"
     },
     {
@@ -220,9 +220,9 @@
   "repository": "https://github.com/mikeylong/handbooks",
   "publicHost": "https://handbooks.surfaces.systems",
   "approvedPublicEditions": {
-    "production-ai-engineering": "1.4.4",
+    "production-ai-engineering": "1.4.5",
     "ai-evaluation": "1.0.4",
-    "ai-consulting": "1.0.2",
+    "ai-consulting": "1.0.3",
     "claude-design": "2.1.6",
     "ai-native-organization": "1.1.4"
   }
