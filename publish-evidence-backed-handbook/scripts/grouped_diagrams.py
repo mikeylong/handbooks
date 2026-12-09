@@ -40,9 +40,10 @@ def render(d,canvas=None):
     h=d['height'];parts=[]
     def rect(n):
         x,y,w,nh=(n[k] for k in ['x','y','width','height']);fill=PALE_GRAY if n['kind']=='agent' else WHITE
+        svg_fill='color-mix(in srgb, var(--paper) 95%, var(--ink))' if n['kind']=='agent' else 'var(--paper)'
         if canvas:
             canvas.setStrokeColor(MID_GRAY if n['kind']=='group' else INK);canvas.setFillColor(fill);canvas.setLineWidth(.55);canvas.rect(x,h-y-nh,w,nh,stroke=1,fill=1)
-        parts.append(f'<rect x="{x}" y="{y}" width="{w}" height="{nh}" style="fill:{'color-mix(in srgb, var(--paper) 95%, var(--ink))' if n['kind']=='agent' else 'var(--paper)'}" stroke="currentColor" stroke-width=".55"/>')
+        parts.append(f'<rect x="{x}" y="{y}" width="{w}" height="{nh}" style="fill:{svg_fill}" stroke="currentColor" stroke-width=".55"/>')
     def text(value,x,y,w,nh,size=8,bold=False,top=False):
         font=SANS_BOLD if bold else SANS;rows=lines(value,font,size,w-8);leading=size*1.28
         if len(rows)*leading>nh-4:raise ValueError('Map label is too tall: '+value)

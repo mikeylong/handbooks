@@ -23,7 +23,9 @@ jobs:
       - run: npm run validate
       - name: Verify release guardrails
         run: |
-          node --test scripts/test-release-before-pr.mjs
+          cmp scripts/verify-release-before-pr.mjs automation/verify-release-before-pr.mjs
+          cmp scripts/test-release-before-pr.mjs automation/test-release-before-pr.mjs
+          node --test scripts/test-release-before-pr.mjs automation/test-verify-weekly-review.mjs
           node scripts/verify-release-before-pr.mjs --checkout "$PWD" --commit "$(git rev-parse HEAD)" --site "$PWD/site/output/site"
       - name: Verify current AI-Native term index and heading labels
         run: node scripts/validate-book-structure.mjs ai-native-organization

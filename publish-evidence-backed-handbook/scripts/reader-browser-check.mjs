@@ -1,5 +1,26 @@
 // Run through the host's Playwright CLI: async page => checkReaderBrowser(page, options).
 // Fixture inputs are built by build-reader-fixtures.mjs, outside publication output.
+async function waitForPairedArtwork(page, dark) {
+  const images = page.locator('figure[data-artwork-paired] img');
+  // Offscreen lazy images can keep the previous media source until requested.
+  await images.evaluateAll(items => {
+    for (const img of items) img.loading = 'eager';
+  });
+  await page.waitForFunction(expectDark =>
+    [...document.querySelectorAll('figure[data-artwork-paired] img')].every(img =>
+      img.currentSrc && img.currentSrc.includes('/assets/dark/') === expectDark
+    ), dark);
+  await images.evaluateAll(async (items, expectDark) => {
+    await Promise.all(items.map(img => img.decode()));
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    for (const img of items) {
+      if (!img.complete || !img.naturalWidth || img.currentSrc.includes('/assets/dark/') !== expectDark) {
+        throw Error('Artwork changed during media transition: ' + img.currentSrc);
+      }
+    }
+  }, dark);
+}
+
 export async function checkReaderBrowser(page, {urls, screenshotDirectory}) {
   await checkReaderTableAlignment(page, {urls});
   const results=[];
@@ -31,10 +52,9 @@ export async function checkReaderBrowser(page, {urls, screenshotDirectory}) {
         await page.emulateMedia({media:'print'});
         const print=await page.evaluate(()=>({semantic:[...document.querySelectorAll('.semantic-diagram')].every(d=>getComputedStyle(d).display==='none'),original:[...document.querySelectorAll('.diagram-print')].every(d=>getComputedStyle(d).display!=='none')}));
         if(!print.semantic||!print.original) throw Error('Print diagram selection: '+url);
-        await page.waitForFunction(()=>[...document.querySelectorAll('figure[data-artwork-paired] img')].every(img=>!img.currentSrc.includes('/assets/dark/')));
-        const printImages=page.locator('figure[data-artwork-paired] img');
-        for(let i=0;i<await printImages.count();i++) {const image=printImages.nth(i);await image.evaluate(img=>img.decode());if(await image.evaluate(img=>img.currentSrc.includes('/assets/dark/'))) throw Error('Dark print artwork: '+url);}
+        await waitForPairedArtwork(page, false);
         await page.emulateMedia({media:'screen'});
+        await waitForPairedArtwork(page, mode === 'dark');
         if(screenshotDirectory) {
           const diagram=page.locator('.semantic-diagram').first();if(await diagram.count()) await diagram.scrollIntoViewIfNeeded();
           await page.screenshot({path:screenshotDirectory+'/'+new URL(url).pathname.replaceAll('/','_')+width+'-'+mode+'.png'});
@@ -51,12 +71,20 @@ export async function checkReaderBrowser(page, {urls, screenshotDirectory}) {
   return results;
 }
 
-export async function checkReaderFallbacks(page, urls) {
+// Optional leases keep single-process browser runtimes isolated per context.
+// createContext(options, {purpose}) returns {context, close}; the caller owns it.
+export async function checkReaderFallbacks(page, urls, {initializeContext,createContext}={}) {
   const browser=page.context().browser(), results=[];
+  const acquire=async(options,purpose)=>{
+    if(createContext)return createContext(options,{purpose});
+    const context=await browser.newContext(options);
+    return {context,close:()=>context.close()};
+  };
   for(const url of urls) {
     for(const scheme of ['light','dark']) {
-      const context=await browser.newContext({javaScriptEnabled:false,colorScheme:scheme,viewport:{width:390,height:900}});
+      const lease=await acquire({javaScriptEnabled:false,colorScheme:scheme,viewport:{width:390,height:900},serviceWorkers:'block'},'no-js-'+scheme),{context}=lease;
       try {
+        if(initializeContext)await initializeContext(context);
         const p=await context.newPage();await p.goto(url);
         const images=p.locator('figure[data-artwork-paired] img');
         for(let i=0;i<await images.count();i++) {const image=images.nth(i);await image.scrollIntoViewIfNeeded();await image.evaluate(img=>img.decode());if((await image.evaluate(img=>img.currentSrc.includes('/assets/dark/')))!==(scheme==='dark')) throw Error('No-JavaScript artwork source: '+url);}
@@ -65,16 +93,17 @@ export async function checkReaderFallbacks(page, urls) {
         await p.emulateMedia({media:'print'});await p.waitForTimeout(300);
         if(await p.evaluate(()=>[...document.querySelectorAll('figure[data-artwork-paired] img')].some(img=>img.currentSrc.includes('/assets/dark/')))) throw Error('No-JavaScript print artwork: '+url);
         results.push({url,scheme,...screen,printFallback:true});
-      } finally {await context.close();}
+      } finally {await lease.close();}
     }
-    const context=await browser.newContext({viewport:{width:390,height:900}});
+    const lease=await acquire({viewport:{width:390,height:900},serviceWorkers:'block'},'blocked-storage'),{context}=lease;
     try {
+      if(initializeContext)await initializeContext(context);
       await context.addInitScript(()=>Object.defineProperty(window,'localStorage',{get(){throw Error('Blocked storage');}}));
       const p=await context.newPage();await p.goto(url);
       await p.locator('[data-theme-trigger]:visible').first().click();await p.locator('[data-theme-choice=dark]:visible').click();
       if(await p.evaluate(()=>document.documentElement.dataset.theme)!=='dark') throw Error('Blocked storage theme: '+url);
       results.push({url,blockedStorage:true});
-    } finally {await context.close();}
+    } finally {await lease.close();}
   }
   return results;
 }
