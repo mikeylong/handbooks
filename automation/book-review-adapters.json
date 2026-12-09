@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Book-owned fixture contracts. Unknown public titles fail closed until their adapter and coverage are supplied; this file does not determine public scope.",
+  "books": {
+    "production-ai-engineering": {"fixture": "production-integration", "chapters": 12},
+    "ai-evaluation": {"fixture": "changed-reportlab", "chapters": 12},
+    "ai-consulting": {"fixture": "retained-reportlab", "chapters": 12},
+    "claude-design": {"fixture": "changed-markdown", "chapters": 9},
+    "ai-native-organization": {
+      "fixture": "retained-reportlab",
+      "historicalValidation": "qa/v1.1.0/example-label-cleanup/validation-light.json"
+    }
+  }
+}
