@@ -1,0 +1,42 @@
+{
+  "id": "cloudflare",
+  "title": "Service recovery and firewall restoration (UTC)",
+  "layout": "ordered-sequence",
+  "nodes": [
+    {
+      "id": "decide",
+      "label": "14:02 · Decision",
+      "detail": "The team chooses to disable the managed rules."
+    },
+    {
+      "id": "disable",
+      "label": "14:07 · Action",
+      "detail": "An engineer executes the global shutdown of the WAF."
+    },
+    {
+      "id": "recover",
+      "label": "14:09 · Traffic recovers",
+      "detail": "Traffic and CPU return to their expected levels."
+    },
+    {
+      "id": "restore",
+      "label": "14:52 · Protection returns",
+      "detail": "The team re-enables the managed rules after testing."
+    }
+  ],
+  "edges": [
+    {
+      "from": "decide",
+      "to": "disable"
+    },
+    {
+      "from": "disable",
+      "to": "recover"
+    },
+    {
+      "from": "recover",
+      "to": "restore"
+    }
+  ],
+  "textEquivalent": "At 14:02 UTC the team decided to disable the managed rules. An engineer carried out the decision at 14:07. By 14:09 traffic and CPU had recovered. The rules returned to service at 14:52 after the team tested the rollback."
+}

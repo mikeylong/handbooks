@@ -1,0 +1,33 @@
+{
+  "id": "export",
+  "layout": "ordered-sequence",
+  "title": "Three decisions in one export",
+  "nodes": [
+    {
+      "id": "request",
+      "label": "Accept the request",
+      "detail": "The application binds Mina, Cedar and the dates to a job."
+    },
+    {
+      "id": "worker",
+      "label": "Create the file",
+      "detail": "The worker checks current permission and writes a private object."
+    },
+    {
+      "id": "deliver",
+      "label": "Release the bytes",
+      "detail": "The download service verifies Mina and her access again."
+    }
+  ],
+  "edges": [
+    {
+      "from": "request",
+      "to": "worker"
+    },
+    {
+      "from": "worker",
+      "to": "deliver"
+    }
+  ],
+  "textEquivalent": "The application binds Mina, Cedar and the dates to a job. The worker checks current permission and writes a private object. The download service verifies Mina and her access again."
+}

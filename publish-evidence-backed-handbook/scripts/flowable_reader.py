@@ -153,7 +153,11 @@ def build_reader(book_root, config, output, chrome=None):
    css = "table-scroll reader-compact-table" if compact else "table-scroll"
    blocks.append('<div class="'+css+'" tabindex="0"><table>'+''.join(rows)+'</table></div>')
   elif isinstance(x,KeepTogether):
+   disclosure=getattr(x,'reader_disclosure_title',None)
+   if disclosure:
+    blocks.append('<details class="reader-debrief"><summary><strong>'+html.escape(disclosure)+'</strong></summary>')
    for c in x._content:item(c)
+   if disclosure:blocks.append('</details>')
   elif getattr(x, '_canonical_term_index', False):
    blocks.append(x.html(r,index_targets))
   elif hasattr(x, 'semantic_definition'):

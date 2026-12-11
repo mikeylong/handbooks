@@ -1,0 +1,33 @@
+{
+  "id": "rotation",
+  "title": "How the new identity reaches a release runner",
+  "layout": "ordered-sequence",
+  "nodes": [
+    {
+      "id": "server",
+      "label": "GitHub presents a new RSA key",
+      "detail": "The release runner has the former public key on file."
+    },
+    {
+      "id": "client",
+      "label": "The client detects a mismatch",
+      "detail": "A runner enforcing its saved identity can stop the checkout."
+    },
+    {
+      "id": "verify",
+      "label": "The operator verifies the key",
+      "detail": "Match the presented key to the fingerprint GitHub published."
+    }
+  ],
+  "edges": [
+    {
+      "from": "server",
+      "to": "client"
+    },
+    {
+      "from": "client",
+      "to": "verify"
+    }
+  ],
+  "textEquivalent": "GitHub changes its RSA host identity. A release runner that saved the former public key can halt on the mismatch. Its operator can compare the presented key with GitHub’s published fingerprint before trusting it."
+}

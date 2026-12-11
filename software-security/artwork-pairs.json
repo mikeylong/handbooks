@@ -1,0 +1,1035 @@
+{
+  "schemaVersion": 1,
+  "book": "software-security",
+  "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+  "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+  "artwork": [
+    {
+      "chapter": 1,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The open drawer makes access to a specific record visible.",
+      "reviewStatus": "accepted",
+      "light": "reader/assets/chapter-01.png",
+      "lightSha256": "b94c0571fe97e0a3fee09634ba7c650bcf4f712493b31e53c03da655fb5ab725",
+      "lightDimensions": [
+        1536,
+        1024
+      ],
+      "dark": "assets/chapter-art/dark/chapter-01.png",
+      "darkSha256": "a7ff4387e425c7c7c4b8c5ab9fcae19038e893bd468a19fdc658e2670aa7699b",
+      "darkDimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/dark-originals/chapter-01.png",
+      "originalSha256": "0b5f2f3715c6c615a58f21dc6a10d9131ba616b8d3ea7230db07d914ac122b72",
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-b6779437-1028-41c4-8d82-a3d48982d555.png",
+      "prompt": "Use case style-transfer. Reference 1 is the exact subject and composition. Reference 2 supplies only engraving style and shading for a dark page. Redraw the first plate as a detailed natural ivory-on-charcoal engraving. Preserve object count, framing, viewpoint, silhouette and proportions of the first image. Fine pale illuminated surfaces, dark opaque material and deeply shaded recesses, crisp hatching. Fully transparent exterior and true transparent gaps. No glow, no inversion, no solid background, no lettering, no border. Landscape 3:2.",
+      "compositionReference": {
+        "path": "art/originals/01.png",
+        "sha256": "8126393225e86f075105c706ea3751f59f853ba25823569fa076d83846a7181d"
+      },
+      "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+      "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+      "normalization": "magick INPUT -channel A -evaluate ThresholdBlack 0.5% -evaluate ThresholdWhite 98% +channel -strip PNG32:OUTPUT",
+      "outerBackground": "transparent",
+      "transparencyReview": {
+        "mode": "RGBA",
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "foregroundBounds": [
+          250,
+          22,
+          1246,
+          989
+        ],
+        "pageBackground": "#191918",
+        "compositedCornerPixels": [
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ]
+        ]
+      }
+    },
+    {
+      "chapter": 2,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The cutaway exposes the shared doorway between trust zones.",
+      "reviewStatus": "accepted",
+      "light": "reader/assets/chapter-02.png",
+      "lightSha256": "ad9658bfccb51325dbcdd11c4562e90f5f0113a27553abc450676eaa7d476c5b",
+      "lightDimensions": [
+        1536,
+        1024
+      ],
+      "dark": "assets/chapter-art/dark/chapter-02.png",
+      "darkSha256": "429fbbfcc08bde69ffca49b14a29a7ef83d8107c967730bae046cdcf47daa160",
+      "darkDimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/dark-originals/chapter-02.png",
+      "originalSha256": "f7416d670b3497d561e3b85794a7e0c83124c6092c66dcb39b83febf2087e729",
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-ae5e9414-ae6c-4908-9bfa-d8fba73461f2.png",
+      "prompt": "Use case style-transfer. Reference 1 is the exact subject and composition. Reference 2 supplies only engraving style and shading for a dark page. Redraw the first plate as a detailed natural ivory-on-charcoal engraving. Preserve object count, framing, viewpoint, silhouette and proportions of the first image. Fine pale illuminated surfaces, dark opaque material and deeply shaded recesses, crisp hatching. Fully transparent exterior and true transparent gaps. No glow, no inversion, no solid background, no lettering, no border. Landscape 3:2.",
+      "compositionReference": {
+        "path": "art/originals/02.png",
+        "sha256": "d85f08c39d1f3cd51162371ccc698867fb712ad1d6e2888b08fa1e331638f5dd"
+      },
+      "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+      "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+      "normalization": "magick INPUT -channel A -evaluate ThresholdBlack 0.5% -evaluate ThresholdWhite 98% +channel -strip PNG32:OUTPUT",
+      "outerBackground": "transparent",
+      "transparencyReview": {
+        "mode": "RGBA",
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "foregroundBounds": [
+          77,
+          27,
+          1461,
+          989
+        ],
+        "pageBackground": "#191918",
+        "compositedCornerPixels": [
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ]
+        ]
+      }
+    },
+    {
+      "chapter": 3,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The loupe and portrait distinguish the identity check from later permission decisions.",
+      "reviewStatus": "accepted",
+      "light": "reader/assets/chapter-03.png",
+      "lightSha256": "e948544a8fd0f5638807644c0184c0f47186a8bc4fef9ea73d6486f6906442b3",
+      "lightDimensions": [
+        1536,
+        1024
+      ],
+      "dark": "assets/chapter-art/dark/chapter-03.png",
+      "darkSha256": "c286b28bca51b3814c0187df3c8db9b4e8457e44d35f65f6b026b31085f9abaa",
+      "darkDimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/dark-originals/chapter-03.png",
+      "originalSha256": "7269683408be9cfdd1b9633900a9f0547f7ab0342a85ad68a00cf8a56351a8c0",
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-33437c64-e3ef-42bf-8af7-9f6613099ece.png",
+      "prompt": "Use case style-transfer. Reference 1 is the exact subject and composition. Reference 2 supplies only engraving style and shading for a dark page. Redraw the first plate as a detailed natural ivory-on-charcoal engraving. Preserve object count, framing, viewpoint, silhouette and proportions of the first image. Fine pale illuminated surfaces, dark opaque material and deeply shaded recesses, crisp hatching. Fully transparent exterior and true transparent gaps. No glow, no inversion, no solid background, no lettering, no border. Landscape 3:2.",
+      "compositionReference": {
+        "path": "art/originals/03.png",
+        "sha256": "8eaaadf3a8a1b13fd1a7cd2a99eb51c8a65d6a90a4965a8f9db900d694af2480"
+      },
+      "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+      "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+      "normalization": "magick INPUT -channel A -evaluate ThresholdBlack 0.5% -evaluate ThresholdWhite 98% +channel -strip PNG32:OUTPUT",
+      "outerBackground": "transparent",
+      "transparencyReview": {
+        "mode": "RGBA",
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "foregroundBounds": [
+          174,
+          60,
+          1391,
+          966
+        ],
+        "pageBackground": "#191918",
+        "compositedCornerPixels": [
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ]
+        ]
+      }
+    },
+    {
+      "chapter": 4,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "Separate keys show the scope of a grant.",
+      "reviewStatus": "accepted",
+      "light": "reader/assets/chapter-04.png",
+      "lightSha256": "88670ee5ec7969496f5bc7d022a3435b5624fec0d940ddc5588ff057f6de3d99",
+      "lightDimensions": [
+        1536,
+        1024
+      ],
+      "dark": "assets/chapter-art/dark/chapter-04.png",
+      "darkSha256": "12e536aab7dbfc7455aa4bb1c31ab50e88e81f2c1a19fdf73f0efdce530588da",
+      "darkDimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/dark-originals/chapter-04.png",
+      "originalSha256": "bd77b59ff49e07bdb5d0c07e36415cb2acb5406b035841ac2ea61622a9657121",
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-22b99a7f-5110-4ba1-a2c3-3341d42c86a9.png",
+      "prompt": "Use case style-transfer. Reference 1 is the exact subject and composition. Reference 2 supplies only engraving style and shading for a dark page. Redraw the first plate as a detailed natural ivory-on-charcoal engraving. Preserve object count, framing, viewpoint, silhouette and proportions of the first image. Fine pale illuminated surfaces, dark opaque material and deeply shaded recesses, crisp hatching. Fully transparent exterior and true transparent gaps. No glow, no inversion, no solid background, no lettering, no border. Landscape 3:2.",
+      "compositionReference": {
+        "path": "art/originals/04.png",
+        "sha256": "fb9bf030270629ef4295bbbc1950ba26dad81b8875fa9f8ed090d885673460ea"
+      },
+      "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+      "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+      "normalization": "magick INPUT -channel A -evaluate ThresholdBlack 0.5% -evaluate ThresholdWhite 98% +channel -strip PNG32:OUTPUT",
+      "outerBackground": "transparent",
+      "transparencyReview": {
+        "mode": "RGBA",
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "foregroundBounds": [
+          234,
+          17,
+          1375,
+          980
+        ],
+        "pageBackground": "#191918",
+        "compositedCornerPixels": [
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ]
+        ]
+      }
+    },
+    {
+      "chapter": 5,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The sieve illustrates how a narrow input rule admits a subset.",
+      "reviewStatus": "accepted",
+      "light": "reader/assets/chapter-05.png",
+      "lightSha256": "66bef545a5cc5f0c6b80fe0e83c9ea1f8e354e05533fc286d6d8997a33af460e",
+      "lightDimensions": [
+        1536,
+        1024
+      ],
+      "dark": "assets/chapter-art/dark/chapter-05.png",
+      "darkSha256": "c298a853e60ab63fad2e0077ab57377e53e81c62c338cbbad84d61984e605fa9",
+      "darkDimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/dark-originals/chapter-05.png",
+      "originalSha256": "18aacdaa326ae9855e57c7f09812f89dd52239d88de784165958bb1bc87e7f4f",
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-fa51417a-279a-4e6a-93d0-07b415dbddb4.png",
+      "prompt": "Use case style-transfer. Reference 1 is the exact subject and composition. Reference 2 supplies only engraving style and shading for a dark page. Redraw the first plate as a detailed natural ivory-on-charcoal engraving. Preserve object count, framing, viewpoint, silhouette and proportions of the first image. Fine pale illuminated surfaces, dark opaque material and deeply shaded recesses, crisp hatching. Fully transparent exterior and true transparent gaps. No glow, no inversion, no solid background, no lettering, no border. Landscape 3:2.",
+      "compositionReference": {
+        "path": "art/originals/05.png",
+        "sha256": "a567dec1be4eeeeb579d65b464b9fe82ea5fa3e975c74cc9bb0c8a31c2b8290c"
+      },
+      "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+      "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+      "normalization": "magick INPUT -channel A -evaluate ThresholdBlack 0.5% -evaluate ThresholdWhite 98% +channel -strip PNG32:OUTPUT",
+      "outerBackground": "transparent",
+      "transparencyReview": {
+        "mode": "RGBA",
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "foregroundBounds": [
+          262,
+          30,
+          1247,
+          995
+        ],
+        "pageBackground": "#191918",
+        "compositedCornerPixels": [
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ]
+        ]
+      }
+    },
+    {
+      "chapter": 6,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The switchboard makes explicit routes between endpoints visible.",
+      "reviewStatus": "accepted",
+      "light": "reader/assets/chapter-06.png",
+      "lightSha256": "00766bd149d1b61a6a980db7720eef4b66c133b07efc295669d5ffcc1c25db81",
+      "lightDimensions": [
+        1536,
+        1024
+      ],
+      "dark": "assets/chapter-art/dark/chapter-06.png",
+      "darkSha256": "72229ec25661f91a0cd57092a47cad124a75988d37a7667c755d17263a1eb1b6",
+      "darkDimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/dark-originals/chapter-06.png",
+      "originalSha256": "2f993e882f237120de4beb3b019b0aaaa3339bd7dd513f0201343599b827b8e0",
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-c8a8acce-6d7e-4b34-9909-3885dc4c16bf.png",
+      "prompt": "Use case style-transfer. Reference 1 is the exact subject and composition. Reference 2 supplies only engraving style and shading for a dark page. Redraw the first plate as a detailed natural ivory-on-charcoal engraving. Preserve object count, framing, viewpoint, silhouette and proportions of the first image. Fine pale illuminated surfaces, dark opaque material and deeply shaded recesses, crisp hatching. Fully transparent exterior and true transparent gaps. No glow, no inversion, no solid background, no lettering, no border. Landscape 3:2.",
+      "compositionReference": {
+        "path": "art/originals/06.png",
+        "sha256": "507a81b34636c0d11a1c5aee65e800baa30d03f3c83127d9f570ec406d46bf82"
+      },
+      "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+      "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+      "normalization": "magick INPUT -channel A -evaluate ThresholdBlack 0.5% -evaluate ThresholdWhite 98% +channel -strip PNG32:OUTPUT",
+      "outerBackground": "transparent",
+      "transparencyReview": {
+        "mode": "RGBA",
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "foregroundBounds": [
+          251,
+          15,
+          1210,
+          988
+        ],
+        "pageBackground": "#191918",
+        "compositedCornerPixels": [
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ]
+        ]
+      }
+    },
+    {
+      "chapter": 7,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The strongbox puts stored records inside a protective boundary.",
+      "reviewStatus": "accepted",
+      "light": "reader/assets/chapter-07.png",
+      "lightSha256": "582e11a8ed903d9d227510bf6f64e716eac9b3d0c35fd297d96f367f23faa43d",
+      "lightDimensions": [
+        1536,
+        1024
+      ],
+      "dark": "assets/chapter-art/dark/chapter-07.png",
+      "darkSha256": "28dbc16a5680d8e37b555c391067bf2f0ede97195ce335c8409c178cdca6cc41",
+      "darkDimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/dark-originals/chapter-07.png",
+      "originalSha256": "267361adbbe13534ded4326355104be4154d757ca62ab88311a334f5e6709370",
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-bccc75c3-8f58-4772-8dd4-ad87025aeb9d.png",
+      "prompt": "Use case style-transfer. Reference 1 is the exact subject and composition. Reference 2 supplies only engraving style and shading for a dark page. Redraw the first plate as a detailed natural ivory-on-charcoal engraving. Preserve object count, framing, viewpoint, silhouette and proportions of the first image. Fine pale illuminated surfaces, dark opaque material and deeply shaded recesses, crisp hatching. Fully transparent exterior and true transparent gaps. No glow, no inversion, no solid background, no lettering, no border. Landscape 3:2.",
+      "compositionReference": {
+        "path": "art/originals/07.png",
+        "sha256": "78a9d745df6091c83449dee0fd9f835a0e81f2fa8a98a886f65f23027bb10a9f"
+      },
+      "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+      "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+      "normalization": "magick INPUT -channel A -evaluate ThresholdBlack 0.5% -evaluate ThresholdWhite 98% +channel -strip PNG32:OUTPUT",
+      "outerBackground": "transparent",
+      "transparencyReview": {
+        "mode": "RGBA",
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "foregroundBounds": [
+          262,
+          13,
+          1207,
+          978
+        ],
+        "pageBackground": "#191918",
+        "compositedCornerPixels": [
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ]
+        ]
+      }
+    },
+    {
+      "chapter": 8,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The isolated key emphasizes separate custody of secrets.",
+      "reviewStatus": "accepted",
+      "light": "reader/assets/chapter-08.png",
+      "lightSha256": "ceec4622e2070862cc1c9ce0fafbd66d116a8f568c73057d11805c007c458f65",
+      "lightDimensions": [
+        1536,
+        1024
+      ],
+      "dark": "assets/chapter-art/dark/chapter-08.png",
+      "darkSha256": "de6e7a6262c8605ef58bccbe5242ac48a3f995af10dd4c33c086def6e9b68b1e",
+      "darkDimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/dark-originals/chapter-08.png",
+      "originalSha256": "247af34eff47c42d13a9fcfcd61f98fc32a1abd5a4b041a4db2a974509106134",
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-38183a0a-f555-4ee0-b528-1d3a9fbb4ff6.png",
+      "prompt": "Use case style-transfer. Reference 1 is the exact subject and composition. Reference 2 supplies only engraving style and shading for a dark page. Redraw the first plate as a detailed natural ivory-on-charcoal engraving. Preserve object count, framing, viewpoint, silhouette and proportions of the first image. Fine pale illuminated surfaces, dark opaque material and deeply shaded recesses, crisp hatching. Fully transparent exterior and true transparent gaps. No glow, no inversion, no solid background, no lettering, no border. Landscape 3:2.",
+      "compositionReference": {
+        "path": "art/originals/08.png",
+        "sha256": "ec92fe5650c0f95e3b7bb0ca647b71503786c84738b84510b35c2c87d977016d"
+      },
+      "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+      "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+      "normalization": "magick INPUT -channel A -evaluate ThresholdBlack 0.5% -evaluate ThresholdWhite 98% +channel -strip PNG32:OUTPUT",
+      "outerBackground": "transparent",
+      "transparencyReview": {
+        "mode": "RGBA",
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "foregroundBounds": [
+          361,
+          18,
+          1268,
+          1005
+        ],
+        "pageBackground": "#191918",
+        "compositedCornerPixels": [
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ]
+        ]
+      }
+    },
+    {
+      "chapter": 9,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The magnifier directs attention to one dependency in a chain.",
+      "reviewStatus": "accepted",
+      "light": "reader/assets/chapter-09.png",
+      "lightSha256": "6f341e0877ccda05742da5f270097d61d9762b2ae7400b5681d69a6ccfc41557",
+      "lightDimensions": [
+        1536,
+        1024
+      ],
+      "dark": "assets/chapter-art/dark/chapter-09.png",
+      "darkSha256": "446c03649c60c80988bf94888c3557fc2ebd17b8217fb4a010719fe4b2771d6b",
+      "darkDimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/dark-originals/chapter-09.png",
+      "originalSha256": "626f55ed0ef828ca12b2ae09816db678080baf14f4aadcc2571143eca22580c7",
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-82780eb0-d390-4aa8-aa81-f760dc61a489.png",
+      "prompt": "Use case style-transfer. Reference 1 is the exact subject and composition. Reference 2 supplies only engraving style and shading for a dark page. Redraw the first plate as a detailed natural ivory-on-charcoal engraving. Preserve object count, framing, viewpoint, silhouette and proportions of the first image. Fine pale illuminated surfaces, dark opaque material and deeply shaded recesses, crisp hatching. Fully transparent exterior and true transparent gaps. No glow, no inversion, no solid background, no lettering, no border. Landscape 3:2.",
+      "compositionReference": {
+        "path": "art/originals/09.png",
+        "sha256": "f2efcc863adedb0cc4fdb33c57eedafcd269041b5d97a9eb08aea51ace52bf29"
+      },
+      "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+      "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+      "normalization": "magick INPUT -channel A -evaluate ThresholdBlack 0.5% -evaluate ThresholdWhite 98% +channel -strip PNG32:OUTPUT",
+      "outerBackground": "transparent",
+      "transparencyReview": {
+        "mode": "RGBA",
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "foregroundBounds": [
+          72,
+          154,
+          1470,
+          905
+        ],
+        "pageBackground": "#191918",
+        "compositedCornerPixels": [
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ]
+        ]
+      }
+    },
+    {
+      "chapter": 10,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The press distinguishes a production process from its output.",
+      "reviewStatus": "accepted",
+      "light": "reader/assets/chapter-10.png",
+      "lightSha256": "8b5a406cf67bea03fabd221897976ca567b19a57407d53576aa2f024902b985c",
+      "lightDimensions": [
+        1536,
+        1024
+      ],
+      "dark": "assets/chapter-art/dark/chapter-10.png",
+      "darkSha256": "4d572c09d4d1d38c1886b78201e5ba1fb493b49216ab560abdb52e3f3e21e59c",
+      "darkDimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/dark-originals/chapter-10.png",
+      "originalSha256": "e2b46d94eb52faeb7e6981fb6b0c90de1bb24df7d69807385c8f162f01bf0088",
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-3e1a003f-9430-42fc-b069-83c120d0570c.png",
+      "prompt": "Use case style-transfer. Reference 1 is the exact subject and composition. Reference 2 supplies only engraving style and shading for a dark page. Redraw the first plate as a detailed natural ivory-on-charcoal engraving. Preserve object count, framing, viewpoint, silhouette and proportions of the first image. Fine pale illuminated surfaces, dark opaque material and deeply shaded recesses, crisp hatching. Fully transparent exterior and true transparent gaps. No glow, no inversion, no solid background, no lettering, no border. Landscape 3:2.",
+      "compositionReference": {
+        "path": "art/originals/10.png",
+        "sha256": "c3ff00cd368e557808b86e880d5708fd9e7c22810535814c73a8c46d4b9d2dbb"
+      },
+      "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+      "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+      "normalization": "magick INPUT -channel A -evaluate ThresholdBlack 0.5% -evaluate ThresholdWhite 98% +channel -strip PNG32:OUTPUT",
+      "outerBackground": "transparent",
+      "transparencyReview": {
+        "mode": "RGBA",
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "foregroundBounds": [
+          259,
+          16,
+          1315,
+          1005
+        ],
+        "pageBackground": "#191918",
+        "compositedCornerPixels": [
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ]
+        ]
+      }
+    },
+    {
+      "chapter": 11,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The paused gripper marks the decision before an agent acts.",
+      "reviewStatus": "accepted",
+      "light": "reader/assets/chapter-11.png",
+      "lightSha256": "5ff8a1c75ea11f50cec05ea57723e36bb58d0d7313d5e6777d45f158e3522a8d",
+      "lightDimensions": [
+        1536,
+        1024
+      ],
+      "dark": "assets/chapter-art/dark/chapter-11.png",
+      "darkSha256": "84a684dca0df5221cb0fcb349fc58b4f2dbe37f5234bf315196055bd19c0e22f",
+      "darkDimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/dark-originals/chapter-11.png",
+      "originalSha256": "d3c4f3aee9dbc2b286e93f21ae0f37ddcddedab8711d31d2724ee925c6f27723",
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-363230af-f964-4c8b-b976-7b1646ee450f.png",
+      "prompt": "Use case style-transfer. Reference 1 is the exact subject and composition. Reference 2 supplies only engraving style and shading for a dark page. Redraw the first plate as a detailed natural ivory-on-charcoal engraving. Preserve object count, framing, viewpoint, silhouette and proportions of the first image. Fine pale illuminated surfaces, dark opaque material and deeply shaded recesses, crisp hatching. Fully transparent exterior and true transparent gaps. No glow, no inversion, no solid background, no lettering, no border. Landscape 3:2.",
+      "compositionReference": {
+        "path": "art/originals/11.png",
+        "sha256": "aef421e74f4cd061f75d1dcf4557590175316b70eade27f4daf8ca2c00583f40"
+      },
+      "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+      "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+      "normalization": "magick INPUT -channel A -evaluate ThresholdBlack 0.5% -evaluate ThresholdWhite 98% +channel -strip PNG32:OUTPUT",
+      "outerBackground": "transparent",
+      "transparencyReview": {
+        "mode": "RGBA",
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "foregroundBounds": [
+          242,
+          16,
+          1265,
+          1010
+        ],
+        "pageBackground": "#191918",
+        "compositedCornerPixels": [
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ]
+        ]
+      }
+    },
+    {
+      "chapter": 12,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The recorder captures activity over time for later investigation.",
+      "reviewStatus": "accepted",
+      "light": "reader/assets/chapter-12.png",
+      "lightSha256": "d76d5aa98014ffa8d48a6266f92597c93bbd68b6c28086fc23e8354a27cffafd",
+      "lightDimensions": [
+        1536,
+        1024
+      ],
+      "dark": "assets/chapter-art/dark/chapter-12.png",
+      "darkSha256": "8510dc6e909ea943f4e088efe5e21baf3630f556e9ccebbee5524b09ce8475ae",
+      "darkDimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/dark-originals/chapter-12.png",
+      "originalSha256": "3fa1964fe05cd6795041e0c568fa360820f82972f151bfb21a89d5da4022e71b",
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-56cfca1f-ad83-48a7-b641-6eb6b79a988f.png",
+      "prompt": "Use case style-transfer. Reference 1 is the exact subject and composition. Reference 2 supplies only engraving style and shading for a dark page. Redraw the first plate as a detailed natural ivory-on-charcoal engraving. Preserve object count, framing, viewpoint, silhouette and proportions of the first image. Fine pale illuminated surfaces, dark opaque material and deeply shaded recesses, crisp hatching. Fully transparent exterior and true transparent gaps. No glow, no inversion, no solid background, no lettering, no border. Landscape 3:2.",
+      "compositionReference": {
+        "path": "art/originals/12.png",
+        "sha256": "6e5f9eeebe10d064d4418c35fc09c9dc9ae1240cd88e2a2749bdab8b53c845e7"
+      },
+      "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+      "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+      "normalization": "magick INPUT -channel A -evaluate ThresholdBlack 0.5% -evaluate ThresholdWhite 98% +channel -strip PNG32:OUTPUT",
+      "outerBackground": "transparent",
+      "transparencyReview": {
+        "mode": "RGBA",
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "foregroundBounds": [
+          209,
+          12,
+          1326,
+          997
+        ],
+        "pageBackground": "#191918",
+        "compositedCornerPixels": [
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ]
+        ]
+      }
+    },
+    {
+      "chapter": 13,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The caliper represents a test against a defined criterion.",
+      "reviewStatus": "accepted",
+      "light": "reader/assets/chapter-13.png",
+      "lightSha256": "886da86390326a5256dfc6bec99b33d9e5eba1234722fd5f04fa3ea8fa0d2a26",
+      "lightDimensions": [
+        1536,
+        1024
+      ],
+      "dark": "assets/chapter-art/dark/chapter-13.png",
+      "darkSha256": "7028cda1f58cb85f9e1cf8548c304f42c5c4d0672acadb7f8f3021ab814a450c",
+      "darkDimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/dark-originals/chapter-13.png",
+      "originalSha256": "ae49b772a2e569a4e0626efdd52d4b12e05ecf7c17a70b36fb3da99cdf661186",
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-634b0444-d1d5-4049-b457-87af6afa84ad.png",
+      "prompt": "Use case style-transfer. Reference 1 is the exact subject and composition. Reference 2 supplies only engraving style and shading for a dark page. Redraw the first plate as a detailed natural ivory-on-charcoal engraving. Preserve object count, framing, viewpoint, silhouette and proportions of the first image. Fine pale illuminated surfaces, dark opaque material and deeply shaded recesses, crisp hatching. Fully transparent exterior and true transparent gaps. No glow, no inversion, no solid background, no lettering, no border. Landscape 3:2.",
+      "compositionReference": {
+        "path": "art/originals/13.png",
+        "sha256": "3761ef3b94784e340863cea29dafdc8545d55864dac52dc246b31029ea850df5"
+      },
+      "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+      "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+      "normalization": "magick INPUT -channel A -evaluate ThresholdBlack 0.5% -evaluate ThresholdWhite 98% +channel -strip PNG32:OUTPUT",
+      "outerBackground": "transparent",
+      "transparencyReview": {
+        "mode": "RGBA",
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "foregroundBounds": [
+          149,
+          84,
+          1497,
+          952
+        ],
+        "pageBackground": "#191918",
+        "compositedCornerPixels": [
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ],
+          [
+            25,
+            25,
+            24,
+            255
+          ]
+        ]
+      }
+    }
+  ]
+}

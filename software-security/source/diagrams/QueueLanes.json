@@ -1,0 +1,124 @@
+{
+  "id": "queue-lanes",
+  "title": "Completion times in the two queues",
+  "layout": "grouped-map",
+  "width": 360,
+  "height": 204,
+  "nodes": [
+    {
+      "id": "shared-batch",
+      "label": "20 batch jobs",
+      "x": 96,
+      "y": 45,
+      "width": 158,
+      "height": 22,
+      "kind": "node",
+      "fontSize": 8.2
+    },
+    {
+      "id": "shared-interactive",
+      "label": "1 preview",
+      "x": 254,
+      "y": 71,
+      "width": 79,
+      "height": 22,
+      "kind": "agent",
+      "fontSize": 8.2
+    },
+    {
+      "id": "reserved-batch",
+      "label": "20 batch jobs",
+      "x": 96,
+      "y": 125,
+      "width": 237,
+      "height": 22,
+      "kind": "node",
+      "fontSize": 8.2
+    },
+    {
+      "id": "reserved-interactive",
+      "label": "1 preview",
+      "x": 96,
+      "y": 151,
+      "width": 79,
+      "height": 22,
+      "kind": "agent",
+      "fontSize": 8.2
+    }
+  ],
+  "edges": [],
+  "labels": [
+    {
+      "text": "Shared pool",
+      "x": 0,
+      "y": 47,
+      "width": 85
+    },
+    {
+      "text": "10 workers",
+      "x": 0,
+      "y": 62,
+      "width": 85
+    },
+    {
+      "text": "Reserved slots",
+      "x": 0,
+      "y": 127,
+      "width": 85
+    },
+    {
+      "text": "8 batch + 2 preview",
+      "x": 0,
+      "y": 142,
+      "width": 85
+    },
+    {
+      "text": "0",
+      "x": 88,
+      "y": 183,
+      "width": 16
+    },
+    {
+      "text": "1 s",
+      "x": 162,
+      "y": 183,
+      "width": 26
+    },
+    {
+      "text": "2 s",
+      "x": 241,
+      "y": 183,
+      "width": 26
+    },
+    {
+      "text": "3 s",
+      "x": 320,
+      "y": 183,
+      "width": 26
+    }
+  ],
+  "textEquivalent": "In the shared pool, twenty batch jobs occupy all ten workers in two waves from zero to two seconds. The preview job runs from second two to second three. With eight batch workers and two reserved preview workers, the preview job runs in the first second and the batch jobs finish in three waves at second three.",
+  "measurement": {
+    "unit": "seconds",
+    "axisOrigin": 96,
+    "pointsPerSecond": 79,
+    "intervals": {
+      "shared-batch": [
+        0,
+        2
+      ],
+      "shared-interactive": [
+        2,
+        3
+      ],
+      "reserved-batch": [
+        0,
+        3
+      ],
+      "reserved-interactive": [
+        0,
+        1
+      ]
+    }
+  }
+}

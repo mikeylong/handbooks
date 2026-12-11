@@ -27,8 +27,10 @@ jobs:
           cmp scripts/test-release-before-pr.mjs automation/test-release-before-pr.mjs
           node --test scripts/test-release-before-pr.mjs automation/test-verify-weekly-review.mjs
           node scripts/verify-release-before-pr.mjs --checkout "$PWD" --commit "$(git rev-parse HEAD)" --site "$PWD/site/output/site"
-      - name: Verify current AI-Native term index and heading labels
-        run: node scripts/validate-book-structure.mjs ai-native-organization
+      - name: Verify current AI-Native and Software Security indexes and heading labels
+        run: |
+          node scripts/validate-book-structure.mjs ai-native-organization
+          node scripts/validate-book-structure.mjs software-security
 
   validate-velori:
     runs-on: ubuntu-latest

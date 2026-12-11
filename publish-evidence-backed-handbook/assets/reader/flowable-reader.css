@@ -63,3 +63,23 @@
 .ordered-sequence li:not(:last-child):after{content:"↓";position:absolute;left:0;bottom:.2rem;font-size:1.2rem}
 .ordered-sequence strong{min-height:0;margin-bottom:.25rem}
 .ordered-sequence li:last-child{padding-bottom:0}
+
+.reader-debrief {
+  margin-block: 1.25rem;
+  border-block: 1px solid var(--line, currentColor);
+  padding-block: .75rem;
+}
+.reader-debrief summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.reader-debrief summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+@media print {
+  .reader-debrief::details-content {
+    display: block;
+    content-visibility: visible;
+  }
+}

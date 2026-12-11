@@ -101,7 +101,8 @@ for(const leaked of ['<span data-pdf-downloads></span>','<a data-markdown-downlo
 }
 assert.throws(()=>validateGalleryPublications(gallery.replace('</main>','<p>Use the Daytime version for printing.</p></main>'),galleryPaths),/Standalone PDF printing guidance/);
 console.log('Gallery download controls and standalone printing notes are rejected; reader downloads remain available.');
-for (const path of ['ai-evaluation', 'production-ai-engineering', 'ai-consulting', 'claude-design']) {
+for (const galleryPath of galleryPaths) {
+ const path = galleryPath.slice(1, -1);
  const reader = await readFile(resolve(output,path,'index.html'), 'utf8');
  assert.doesNotMatch(reader, /release-window|data-countdown-|Next version review|The next review has not been scheduled\./, `${path}: public review chrome must be omitted`);
  validateGalleryCover(gallery, `/${path}/`, reader);

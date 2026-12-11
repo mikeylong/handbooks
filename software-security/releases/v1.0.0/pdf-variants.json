@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "book": "software-security",
+  "title": "Software Security",
+  "version": "1.0.0",
+  "date": "2026-12-10",
+  "pdf": "output/pdf/software-security-v1.0.0-2026-12-10-daytime-r1.pdf",
+  "sha256": "2fd7875edf5104741d1c0037280fce4bb824081d415220089469a513dbbed2cb",
+  "pages": 104,
+  "variants": [
+    {
+      "theme": "light",
+      "displayName": "Daytime version",
+      "appearanceRevision": 1,
+      "approvalStatus": "approved",
+      "path": "software-security/output/pdf/software-security-v1.0.0-2026-12-10-daytime-r1.pdf",
+      "publicUrl": "/software-security/editions/v1.0.0/software-security-v1.0.0-2026-12-10-daytime-r1.pdf",
+      "downloadFilename": "software-security-v1.0.0-2026-12-10-daytime-r1.pdf",
+      "sha256": "2fd7875edf5104741d1c0037280fce4bb824081d415220089469a513dbbed2cb",
+      "bytes": 18717722,
+      "pages": 104,
+      "pageMap": {
+        "path": "software-security/qa/page-map-light.json",
+        "sha256": "7800412671b2531504cf186cb2eb98a9fd90bce308b78c97def353cbcce77669"
+      },
+      "appearanceDate": "2026-12-10"
+    },
+    {
+      "theme": "dark",
+      "displayName": "Late night version",
+      "appearanceRevision": 1,
+      "approvalStatus": "approved",
+      "path": "software-security/output/pdf/software-security-v1.0.0-2026-12-10-late-night-r1.pdf",
+      "publicUrl": "/software-security/editions/v1.0.0/software-security-v1.0.0-2026-12-10-late-night-r1.pdf",
+      "downloadFilename": "software-security-v1.0.0-2026-12-10-late-night-r1.pdf",
+      "sha256": "a26771ca78774f9eca369ddfac8fd1634e609c08758f2777047c5c8a7fea6ca5",
+      "bytes": 32711003,
+      "pages": 104,
+      "pageMap": {
+        "path": "software-security/qa/page-map-dark.json",
+        "sha256": "14ba18afac55e03a822975e1ec068df677bee8d442e586589d56803b47dd471a"
+      },
+      "proof": {
+        "parity": {
+          "path": "software-security/qa/parity.json",
+          "sha256": "80064f06998e781cb02609f9c20dc4a4ee6fabbd323eb2a968d75561ca9d0525"
+        },
+        "visualApproval": {
+          "status": "approved",
+          "sha256": "a26771ca78774f9eca369ddfac8fd1634e609c08758f2777047c5c8a7fea6ca5",
+          "date": "2026-12-10",
+          "authority": "Mike explicitly approved publication of the reviewed Software Security first edition.",
+          "baseline": null,
+          "version": "1.0.0",
+          "review": "software-security/releases/v1.0.0/visual-review.md"
+        }
+      },
+      "appearanceDate": "2026-12-10"
+    }
+  ]
+}
