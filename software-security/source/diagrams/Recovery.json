@@ -1,0 +1,37 @@
+{
+  "id": "recovery",
+  "title": "What can the account holder still prove?",
+  "layout": "branch-actions",
+  "nodes": [
+    {
+      "id": "session",
+      "label": "Active session",
+      "detail": "Reauthenticate before adding a new sign-in method."
+    },
+    {
+      "id": "factor",
+      "label": "Recovery factor",
+      "detail": "Check the enrolled factor and consume a one-use code."
+    },
+    {
+      "id": "none",
+      "label": "No enrolled proof",
+      "detail": "Hold the change for the documented recovery process."
+    }
+  ],
+  "edges": [
+    {
+      "from": "wait",
+      "to": "session"
+    },
+    {
+      "from": "wait",
+      "to": "factor"
+    },
+    {
+      "from": "wait",
+      "to": "none"
+    }
+  ],
+  "textEquivalent": "An active session can initiate a change with reauthentication. A previously enrolled recovery factor can establish a separate route. If neither is available, hold the change and use the documented recovery process."
+}

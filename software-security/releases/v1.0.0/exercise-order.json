@@ -1,0 +1,531 @@
+{
+  "status": "passed",
+  "exercises": 21,
+  "worksheet": {
+    "workedControls": 1,
+    "unansweredTransferCases": 4
+  },
+  "forewordOmitsPacketOutcomes": true,
+  "markdown": [
+    {
+      "exercise": "1.1 Write down what must stay true",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "2.4 Decide what may leave the application",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "3.4 Upgrade stored passwords while people can still sign in",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "4.2 Recheck access when a queued job runs",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "5.4 Validate the meaning of a model’s proposed filter",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "6.2 Limit the work each request creates",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "6.4 Budget a model request before dispatch",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "7.3 Prove a backup can serve a customer",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "7.4 Keep a deletion from reversing after restore",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "8.4 Case study · A GitHub key appears in public",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "9.3 Triage an advisory with incomplete inventory",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "9.4 Evaluate a library suggested by a coding assistant",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "10.2 Review a coding agent’s changes",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "10.3 Design a rollout that can be stopped",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "10.4 Case study · An outage at Cloudflare",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "11.2 Approve the exact export",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "12.1 Trace an export across services",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "12.2 Contain a suspected disclosure",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "13.3 Score the actions an agent takes",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "Frame House — Write the decision",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "Frame House — Monday morning, three receipts",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    }
+  ],
+  "html": [
+    {
+      "exercise": "1.1 Write down what must stay true",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "2.4 Decide what may leave the application",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "3.4 Upgrade stored passwords while people can still sign in",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "4.2 Recheck access when a queued job runs",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "5.4 Validate the meaning of a model’s proposed filter",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "6.2 Limit the work each request creates",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "6.4 Budget a model request before dispatch",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "7.3 Prove a backup can serve a customer",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "7.4 Keep a deletion from reversing after restore",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "8.4 Case study · A GitHub key appears in public",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "9.3 Triage an advisory with incomplete inventory",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "9.4 Evaluate a library suggested by a coding assistant",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "10.2 Review a coding agent’s changes",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "10.3 Design a rollout that can be stopped",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "10.4 Case study · An outage at Cloudflare",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "11.2 Approve the exact export",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "12.1 Trace an export across services",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "12.2 Contain a suspected disclosure",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "13.3 Score the actions an agent takes",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "Frame House — Write the decision",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    },
+    {
+      "exercise": "Frame House — Monday morning, three receipts",
+      "promptPrecedesAnswer": true,
+      "prematureSignals": []
+    }
+  ],
+  "pdfs": [
+    {
+      "filename": "software-security-v1.0.0-2026-12-10-daytime-r1.pdf",
+      "sha256": "2fd7875edf5104741d1c0037280fce4bb824081d415220089469a513dbbed2cb",
+      "order": [
+        {
+          "exercise": "1.1 Write down what must stay true",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 5,
+          "answerPhysicalPage": 5
+        },
+        {
+          "exercise": "2.4 Decide what may leave the application",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 15,
+          "answerPhysicalPage": 15
+        },
+        {
+          "exercise": "3.4 Upgrade stored passwords while people can still sign in",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 22,
+          "answerPhysicalPage": 23
+        },
+        {
+          "exercise": "4.2 Recheck access when a queued job runs",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 28,
+          "answerPhysicalPage": 29
+        },
+        {
+          "exercise": "5.4 Validate the meaning of a model’s proposed filter",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 37,
+          "answerPhysicalPage": 37
+        },
+        {
+          "exercise": "6.2 Limit the work each request creates",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 41,
+          "answerPhysicalPage": 42
+        },
+        {
+          "exercise": "6.4 Budget a model request before dispatch",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 45,
+          "answerPhysicalPage": 45
+        },
+        {
+          "exercise": "7.3 Prove a backup can serve a customer",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 50,
+          "answerPhysicalPage": 50
+        },
+        {
+          "exercise": "7.4 Keep a deletion from reversing after restore",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 52,
+          "answerPhysicalPage": 52
+        },
+        {
+          "exercise": "8.4 Case study · A GitHub key appears in public",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 57,
+          "answerPhysicalPage": 58
+        },
+        {
+          "exercise": "9.3 Triage an advisory with incomplete inventory",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 64,
+          "answerPhysicalPage": 64
+        },
+        {
+          "exercise": "9.4 Evaluate a library suggested by a coding assistant",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 66,
+          "answerPhysicalPage": 66
+        },
+        {
+          "exercise": "10.2 Review a coding agent’s changes",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 69,
+          "answerPhysicalPage": 69
+        },
+        {
+          "exercise": "10.3 Design a rollout that can be stopped",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 70,
+          "answerPhysicalPage": 71
+        },
+        {
+          "exercise": "10.4 Case study · An outage at Cloudflare",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 72,
+          "answerPhysicalPage": 73
+        },
+        {
+          "exercise": "11.2 Approve the exact export",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 77,
+          "answerPhysicalPage": 77
+        },
+        {
+          "exercise": "12.1 Trace an export across services",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 81,
+          "answerPhysicalPage": 82
+        },
+        {
+          "exercise": "12.2 Contain a suspected disclosure",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 83,
+          "answerPhysicalPage": 83
+        },
+        {
+          "exercise": "13.3 Score the actions an agent takes",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 88,
+          "answerPhysicalPage": 89
+        },
+        {
+          "exercise": "Frame House — Write the decision",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 95,
+          "answerPhysicalPage": 96
+        },
+        {
+          "exercise": "Frame House — Monday morning, three receipts",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 98,
+          "answerPhysicalPage": 99
+        }
+      ]
+    },
+    {
+      "filename": "software-security-v1.0.0-2026-12-10-late-night-r1.pdf",
+      "sha256": "a26771ca78774f9eca369ddfac8fd1634e609c08758f2777047c5c8a7fea6ca5",
+      "order": [
+        {
+          "exercise": "1.1 Write down what must stay true",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 5,
+          "answerPhysicalPage": 5
+        },
+        {
+          "exercise": "2.4 Decide what may leave the application",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 15,
+          "answerPhysicalPage": 15
+        },
+        {
+          "exercise": "3.4 Upgrade stored passwords while people can still sign in",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 22,
+          "answerPhysicalPage": 23
+        },
+        {
+          "exercise": "4.2 Recheck access when a queued job runs",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 28,
+          "answerPhysicalPage": 29
+        },
+        {
+          "exercise": "5.4 Validate the meaning of a model’s proposed filter",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 37,
+          "answerPhysicalPage": 37
+        },
+        {
+          "exercise": "6.2 Limit the work each request creates",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 41,
+          "answerPhysicalPage": 42
+        },
+        {
+          "exercise": "6.4 Budget a model request before dispatch",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 45,
+          "answerPhysicalPage": 45
+        },
+        {
+          "exercise": "7.3 Prove a backup can serve a customer",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 50,
+          "answerPhysicalPage": 50
+        },
+        {
+          "exercise": "7.4 Keep a deletion from reversing after restore",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 52,
+          "answerPhysicalPage": 52
+        },
+        {
+          "exercise": "8.4 Case study · A GitHub key appears in public",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 57,
+          "answerPhysicalPage": 58
+        },
+        {
+          "exercise": "9.3 Triage an advisory with incomplete inventory",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 64,
+          "answerPhysicalPage": 64
+        },
+        {
+          "exercise": "9.4 Evaluate a library suggested by a coding assistant",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 66,
+          "answerPhysicalPage": 66
+        },
+        {
+          "exercise": "10.2 Review a coding agent’s changes",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 69,
+          "answerPhysicalPage": 69
+        },
+        {
+          "exercise": "10.3 Design a rollout that can be stopped",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 70,
+          "answerPhysicalPage": 71
+        },
+        {
+          "exercise": "10.4 Case study · An outage at Cloudflare",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 72,
+          "answerPhysicalPage": 73
+        },
+        {
+          "exercise": "11.2 Approve the exact export",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 77,
+          "answerPhysicalPage": 77
+        },
+        {
+          "exercise": "12.1 Trace an export across services",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 81,
+          "answerPhysicalPage": 82
+        },
+        {
+          "exercise": "12.2 Contain a suspected disclosure",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 83,
+          "answerPhysicalPage": 83
+        },
+        {
+          "exercise": "13.3 Score the actions an agent takes",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 88,
+          "answerPhysicalPage": 89
+        },
+        {
+          "exercise": "Frame House — Write the decision",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 95,
+          "answerPhysicalPage": 96
+        },
+        {
+          "exercise": "Frame House — Monday morning, three receipts",
+          "promptPrecedesAnswer": true,
+          "prematureSignals": [],
+          "promptPhysicalPage": 98,
+          "answerPhysicalPage": 99
+        }
+      ]
+    }
+  ]
+}

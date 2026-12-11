@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "pdfs": [
+    {
+      "file": "software-security-v1.0.0-2026-12-10-daytime-r1.pdf",
+      "sha256": "2fd7875edf5104741d1c0037280fce4bb824081d415220089469a513dbbed2cb",
+      "cases": [
+        {
+          "title": "Case study · A GitHub key appears in public",
+          "decision": "Write the instruction you would give the on-call engineer. Which key would you keep or retire, who would need to act, and how should a stopped runner decide what to trust?",
+          "promptPage": 57,
+          "reveal": "What GitHub did and why",
+          "revealPage": 58,
+          "diagram": "How the new identity reaches a release runner",
+          "diagramPage": 58
+        },
+        {
+          "title": "Case study · An outage at Cloudflare",
+          "decision": "Would you keep the managed rules running while you isolate the change, or disable them worldwide? Name the cost of your choice. Write down one observation that would show customer traffic was recovering and a separate test you would require before declaring the firewall healthy.",
+          "promptPage": 72,
+          "reveal": "What Cloudflare did and why",
+          "revealPage": 73,
+          "diagram": "Service recovery and firewall restoration (UTC)",
+          "diagramPage": 73
+        }
+      ]
+    },
+    {
+      "file": "software-security-v1.0.0-2026-12-10-late-night-r1.pdf",
+      "sha256": "a26771ca78774f9eca369ddfac8fd1634e609c08758f2777047c5c8a7fea6ca5",
+      "cases": [
+        {
+          "title": "Case study · A GitHub key appears in public",
+          "decision": "Write the instruction you would give the on-call engineer. Which key would you keep or retire, who would need to act, and how should a stopped runner decide what to trust?",
+          "promptPage": 57,
+          "reveal": "What GitHub did and why",
+          "revealPage": 58,
+          "diagram": "How the new identity reaches a release runner",
+          "diagramPage": 58
+        },
+        {
+          "title": "Case study · An outage at Cloudflare",
+          "decision": "Would you keep the managed rules running while you isolate the change, or disable them worldwide? Name the cost of your choice. Write down one observation that would show customer traffic was recovering and a separate test you would require before declaring the firewall healthy.",
+          "promptPage": 72,
+          "reveal": "What Cloudflare did and why",
+          "revealPage": 73,
+          "diagram": "Service recovery and firewall restoration (UTC)",
+          "diagramPage": 73
+        }
+      ]
+    }
+  ]
+}

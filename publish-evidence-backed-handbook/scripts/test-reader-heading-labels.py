@@ -17,7 +17,9 @@ with tempfile.TemporaryDirectory(prefix='reader-heading-labels-') as folder:
     (root/'publication.json').write_text(json.dumps({'author':'Fixture','authorSite':'https://example.org','editionUrl':'/fixture/editions/v1.0.0/'}))
     (root/'source/build_handbook.py').write_text("""from reportlab_layout import *
 def build_story():
-    return [P('Chapter',H1), P('1.1 Make the decision',H2), P('See section 1.1. Version 1.1.0; ratio 1.1; step 2.'), P('Decision: 1.1.',INDEX_REFERENCE)]
+    answer = KeepTogether([P('Read the evidence again.')])
+    answer.reader_disclosure_title = 'Compare A & B'
+    return [P('Chapter',H1), answer, P('1.1 Make the decision',H2), P('See section 1.1. Version 1.1.0; ratio 1.1; step 2.'), P('Decision: 1.1.',INDEX_REFERENCE)]
 """)
     os.environ['HANDBOOK_BOOK_ROOT']=str(root)
     os.environ['HANDBOOK_PDF_CONFIG']=json.dumps(identity)
@@ -33,5 +35,8 @@ def build_story():
     assert '<a href="#section-1-1">&quot;Make the decision&quot;</a>' in titled
     assert 'Decision: <a href="#section-1-1">' in titled
     assert 'Version 1.1.0; ratio 1.1; step 2.' in titled
+    for page in [numbered,titled]:
+        assert page.count('<details class="reader-debrief">') == 1
+        assert '<summary><strong>Compare A &amp; B</strong></summary><p>Read the evidence again.</p></details>' in ''.join(page.splitlines())
     assert '<link href=' not in titled and '<a name=' not in titled
 print('PASS full reader: mandatory title labels, linked references, stable anchors, numeric data and legacy option cannot bypass policy')

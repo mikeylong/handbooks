@@ -3,6 +3,7 @@
 
 from pathlib import Path
 import os
+import re
 import sys
 from diagram_data import load_diagram
 from typing import Iterable, Sequence
@@ -434,6 +435,19 @@ def P(text: str, style: ParagraphStyle = BODY, *, role=None) -> Flowable:
 
 def heading(text: str, level: int = 2) -> Paragraph:
     return P(text, {1: H1, 2: H2, 3: H3}[level])
+
+
+def pdf_source_note(source_id, url, label, style=BODY_TIGHT):
+    """Give inline citations a precise target and link the whole note to its source."""
+    from html import escape
+    if not re.fullmatch(r'[A-Z][A-Z0-9-]*\d[A-Z0-9-]*', source_id):
+        raise ValueError(f'Invalid source marker: {source_id}')
+    paragraph = P(
+        f'<a name="ref-{source_id.lower()}"/><link href="{escape(url, quote=True)}">'
+        f'<b>[{source_id}]</b> {escape(label)}</link>', style
+    )
+    paragraph._pdf_source_id = source_id
+    return paragraph
 
 
 def bullet_list(items: Iterable[str], *, compact: bool = False) -> Table:

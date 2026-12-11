@@ -1,0 +1,37 @@
+{
+  "id": "pending",
+  "title": "Choose a next step after a timed-out write",
+  "layout": "branch-actions",
+  "nodes": [
+    {
+      "id": "exists",
+      "label": "A matching record exists",
+      "detail": "Return its status and confirm the intended effect."
+    },
+    {
+      "id": "absent",
+      "label": "A retry is safe",
+      "detail": "Reuse the same operation key under its service contract."
+    },
+    {
+      "id": "unknown",
+      "label": "State is uncertain",
+      "detail": "Hold further writes and reconcile with an operator."
+    }
+  ],
+  "edges": [
+    {
+      "from": "wait",
+      "to": "exists"
+    },
+    {
+      "from": "wait",
+      "to": "absent"
+    },
+    {
+      "from": "wait",
+      "to": "unknown"
+    }
+  ],
+  "textEquivalent": "An authoritative matching record resolves the operation. Use the same operation key for a retry only if the service contract makes it safe. When the result cannot be determined, hold further writes and reconcile."
+}

@@ -1,0 +1,143 @@
+{
+  "id": "trust-map",
+  "title": "A job ID crosses the queue. Authority comes from the record.",
+  "layout": "grouped-map",
+  "width": 360,
+  "height": 156,
+  "nodes": [
+    {
+      "id": "request",
+      "label": "Web service",
+      "x": 3,
+      "y": 37,
+      "width": 78,
+      "height": 28,
+      "kind": "node"
+    },
+    {
+      "id": "queue",
+      "label": "Queue · job ID",
+      "x": 122,
+      "y": 37,
+      "width": 100,
+      "height": 28,
+      "kind": "node"
+    },
+    {
+      "id": "worker",
+      "label": "Worker",
+      "x": 280,
+      "y": 37,
+      "width": 76,
+      "height": 28,
+      "kind": "node"
+    },
+    {
+      "id": "record",
+      "label": "Protected job record",
+      "x": 68,
+      "y": 110,
+      "width": 120,
+      "height": 31,
+      "kind": "node"
+    },
+    {
+      "id": "storage",
+      "label": "Private object",
+      "x": 258,
+      "y": 110,
+      "width": 98,
+      "height": 31,
+      "kind": "node"
+    }
+  ],
+  "edges": [
+    {
+      "from": "request",
+      "to": "queue",
+      "points": [
+        [
+          81,
+          51
+        ],
+        [
+          122,
+          51
+        ]
+      ]
+    },
+    {
+      "from": "queue",
+      "to": "worker",
+      "points": [
+        [
+          222,
+          51
+        ],
+        [
+          280,
+          51
+        ]
+      ]
+    },
+    {
+      "from": "request",
+      "to": "record",
+      "points": [
+        [
+          41,
+          65
+        ],
+        [
+          41,
+          125
+        ],
+        [
+          68,
+          125
+        ]
+      ]
+    },
+    {
+      "from": "record",
+      "to": "worker",
+      "points": [
+        [
+          188,
+          125
+        ],
+        [
+          227,
+          125
+        ],
+        [
+          227,
+          84
+        ],
+        [
+          297,
+          84
+        ],
+        [
+          297,
+          65
+        ]
+      ]
+    },
+    {
+      "from": "worker",
+      "to": "storage",
+      "points": [
+        [
+          328,
+          65
+        ],
+        [
+          328,
+          110
+        ]
+      ]
+    }
+  ],
+  "textEquivalent": "The web service writes the requester, workspace and scope to a protected job record, then sends a job ID through the queue. The worker resolves that ID against the protected record and writes to private storage only after checking the job."
+}

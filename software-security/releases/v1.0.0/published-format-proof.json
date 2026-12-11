@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "markdownBodyByteIdentical": true,
+  "changedMarkdownFrontMatter": [
+    "publication_status",
+    "source_reader_sha256",
+    "approved_reader_sha256"
+  ],
+  "sourceBindings": {
+    "sourceReaderSha256": "5f22726dbf88316c70f74aeaa3d53a077fce99428109a93288b233a64fdb5981",
+    "approvedReaderSha256": "f04f843b9efeedc2fee3251d338f991223d3268e35dfb7d3fd79751063a024e5",
+    "publishedMarkdownSha256": "7d62a8a314ed1950dc636086d5434b59a80b63ea33d6be03f4f7c02744c6b8a0"
+  },
+  "publishedMarkdownBytes": 139989,
+  "publishedMarkdownSha256": "7d62a8a314ed1950dc636086d5434b59a80b63ea33d6be03f4f7c02744c6b8a0",
+  "reviewedMarkdownBodySha256": "605180e9ab9589feb552eccd089b19e1349f2b5e67759da68815d1c8932f8e03",
+  "readerSha256": "77a053a41a54be829e9e0562fd65acf3f4704b77cb48b4aa73545c36d581cfbc",
+  "citations": 149,
+  "sources": 55,
+  "pairedChapterArtwork": 13,
+  "pdfs": [
+    {
+      "name": "software-security-v1.0.0-2026-12-10-daytime-r1.pdf",
+      "bytes": 18717722,
+      "sha256": "2fd7875edf5104741d1c0037280fce4bb824081d415220089469a513dbbed2cb"
+    },
+    {
+      "name": "software-security-v1.0.0-2026-12-10-late-night-r1.pdf",
+      "bytes": 32711003,
+      "sha256": "a26771ca78774f9eca369ddfac8fd1634e609c08758f2777047c5c8a7fea6ca5"
+    }
+  ],
+  "browser": {
+    "status": "passed",
+    "engine": "158.0.8127.18",
+    "widths": [
+      390,
+      1440
+    ],
+    "verifiedDownloads": [
+      {
+        "width": 390,
+        "filename": "software-security-v1.0.0.md",
+        "sha256": "7d62a8a314ed1950dc636086d5434b59a80b63ea33d6be03f4f7c02744c6b8a0"
+      },
+      {
+        "width": 390,
+        "filename": "software-security-v1.0.0-2026-12-10-daytime-r1.pdf",
+        "sha256": "2fd7875edf5104741d1c0037280fce4bb824081d415220089469a513dbbed2cb"
+      },
+      {
+        "width": 390,
+        "filename": "software-security-v1.0.0-2026-12-10-late-night-r1.pdf",
+        "sha256": "a26771ca78774f9eca369ddfac8fd1634e609c08758f2777047c5c8a7fea6ca5"
+      },
+      {
+        "width": 1440,
+        "filename": "software-security-v1.0.0.md",
+        "sha256": "7d62a8a314ed1950dc636086d5434b59a80b63ea33d6be03f4f7c02744c6b8a0"
+      },
+      {
+        "width": 1440,
+        "filename": "software-security-v1.0.0-2026-12-10-daytime-r1.pdf",
+        "sha256": "2fd7875edf5104741d1c0037280fce4bb824081d415220089469a513dbbed2cb"
+      },
+      {
+        "width": 1440,
+        "filename": "software-security-v1.0.0-2026-12-10-late-night-r1.pdf",
+        "sha256": "a26771ca78774f9eca369ddfac8fd1634e609c08758f2777047c5c8a7fea6ca5"
+      }
+    ],
+    "activatedCitations": 149,
+    "contentChecks": 762,
+    "codeBlocks": 5,
+    "matrices": 26,
+    "collapsedAnswers": 7,
+    "printedAnswerParagraphs": 13,
+    "appearanceChecks": 4,
+    "fallbackChecks": 3,
+    "galleryRoundTrip": true
+  }
+}

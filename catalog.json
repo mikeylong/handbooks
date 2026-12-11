@@ -3,6 +3,33 @@
   "publicGallery": "site/output/site",
   "books": [
     {
+      "id": "software-security",
+      "title": "Software Security",
+      "directory": "software-security",
+      "status": "published",
+      "pages": 104,
+      "source": "source/build_handbook.py",
+      "pdf": "output/pdf/software-security-v1.0.0-2026-12-10-daytime-r1.pdf",
+      "pdfSha256": "2fd7875edf5104741d1c0037280fce4bb824081d415220089469a513dbbed2cb",
+      "version": "1.0.0",
+      "repository": "https://github.com/mikeylong/handbooks",
+      "publicUrl": "https://handbooks.surfaces.systems/software-security/",
+      "editionUrl": "https://handbooks.surfaces.systems/software-security/editions/v1.0.0/",
+      "coverPlaceholder": "{{SOFTWARE_SECURITY_COVER}}",
+      "build": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "validate": [
+        [
+          "npm",
+          "run",
+          "validate"
+        ]
+      ]
+    },
+    {
       "id": "ai-native-organization",
       "title": "AI-Native Organization Handbook",
       "directory": "ai-native-organization",
@@ -224,6 +251,7 @@
     "ai-evaluation": "1.0.4",
     "ai-consulting": "1.0.4",
     "claude-design": "2.1.6",
-    "ai-native-organization": "1.1.4"
+    "ai-native-organization": "1.1.4",
+    "software-security": "1.0.0"
   }
 }

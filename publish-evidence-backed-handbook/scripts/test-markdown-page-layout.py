@@ -58,6 +58,11 @@ def doc_and_canvas(template="Body", title="Previous chapter", page=54):
 
 
 class PageLayoutTests(unittest.TestCase):
+    def test_code_panel_preserves_indent_and_column_spacing(self):
+        body = 'settings = {\n    "name": "sample",\n}\nrole    = "reader"'
+        table = LAYOUT.code_block(body, "python")
+        self.assertEqual(table_text(table).replace("\xa0", " "), body.replace("\n", ""))
+
     def test_heading_moves_with_diagram_when_page_remainder_is_short(self):
         for marker, diagram_type in (("workflow-loop", LAYOUT.WorkflowLoop), ("surface-continuity", LAYOUT.SurfaceContinuityDiagram)):
             with self.subTest(marker=marker), tempfile.TemporaryDirectory(prefix="markdown-diagram-heading-") as directory:

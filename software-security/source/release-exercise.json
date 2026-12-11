@@ -1,0 +1,139 @@
+{
+  "title": "Release review at Frame House",
+  "deck": "What can five museums open on Friday?",
+  "sections": [
+    {
+      "title": "The launch request",
+      "paragraphs": [
+        "At Frame House, conservators review private photographs before editors select them for public exhibits. Showing one unpublished photo could cost a museum its exhibit rights.",
+        "Intake, watermarked previews and model-drafted captions have separate switches. Existing public exhibits run on a separate system.",
+        "The museums accept intake alone if staff can issue receipts and retrieve originals for review. Only current members may fetch thumbnails, even with an old link. Sending an image to the hosted model requires recorded rights. Read the packet and write your handoff."
+      ],
+      "diagram": "Deposit",
+      "diagramAfter": 1
+    },
+    {
+      "title": "The evidence packet",
+      "paragraphs": [
+        "All results below use the proposed Friday build and synthetic collections. The intake path assigns an opaque object name, checks the file against the accepted type and size, and stores it outside the public web root. The decoder runs in a constrained worker. Receipt records contain an opaque deposit ID and a processing state. These choices follow OWASP’s layered approach to uploads. [S39]",
+        "The release engineer captured the tests at 14:10, then recorded the queue and switch behavior at 14:35. All three features are off for production museums. Read each observation at the boundary where it was made."
+      ],
+      "matrix": [
+        [
+          "Evidence",
+          "Observation"
+        ],
+        [
+          "Intake route",
+          "12 permitted deposits produced 12 receipts. Across 8 out-of-collection receipt requests, the response omitted the record each time. The tested receipt has no thumbnail URL."
+        ],
+        [
+          "Private storage",
+          "The intake worker can write original files only. The read policy lists the manual conservator role. A public-read policy check on the pilot bucket found no grant."
+        ],
+        [
+          "Thumbnail delivery",
+          "Current members saw the expected watermarks in 6/6 cases. A former member lost access to the detail page. The preview URL issued before removal still returned image bytes for 6 minutes."
+        ],
+        [
+          "Caption queue",
+          "The team tested 10 permitted photos. Nine suggestions were useful. One caption got the date wrong. No case revoked rights between enqueue and dispatch."
+        ],
+        [
+          "Feature switches",
+          "With preview and caption disabled at both enqueue and dispatch, 5 fresh deposits and 2 previously queued jobs produced zero derived objects and zero outbound model requests."
+        ],
+        [
+          "Manual fallback",
+          "An authorized conservator retrieved and checked the hash of each of 3 originals. A second museum’s conservator received a denial. The intake worker could not read them back."
+        ]
+      ]
+    },
+    {
+      "title": "Write the decision",
+      "paragraphs": [
+        "Product wants to say that Friday’s pilot passed 32 of 33 checks. Can you reconstruct that total from the packet? Compute the useful-caption rate for the population actually tested. Then state what that sample can tell you about rights enforcement.",
+        "For each feature, trace what a new deposit or an outstanding job could cause after you set its switch. Which observations in the packet support the scope you would authorize? Which dependency, if it behaved differently, would change your decision?",
+        "Put your decision in the change request. An engineer reading it after the launch meeting should know which switches to set, what existing jobs will do, where to look for evidence, and who can stop intake. Include a deadline or event that ends the approval."
+      ],
+      "prompts": [
+        "Scope and owner",
+        "Supporting observation and remaining uncertainty",
+        "Stop condition, immediate action and evidence for reopening"
+      ]
+    },
+    {
+      "title": "Friday’s release decision",
+      "paragraphs": [
+        "Approve intake and manual review for the five named museums until Monday at noon UTC. The intake owner can stop both. Disable previews and captions at enqueue and dispatch. Keep thumbnail delivery closed. Verify public exhibits cannot read pilot storage. Record the build, museum IDs, switch settings and bucket policy. The intake and retrieval tests cover the fallback the museums accepted.",
+        "Hold previews. Watermarking identifies a copy. It does nothing to satisfy a rule requiring current membership before each read. The earlier URL delivered the file after revocation. A shorter six-minute window would still violate this museum’s rule. If a different collection explicitly permits bounded links, document its window, the person authorized to accept it and how outstanding links expire. That is a different offer. [S2]",
+        "Hold captions. The packet supplies no consistent denominator for the proposed 32 of 33. Nine useful suggestions out of ten describe caption quality on permitted images. None of those ten exercises a change in rights. A favorable estimate of that separate quantity would still leave the release decision open. Require the dispatcher to consult the current rights record before bytes leave the archive. A missing decision keeps the job pending or denied. Record which version of the rights record authorized each dispatch. [S2] [S27]",
+        "The switch exercise is the critical dependency. It covers work already in the queue and verifies the absence of an outbound request. Without that observation, intake might start a disabled workflow indirectly. A written promise that staff will avoid the caption screen would leave this path open."
+      ]
+    },
+    {
+      "title": "The Monday handoff",
+      "paragraphs": [
+        "During the pilot the intake owner reconciles successful receipts against originals in quarantine. A receipt without a file is a customer recovery problem. A file without a receipt is an unexplained object. A derived object or an outbound model request while its switch is off triggers an immediate stop, preservation of the relevant records and review by the incident lead. Avoid placing image bytes or unrestricted URLs in that record. [S29] [S30]",
+        "Before enabling previews, exercise a membership grant, a successful read, a revocation and a second read of the same item, including the previously issued URL. The evidence must establish that a new request for the earlier URL returns no image bytes after revocation takes effect. If delivery cannot enforce that contract, the product owner must change the delivery design or negotiate a different policy before exposure.",
+        "Before enabling captions, remove rights while a permitted job is waiting. Observe the decision at dispatch and the corresponding outbound request count. Also run a permitted case to catch a dispatcher that blocks everything. The data owner and release engineer sign off on the same policy version. If rights can be removed after transmission, the team also needs terms for retention and deletion at the provider.",
+        "One reasonable decision is to delay the entire pilot if Friday staffing cannot support the manual path. Name the missing owner or operating window. An argument for holding everything can be as precise as an argument for exposing one route. For your own next release, carry forward the record that ties a customer promise to an enforceable boundary, an observed outcome and someone empowered to act. [S62]"
+      ]
+    },
+    {
+      "title": "Monday morning, three receipts",
+      "paragraphs": [
+        "At 09:20 UTC the intake owner has three receipts and three private originals. Previews and captions are still off. The intake service recorded each file’s digest as it arrived. A second check read the stored version attached to each receipt and computed its digest again. A digest is a fingerprint of the bytes. The short labels below stand for the full digests. Each file in this batch is distinct.",
+        "Compare the columns receipt by receipt. Does Friday’s approval still hold? Identify the museums you can name from this batch, what you could tell them now, and which services could stay open. Write your answer before turning the page."
+      ],
+      "matrix": [
+        [
+          "Receipt and museum",
+          "At intake",
+          "On retrieval"
+        ],
+        [
+          "101 · Lake",
+          "A7",
+          "A7"
+        ],
+        [
+          "102 · Hill",
+          "B4",
+          "C9"
+        ],
+        [
+          "103 · Pine",
+          "C9",
+          "B4"
+        ]
+      ]
+    },
+    {
+      "title": "Mark up your decision",
+      "paragraphs": [
+        "All three expected fingerprints are present. Two receipts point to each other’s bytes. A count or a comparison of the two sets would have missed both wrong bindings. The check establishes what the retrieval path returned to its internal verifier. It leaves open whether a museum user received either file. Tell Hill and Pine that the integrity check found a mismatch affecting their receipts, that retrieval is paused, and when they will hear from the incident lead again.",
+        "Pause pilot intake and manual retrieval on the shared path. Preserve the receipt-to-version records and the independent intake digests before changing either. Existing public exhibits can continue on their separate system. Receipt 101 is a successful control. One correct result cannot establish a separate safe path for Lake.",
+        "Use the points below to review your own handoff. A different scope can work if you can show the isolation that makes it safe."
+      ],
+      "matrix": [
+        [
+          "Look for this in your memo",
+          "What a colleague can verify"
+        ],
+        [
+          "Evidence and uncertainty",
+          "Identify 102 and 103, the wrong byte bindings, and the missing evidence of human delivery."
+        ],
+        [
+          "Containment and owner",
+          "The intake owner stops new deposits and retrieval. The incident lead traces prior reads by receipt and immutable version."
+        ],
+        [
+          "Conditions for reopening",
+          "Reconcile the affected batch and the wider at-risk window. Exercise the repaired route with a permitted retrieval, a cross-museum denial and verified file contents."
+        ]
+      ]
+    }
+  ]
+}

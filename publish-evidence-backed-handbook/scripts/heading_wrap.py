@@ -108,10 +108,15 @@ def prepare_title_story(story):
                 paragraph._pdf_section_id = key
                 paragraph._toc_title = title
                 paragraph.__init__('<a name="' + sections[key][1] + '"/>' + escape(title), paragraph.style)
-    if not sections:
+    # A book opts in by identifying its source notes. Other editions retain
+    # their original citation behavior, including during a historical rebuild.
+    source_ids = {p._pdf_source_id for p in paragraphs if hasattr(p, '_pdf_source_id')}
+    if not sections and not source_ids:
         return
     # Match whole decimal references, never parts of URLs, versions or values.
-    reference = re.compile(r'(?<![\w./$])(?:section\s+)?(\d+\.\d+)(?:[–−-](\d+\.\d+))?(?![\w/]|\.\d)', re.I)
+    reference = re.compile(r'\[(?P<citation>[A-Z][A-Z0-9-]*\d[A-Z0-9-]*)\]|'
+                           r'(?<![\w./$])(?:section\s+)?(?P<first>\d+\.\d+)'
+                           r'(?:[–−-](?P<last>\d+\.\d+))?(?![\w/]|\.\d)', re.I)
     def link(key):
         title, anchor = sections[key]
         return '<link href="#' + anchor + '">&quot;' + escape(title) + '&quot;</link>'
@@ -130,7 +135,12 @@ def prepare_title_story(story):
         def handle_charref(self, name):self.parts.append('&#'+name+';')
         def handle_data(self, data):
             def replace(match):
-                first, last = match.groups()
+                citation = match['citation']
+                if citation:
+                    if citation in source_ids:
+                        return f'<link href="#ref-{citation.lower()}">{match[0]}</link>'
+                    return match[0]
+                first, last = match['first'], match['last']
                 if first not in sections or (last and last not in sections):return match[0]
                 explicit = match[0].lower().startswith('section') or re.search(r'\b(?:in|see)\s*$',data[:match.start()],re.I)
                 if not self.index and not explicit:return match[0]

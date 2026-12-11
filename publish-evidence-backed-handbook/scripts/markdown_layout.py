@@ -40,7 +40,7 @@ CONFIG = json.loads(os.environ.get("HANDBOOK_PDF_CONFIG", "{}"))
 ROOT = Path(os.environ["HANDBOOK_BOOK_ROOT"])
 TOKENS = theme_tokens(os.environ.get("HANDBOOK_PDF_THEME", "light"))
 LINK_COLOR = TOKENS["muted"]
-SOURCE_MD = ROOT / CONFIG["markdown"]
+SOURCE_MD = ROOT / CONFIG["markdown"] if "markdown" in CONFIG else None
 OUTPUT_PDF = Path(os.environ.get("HANDBOOK_PDF_OUTPUT", ROOT / "candidate.pdf"))
 
 SPEC = json.loads((Path(__file__).resolve().parents[1] / "handbook-spec.json").read_text())
@@ -395,12 +395,19 @@ def callout(kind: str, title: str, body: str) -> list[Flowable]:
     return [KeepTogether([panel]), Spacer(1, 3)]
 
 
-def _preformatted_paragraphs(body: str, style: ParagraphStyle, *, lines_per_chunk: int = 8) -> list[Paragraph]:
-    lines = clean(body).strip("\n").splitlines() or [""]
+def _preformatted_paragraphs(body: str, style: ParagraphStyle, *, lines_per_chunk: int = 8, literal_code: bool = False) -> list[Paragraph]:
+    lines = (body if literal_code else clean(body)).strip("\n").splitlines() or [""]
+    if literal_code:
+        # Paragraph collapses ordinary whitespace. Keep indentation and aligned
+        # columns while allowing wrapping at single spaces inside long lines.
+        lines = [re.sub(r"^ +| {2,}", lambda m: "&#160;" * len(m[0]), escape(line.expandtabs(4)))
+                 for line in lines]
+    else:
+        lines = [escape(line) for line in lines]
     paragraphs: list[Paragraph] = []
     for start in range(0, len(lines), lines_per_chunk):
         chunk = lines[start:start + lines_per_chunk]
-        rendered = "<br/>".join(escape(line) for line in chunk)
+        rendered = "<br/>".join(chunk)
         paragraphs.append(Paragraph(rendered or " ", style))
     return paragraphs
 
@@ -434,7 +441,7 @@ def prompt_block(tool: str, title: str, body: str) -> list[Flowable]:
 
 
 def code_block(body: str, language: str = "") -> Table:
-    rows = [[paragraph] for paragraph in _preformatted_paragraphs(body, CODE)]
+    rows = [[paragraph] for paragraph in _preformatted_paragraphs(body, CODE, literal_code=True)]
     table = Table(rows, colWidths=[CONTENT_W], hAlign="LEFT", splitByRow=1, splitInRow=0, spaceAfter=7)
     table.setStyle(TableStyle([
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
@@ -1023,6 +1030,8 @@ def _next_nonblank(lines: list[str], index: int) -> str:
 
 
 def parse_markdown() -> list[Flowable]:
+    if SOURCE_MD is None:
+        raise ValueError("The Markdown story requires a manuscript path in the PDF configuration")
     raw = SOURCE_MD.read_text(encoding="utf-8")
     if raw.startswith("---\n"):
         end = raw.find("\n---\n", 4)

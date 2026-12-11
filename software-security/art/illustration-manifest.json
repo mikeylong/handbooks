@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "book": "software-security",
+  "artwork": [
+    {
+      "chapter": 1,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The open drawer makes access to a specific record visible.",
+      "reviewStatus": "accepted",
+      "assetId": "chapter-01",
+      "path": "assets/chapter-art/pdf/chapter-01.png",
+      "sha256": "b94c0571fe97e0a3fee09634ba7c650bcf4f712493b31e53c03da655fb5ab725",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/originals/01.png",
+      "originalSha256": "8126393225e86f075105c706ea3751f59f853ba25823569fa076d83846a7181d",
+      "originalDimensions": [
+        1536,
+        1024
+      ],
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-31a562fd-d492-4ad0-88a3-24bc9a02821b.png",
+      "prompt": "Use case scientific-educational. A5 software security handbook chapter plate about who may access a record. Antique technical field manual engraving of a compact two-drawer library card catalogue in three-quarter view slightly above, upper drawer pulled halfway open to reveal orderly upright index cards, lower drawer closed with a small round keyhole. Exquisitely fine black pen stippling, crisp contour and crosshatched recesses, natural light from upper left, restrained sparse contact shadow. Landscape 3:2, isolated centered complete object occupying 76 percent of frame, generous pure white margins. Strict monochrome. No text, marks on cards, labels, letters, numbers, watermark, frame or scenery.",
+      "references": [],
+      "normalization": "magick INPUT -background white -alpha remove -alpha off -colorspace Gray -white-threshold 98% PNG24:OUTPUT",
+      "printDimensionsMm": [
+        104,
+        69.33333333333333
+      ],
+      "effectivePpi": 375.13846153846146
+    },
+    {
+      "chapter": 2,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The cutaway exposes the shared doorway between trust zones.",
+      "reviewStatus": "accepted",
+      "assetId": "chapter-02",
+      "path": "assets/chapter-art/pdf/chapter-02.png",
+      "sha256": "ad9658bfccb51325dbcdd11c4562e90f5f0113a27553abc450676eaa7d476c5b",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/originals/02.png",
+      "originalSha256": "d85f08c39d1f3cd51162371ccc698867fb712ad1d6e2888b08fa1e331638f5dd",
+      "originalDimensions": [
+        1536,
+        1024
+      ],
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-94c67204-c022-4b17-89b9-97e14bf43dda.png",
+      "prompt": "Use case scientific-educational. Use the supplied card catalogue solely as engraving style reference. Replace the entire subject with a tabletop architectural cutaway model of two adjoining rooms with one connecting doorway, visible partitions and exposed floor joists. Isolated complete object, three-quarter view slightly above. Antique technical manual, exquisitely fine black stippling and hatching, natural upper left light, sparse contact shadow. Landscape 3:2 centered within pure white margins, strict monochrome. No text, letters, numbers, labels, watermark, scene or border.",
+      "references": [
+        {
+          "role": "Engraving style",
+          "path": "art/originals/01.png",
+          "sha256": "8126393225e86f075105c706ea3751f59f853ba25823569fa076d83846a7181d"
+        }
+      ],
+      "normalization": "magick INPUT -background white -alpha remove -alpha off -colorspace Gray -white-threshold 98% PNG24:OUTPUT",
+      "printDimensionsMm": [
+        104,
+        69.33333333333333
+      ],
+      "effectivePpi": 375.13846153846146
+    },
+    {
+      "chapter": 3,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The loupe and portrait distinguish the identity check from later permission decisions.",
+      "reviewStatus": "accepted",
+      "assetId": "chapter-03",
+      "path": "assets/chapter-art/pdf/chapter-03.png",
+      "sha256": "e948544a8fd0f5638807644c0184c0f47186a8bc4fef9ea73d6486f6906442b3",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/originals/03.png",
+      "originalSha256": "8eaaadf3a8a1b13fd1a7cd2a99eb51c8a65d6a90a4965a8f9db900d694af2480",
+      "originalDimensions": [
+        1536,
+        1024
+      ],
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-a31ce3b7-05cb-41d2-a955-d94416c74c41.png",
+      "prompt": "Use case scientific-educational. Use the supplied card catalogue solely as engraving style reference. Replace the entire subject with a vintage handheld jeweler’s loupe resting next to a blank portrait identification card bearing only a tiny engraved bust. Isolated complete object, three-quarter view slightly above. Antique technical manual, exquisitely fine black stippling and hatching, natural upper left light, sparse contact shadow. Landscape 3:2 centered within pure white margins, strict monochrome. No text, letters, numbers, labels, watermark, scene or border.",
+      "references": [
+        {
+          "role": "Engraving style",
+          "path": "art/originals/01.png",
+          "sha256": "8126393225e86f075105c706ea3751f59f853ba25823569fa076d83846a7181d"
+        }
+      ],
+      "normalization": "magick INPUT -background white -alpha remove -alpha off -colorspace Gray -white-threshold 98% PNG24:OUTPUT",
+      "printDimensionsMm": [
+        104,
+        69.33333333333333
+      ],
+      "effectivePpi": 375.13846153846146
+    },
+    {
+      "chapter": 4,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "Separate keys show the scope of a grant.",
+      "reviewStatus": "accepted",
+      "assetId": "chapter-04",
+      "path": "assets/chapter-art/pdf/chapter-04.png",
+      "sha256": "88670ee5ec7969496f5bc7d022a3435b5624fec0d940ddc5588ff057f6de3d99",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/originals/04.png",
+      "originalSha256": "fb9bf030270629ef4295bbbc1950ba26dad81b8875fa9f8ed090d885673460ea",
+      "originalDimensions": [
+        1536,
+        1024
+      ],
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-7c47dc2b-116b-4c5b-8000-ac64eddc5f17.png",
+      "prompt": "Use case scientific-educational. Use the supplied card catalogue solely as engraving style reference. Replace the entire subject with a key cabinet open to reveal three distinct keys hanging separately on hooks and a fourth empty hook. Isolated complete object, three-quarter view slightly above. Antique technical manual, exquisitely fine black stippling and hatching, natural upper left light, sparse contact shadow. Landscape 3:2 centered within pure white margins, strict monochrome. No text, letters, numbers, labels, watermark, scene or border.",
+      "references": [
+        {
+          "role": "Engraving style",
+          "path": "art/originals/01.png",
+          "sha256": "8126393225e86f075105c706ea3751f59f853ba25823569fa076d83846a7181d"
+        }
+      ],
+      "normalization": "magick INPUT -background white -alpha remove -alpha off -colorspace Gray -white-threshold 98% PNG24:OUTPUT",
+      "printDimensionsMm": [
+        104,
+        69.33333333333333
+      ],
+      "effectivePpi": 375.13846153846146
+    },
+    {
+      "chapter": 5,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The sieve illustrates how a narrow input rule admits a subset.",
+      "reviewStatus": "accepted",
+      "assetId": "chapter-05",
+      "path": "assets/chapter-art/pdf/chapter-05.png",
+      "sha256": "66bef545a5cc5f0c6b80fe0e83c9ea1f8e354e05533fc286d6d8997a33af460e",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/originals/05.png",
+      "originalSha256": "a567dec1be4eeeeb579d65b464b9fe82ea5fa3e975c74cc9bb0c8a31c2b8290c",
+      "originalDimensions": [
+        1536,
+        1024
+      ],
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-4f0adecb-26f8-4966-a0bb-dc1eb13c7298.png",
+      "prompt": "Use case scientific-educational. Use the supplied card catalogue solely as engraving style reference. Replace the entire subject with a round wire mesh sieve with fine sand falling through while retaining several large pebbles. Isolated complete object, three-quarter view slightly above. Antique technical manual, exquisitely fine black stippling and hatching, natural upper left light, sparse contact shadow. Landscape 3:2 centered within pure white margins, strict monochrome. No text, letters, numbers, labels, watermark, scene or border.",
+      "references": [
+        {
+          "role": "Engraving style",
+          "path": "art/originals/01.png",
+          "sha256": "8126393225e86f075105c706ea3751f59f853ba25823569fa076d83846a7181d"
+        }
+      ],
+      "normalization": "magick INPUT -background white -alpha remove -alpha off -colorspace Gray -white-threshold 98% PNG24:OUTPUT",
+      "printDimensionsMm": [
+        104,
+        69.33333333333333
+      ],
+      "effectivePpi": 375.13846153846146
+    },
+    {
+      "chapter": 6,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The switchboard makes explicit routes between endpoints visible.",
+      "reviewStatus": "accepted",
+      "assetId": "chapter-06",
+      "path": "assets/chapter-art/pdf/chapter-06.png",
+      "sha256": "00766bd149d1b61a6a980db7720eef4b66c133b07efc295669d5ffcc1c25db81",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/originals/06.png",
+      "originalSha256": "507a81b34636c0d11a1c5aee65e800baa30d03f3c83127d9f570ec406d46bf82",
+      "originalDimensions": [
+        1536,
+        1024
+      ],
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-bad8fdf3-5020-40a5-94ad-98d46cb0be48.png",
+      "prompt": "Use case scientific-educational. Use the supplied card catalogue solely as engraving style reference. Replace the entire subject with a small vintage telephone switchboard with one patch cord linking two of many sockets. Isolated complete object, three-quarter view slightly above. Antique technical manual, exquisitely fine black stippling and hatching, natural upper left light, sparse contact shadow. Landscape 3:2 centered within pure white margins, strict monochrome. No text, letters, numbers, labels, watermark, scene or border.",
+      "references": [
+        {
+          "role": "Engraving style",
+          "path": "art/originals/01.png",
+          "sha256": "8126393225e86f075105c706ea3751f59f853ba25823569fa076d83846a7181d"
+        }
+      ],
+      "normalization": "magick INPUT -background white -alpha remove -alpha off -colorspace Gray -white-threshold 98% PNG24:OUTPUT",
+      "printDimensionsMm": [
+        104,
+        69.33333333333333
+      ],
+      "effectivePpi": 375.13846153846146
+    },
+    {
+      "chapter": 7,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The strongbox puts stored records inside a protective boundary.",
+      "reviewStatus": "accepted",
+      "assetId": "chapter-07",
+      "path": "assets/chapter-art/pdf/chapter-07.png",
+      "sha256": "582e11a8ed903d9d227510bf6f64e716eac9b3d0c35fd297d96f367f23faa43d",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/originals/07.png",
+      "originalSha256": "78a9d745df6091c83449dee0fd9f835a0e81f2fa8a98a886f65f23027bb10a9f",
+      "originalDimensions": [
+        1536,
+        1024
+      ],
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-8616c86f-e056-44be-a6e5-114122359c7c.png",
+      "prompt": "Use case scientific-educational. Use the supplied card catalogue solely as engraving style reference. Replace the entire subject with a mechanical combination strongbox with a thick door slightly ajar showing blank folded papers. Isolated complete object, three-quarter view slightly above. Antique technical manual, exquisitely fine black stippling and hatching, natural upper left light, sparse contact shadow. Landscape 3:2 centered within pure white margins, strict monochrome. No text, letters, numbers, labels, watermark, scene or border.",
+      "references": [
+        {
+          "role": "Engraving style",
+          "path": "art/originals/01.png",
+          "sha256": "8126393225e86f075105c706ea3751f59f853ba25823569fa076d83846a7181d"
+        }
+      ],
+      "normalization": "magick INPUT -background white -alpha remove -alpha off -colorspace Gray -white-threshold 98% PNG24:OUTPUT",
+      "printDimensionsMm": [
+        104,
+        69.33333333333333
+      ],
+      "effectivePpi": 375.13846153846146
+    },
+    {
+      "chapter": 8,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The isolated key emphasizes separate custody of secrets.",
+      "reviewStatus": "accepted",
+      "assetId": "chapter-08",
+      "path": "assets/chapter-art/pdf/chapter-08.png",
+      "sha256": "ceec4622e2070862cc1c9ce0fafbd66d116a8f568c73057d11805c007c458f65",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/originals/08.png",
+      "originalSha256": "ec92fe5650c0f95e3b7bb0ca647b71503786c84738b84510b35c2c87d977016d",
+      "originalDimensions": [
+        1536,
+        1024
+      ],
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-7904506c-7642-4edc-93df-68d13b1b8fe4.png",
+      "prompt": "Use case scientific-educational. Use the supplied card catalogue solely as engraving style reference. Replace the entire subject with a single brass key secured inside a small sealed glass bell jar on a circular wooden base. Isolated complete object, three-quarter view slightly above. Antique technical manual, exquisitely fine black stippling and hatching, natural upper left light, sparse contact shadow. Landscape 3:2 centered within pure white margins, strict monochrome. No text, letters, numbers, labels, watermark, scene or border.",
+      "references": [
+        {
+          "role": "Engraving style",
+          "path": "art/originals/01.png",
+          "sha256": "8126393225e86f075105c706ea3751f59f853ba25823569fa076d83846a7181d"
+        }
+      ],
+      "normalization": "magick INPUT -background white -alpha remove -alpha off -colorspace Gray -white-threshold 98% PNG24:OUTPUT",
+      "printDimensionsMm": [
+        104,
+        69.33333333333333
+      ],
+      "effectivePpi": 375.13846153846146
+    },
+    {
+      "chapter": 9,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The magnifier directs attention to one dependency in a chain.",
+      "reviewStatus": "accepted",
+      "assetId": "chapter-09",
+      "path": "assets/chapter-art/pdf/chapter-09.png",
+      "sha256": "6f341e0877ccda05742da5f270097d61d9762b2ae7400b5681d69a6ccfc41557",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/originals/09.png",
+      "originalSha256": "f2efcc863adedb0cc4fdb33c57eedafcd269041b5d97a9eb08aea51ace52bf29",
+      "originalDimensions": [
+        1536,
+        1024
+      ],
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-da91a5a0-908a-41dc-a8eb-7196d631dcfc.png",
+      "prompt": "Use case scientific-educational. Use the supplied card catalogue solely as engraving style reference. Replace the entire subject with a short run of five heavy interlocking metal chain links with a magnifier inspecting the central link. Isolated complete object, three-quarter view slightly above. Antique technical manual, exquisitely fine black stippling and hatching, natural upper left light, sparse contact shadow. Landscape 3:2 centered within pure white margins, strict monochrome. No text, letters, numbers, labels, watermark, scene or border.",
+      "references": [
+        {
+          "role": "Engraving style",
+          "path": "art/originals/01.png",
+          "sha256": "8126393225e86f075105c706ea3751f59f853ba25823569fa076d83846a7181d"
+        }
+      ],
+      "normalization": "magick INPUT -background white -alpha remove -alpha off -colorspace Gray -white-threshold 98% PNG24:OUTPUT",
+      "printDimensionsMm": [
+        104,
+        69.33333333333333
+      ],
+      "effectivePpi": 375.13846153846146
+    },
+    {
+      "chapter": 10,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The press distinguishes a production process from its output.",
+      "reviewStatus": "accepted",
+      "assetId": "chapter-10",
+      "path": "assets/chapter-art/pdf/chapter-10.png",
+      "sha256": "8b5a406cf67bea03fabd221897976ca567b19a57407d53576aa2f024902b985c",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/originals/10.png",
+      "originalSha256": "c3ff00cd368e557808b86e880d5708fd9e7c22810535814c73a8c46d4b9d2dbb",
+      "originalDimensions": [
+        1536,
+        1024
+      ],
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-4d6a77a6-62e9-49d2-885a-64c8e7ef0ccf.png",
+      "prompt": "Use case scientific-educational. Use the supplied card catalogue solely as engraving style reference. Replace the entire subject with a miniature mechanical letterpress, a fresh blank sheet halfway out of the platen. Isolated complete object, three-quarter view slightly above. Antique technical manual, exquisitely fine black stippling and hatching, natural upper left light, sparse contact shadow. Landscape 3:2 centered within pure white margins, strict monochrome. No text, letters, numbers, labels, watermark, scene or border.",
+      "references": [
+        {
+          "role": "Engraving style",
+          "path": "art/originals/01.png",
+          "sha256": "8126393225e86f075105c706ea3751f59f853ba25823569fa076d83846a7181d"
+        }
+      ],
+      "normalization": "magick INPUT -background white -alpha remove -alpha off -colorspace Gray -white-threshold 98% PNG24:OUTPUT",
+      "printDimensionsMm": [
+        104,
+        69.33333333333333
+      ],
+      "effectivePpi": 375.13846153846146
+    },
+    {
+      "chapter": 11,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The paused gripper marks the decision before an agent acts.",
+      "reviewStatus": "accepted",
+      "assetId": "chapter-11",
+      "path": "assets/chapter-art/pdf/chapter-11.png",
+      "sha256": "5ff8a1c75ea11f50cec05ea57723e36bb58d0d7313d5e6777d45f158e3522a8d",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/originals/11.png",
+      "originalSha256": "aef421e74f4cd061f75d1dcf4557590175316b70eade27f4daf8ca2c00583f40",
+      "originalDimensions": [
+        1536,
+        1024
+      ],
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-b7fbea00-612a-4f78-b61c-1899a1bc33d2.png",
+      "prompt": "Use case scientific-educational. Use the supplied card catalogue solely as engraving style reference. Replace the entire subject with a bench-mounted small articulated industrial robot arm with pincer paused above a single wooden cube within a shallow tray. Isolated complete object, three-quarter view slightly above. Antique technical manual, exquisitely fine black stippling and hatching, natural upper left light, sparse contact shadow. Landscape 3:2 centered within pure white margins, strict monochrome. No text, letters, numbers, labels, watermark, scene or border.",
+      "references": [
+        {
+          "role": "Engraving style",
+          "path": "art/originals/01.png",
+          "sha256": "8126393225e86f075105c706ea3751f59f853ba25823569fa076d83846a7181d"
+        }
+      ],
+      "normalization": "magick INPUT -background white -alpha remove -alpha off -colorspace Gray -white-threshold 98% PNG24:OUTPUT",
+      "printDimensionsMm": [
+        104,
+        69.33333333333333
+      ],
+      "effectivePpi": 375.13846153846146
+    },
+    {
+      "chapter": 12,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The recorder captures activity over time for later investigation.",
+      "reviewStatus": "accepted",
+      "assetId": "chapter-12",
+      "path": "assets/chapter-art/pdf/chapter-12.png",
+      "sha256": "d76d5aa98014ffa8d48a6266f92597c93bbd68b6c28086fc23e8354a27cffafd",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/originals/12.png",
+      "originalSha256": "6e5f9eeebe10d064d4418c35fc09c9dc9ae1240cd88e2a2749bdab8b53c845e7",
+      "originalDimensions": [
+        1536,
+        1024
+      ],
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-16f70346-1a2e-453c-9837-d6b53e1480e0.png",
+      "prompt": "Use case scientific-educational. Use the supplied card catalogue solely as engraving style reference. Replace the entire subject with a mechanical drum chart recorder with its pen tracing a single irregular line on blank paper. Isolated complete object, three-quarter view slightly above. Antique technical manual, exquisitely fine black stippling and hatching, natural upper left light, sparse contact shadow. Landscape 3:2 centered within pure white margins, strict monochrome. No text, letters, numbers, labels, watermark, scene or border.",
+      "references": [
+        {
+          "role": "Engraving style",
+          "path": "art/originals/01.png",
+          "sha256": "8126393225e86f075105c706ea3751f59f853ba25823569fa076d83846a7181d"
+        }
+      ],
+      "normalization": "magick INPUT -background white -alpha remove -alpha off -colorspace Gray -white-threshold 98% PNG24:OUTPUT",
+      "printDimensionsMm": [
+        104,
+        69.33333333333333
+      ],
+      "effectivePpi": 375.13846153846146
+    },
+    {
+      "chapter": 13,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen (model identifier unavailable)",
+      "acquisitionDate": "2026-12-08",
+      "selectionRationale": "The caliper represents a test against a defined criterion.",
+      "reviewStatus": "accepted",
+      "assetId": "chapter-13",
+      "path": "assets/chapter-art/pdf/chapter-13.png",
+      "sha256": "886da86390326a5256dfc6bec99b33d9e5eba1234722fd5f04fa3ea8fa0d2a26",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/originals/13.png",
+      "originalSha256": "3761ef3b94784e340863cea29dafdc8545d55864dac52dc246b31029ea850df5",
+      "originalDimensions": [
+        1536,
+        1024
+      ],
+      "generationPath": "/Users/mike/.codex/generated_images/01a2597d-885b-7793-8723-f15a8bac8f3f/exec-b503f28f-c1d3-4dd9-b7bf-b151560f64ec.png",
+      "prompt": "Use case scientific-educational. Use the supplied card catalogue solely as engraving style reference. Replace the entire subject with a machinist’s precision caliper measuring the diameter of a short cylinder lying on its side. Isolated complete object, three-quarter view slightly above. Antique technical manual, exquisitely fine black stippling and hatching, natural upper left light, sparse contact shadow. Landscape 3:2 centered within pure white margins, strict monochrome. No text, letters, numbers, labels, watermark, scene or border.",
+      "references": [
+        {
+          "role": "Engraving style",
+          "path": "art/originals/01.png",
+          "sha256": "8126393225e86f075105c706ea3751f59f853ba25823569fa076d83846a7181d"
+        }
+      ],
+      "normalization": "magick INPUT -background white -alpha remove -alpha off -colorspace Gray -white-threshold 98% PNG24:OUTPUT",
+      "printDimensionsMm": [
+        104,
+        69.33333333333333
+      ],
+      "effectivePpi": 375.13846153846146
+    }
+  ]
+}
