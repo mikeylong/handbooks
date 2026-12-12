@@ -1,5 +1,5 @@
 {
-  "cutoff": "2026-12-10",
+  "cutoff": "2026-12-11",
   "sources": [
     {
       "id": "S1",
@@ -28,11 +28,10 @@
       "accessed": "2026-12-10",
       "authority": "Project guidance",
       "access": "Direct access to cited sections",
-      "claims": "1.1 and 4.1 Deny by default and evaluate the specific resource on every request. 4.2 Limit privileges and enforce checks across access paths. Introduction. Check permissions on each request. The saved-link exercise translates that recommendation into a local release test.",
+      "claims": "1.1 and 4.1 Deny by default and evaluate the specific resource on every request. 4.2 Limit privileges and enforce checks across access paths.",
       "limitations": "Rechecking jobs and the requester-only rule are design choices for this case.",
       "disposition": "accepted",
       "citedIn": [
-        "Introduction",
         "1.1",
         "4.1",
         "4.2",
@@ -230,10 +229,10 @@
       "publisher": "NIST",
       "date": "2025-07",
       "url": "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/",
-      "accessed": "2026-12-10",
+      "accessed": "2026-12-11",
       "authority": "Federal technical standard",
       "access": "Direct access to cited sections",
-      "claims": "3.1 Section 3.2.5 identifies WebAuthn verifier name binding as phishing resistant. Sections 3.1.4 and 3.1.5 describe the limits of one-time passwords. Introduction. Chapter 3 uses this guidance to explain phishing resistance in an authenticator.",
+      "claims": "3.1 Section 3.2.5 identifies WebAuthn verifier name binding as phishing resistant. Sections 3.1.4 and 3.1.5 describe the limits of one-time passwords. Introduction. Chapter 3 uses NIST’s digital identity guidelines to explain phishing resistance.",
       "limitations": "Technical mechanism only. This guide assigns no federal assurance level.",
       "disposition": "accepted",
       "citedIn": [
@@ -623,10 +622,10 @@
       "publisher": "Amazon Web Services",
       "date": "Undated living documentation",
       "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html",
-      "accessed": "2026-12-10",
+      "accessed": "2026-12-11",
       "authority": "Provider documentation",
       "access": "Public, relevant sections verified",
-      "claims": "4.2–4.3. S3 presigned URLs confer bearer access subject to signing permissions and policy. Expiry is evaluated at request start. An ongoing transfer may finish beyond expiry. Introduction. Amazon documents when S3 checks the expiration of a presigned URL.",
+      "claims": "4.2–4.3. S3 presigned URLs confer bearer access subject to signing permissions and policy. Expiry is evaluated at request start. An ongoing transfer may finish beyond expiry. Introduction. S3 evaluates expiry when it receives a request. A transfer started before expiry may finish. Restarting through the same URL after expiry requires a new request, which fails.",
       "limitations": "Specific to Amazon S3. The application’s per-request revocation policy and gateway choice are design decisions for Cedar.",
       "disposition": "accepted",
       "citedIn": [
@@ -835,13 +834,14 @@
       "publisher": "GitHub",
       "url": "https://github.blog/news-insights/company-news/we-updated-our-rsa-ssh-host-key/",
       "date": "March 23, 2023 (replacement March 24 UTC)",
-      "accessed": "2026-12-10",
+      "accessed": "2026-12-11",
       "authority": "First-party incident report",
       "access": "Relevant sections read directly.",
-      "claims": "8.4. GitHub disclosed brief public exposure of its RSA SSH private host key, immediate containment and investigation, the approximate replacement time and its reason for acting. The notice identifies unaffected transports and host keys, verification guidance and an Actions checkout impact.",
+      "claims": "8.4. GitHub disclosed brief public exposure of its RSA SSH private host key, immediate containment and investigation, the approximate replacement time and its reason for acting. The notice identifies unaffected transports and host keys, verification guidance and an Actions checkout impact. Introduction. GitHub reported brief public exposure of its private RSA SSH host key. Its account leaves open whether anyone copied the exposed key.",
       "limitations": "The notice gives no discovery timestamp, copy count or internal deliberations. GitHub’s assessment of abuse and suspected cause is its public assessment. The decision prompt, alternatives and release-runner exercise are editorial reconstruction.",
       "disposition": "accepted",
       "citedIn": [
+        "Introduction",
         "8.4"
       ]
     },
@@ -851,13 +851,14 @@
       "publisher": "Cloudflare",
       "url": "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/",
       "date": "July 12, 2019",
-      "accessed": "2026-12-10",
+      "accessed": "2026-12-11",
       "authority": "First-party incident report",
       "access": "Relevant sections read directly.",
-      "claims": "10.4. Rule deployment and alert sequence through 14:00 UTC, the live CPU profile, system trace and error logs, the shutdown proposal, execution and recovery times, and the one-city test before restoration. Also supports the two-build rollback cost, limits of functional testing and staged-rollout plans.",
+      "claims": "10.4. Rule deployment and alert sequence through 14:00 UTC, the live CPU profile, system trace and error logs, the shutdown proposal, execution and recovery times, and the one-city test before restoration. Also supports the two-build rollback cost, limits of functional testing and staged-rollout plans. Introduction. Cloudflare identified the web application firewall at 14:00 UTC. The team proposed disabling it worldwide at 14:02 UTC.",
       "limitations": "The postmortem retrospectively timestamps observations. The prompt freezes the evidence at 14:00 UTC. The specific rule-level diagnosis and results of rollback testing appear in the debrief. The reader’s options and rehearsal are editorial.",
       "disposition": "accepted",
       "citedIn": [
+        "Introduction",
         "10.4"
       ]
     },

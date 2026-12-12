@@ -1,0 +1,930 @@
+{
+  "cutoff": "2026-12-11",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Threat Modeling",
+      "publisher": "OWASP",
+      "date": "Undated living guidance",
+      "url": "https://owasp.org/www-community/Threat_Modeling",
+      "accessed": "2026-12-08",
+      "authority": "Project guidance",
+      "access": "Direct access to cited sections",
+      "claims": "1.1 Connect each security claim to evidence. 1.2 Choose a response for each threat.",
+      "limitations": "The export acceptance criteria are editorial examples.",
+      "disposition": "accepted",
+      "citedIn": [
+        "1.1",
+        "1.2",
+        "2.3"
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "Authorization",
+      "publisher": "OWASP",
+      "date": "Undated living guidance",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+      "accessed": "2026-12-10",
+      "authority": "Project guidance",
+      "access": "Direct access to cited sections",
+      "claims": "1.1 and 4.1 Deny by default and evaluate the specific resource on every request. 4.2 Limit privileges and enforce checks across access paths.",
+      "limitations": "Rechecking jobs and the requester-only rule are design choices for this case.",
+      "disposition": "accepted",
+      "citedIn": [
+        "1.1",
+        "4.1",
+        "4.2",
+        "4.4",
+        "5.4",
+        "Release review · Friday’s release decision"
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "LLM01 Prompt Injection",
+      "publisher": "OWASP",
+      "date": "2025 edition",
+      "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+      "accessed": "2026-12-08",
+      "authority": "Project guidance",
+      "access": "Direct access to cited sections",
+      "claims": "2.2 External files may influence a model through indirect prompt injection. Retrieval alone cannot eliminate that risk.",
+      "limitations": "The invoice note is a constructed test case.",
+      "disposition": "accepted",
+      "citedIn": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "LLM06 Excessive Agency",
+      "publisher": "OWASP",
+      "date": "2025 edition",
+      "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+      "accessed": "2026-12-08",
+      "authority": "Project guidance",
+      "access": "Direct access to cited sections",
+      "claims": "2.2 Restrict available functions, limit downstream permissions and enforce authorization outside the model.",
+      "limitations": "The read-only summarizer is a proposed design.",
+      "disposition": "accepted",
+      "citedIn": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "S5",
+      "title": "Authentication",
+      "publisher": "OWASP",
+      "date": "Undated living guidance",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+      "accessed": "2026-12-08",
+      "authority": "Project guidance",
+      "access": "Direct access to cited sections",
+      "claims": "3.1 Use multiple factors and consider fresh authentication for sensitive operations.",
+      "limitations": "The example team sets the conditions for fresh authentication.",
+      "disposition": "accepted",
+      "citedIn": [
+        "3.1",
+        "3.2"
+      ]
+    },
+    {
+      "id": "S6",
+      "title": "Session Management",
+      "publisher": "OWASP",
+      "date": "Undated living guidance",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+      "accessed": "2026-12-08",
+      "authority": "Project guidance",
+      "access": "Direct access to cited sections",
+      "claims": "3.1 Secure and HttpOnly cookie behavior, explicit SameSite policy and server-side logout. 3.2 Invalidate server sessions after recovery.",
+      "limitations": "Browser cookie recommendations apply to the example web client.",
+      "disposition": "accepted",
+      "citedIn": [
+        "3.1",
+        "3.2"
+      ]
+    },
+    {
+      "id": "S7",
+      "title": "Forgot Password",
+      "publisher": "OWASP",
+      "date": "Undated living guidance",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html",
+      "accessed": "2026-12-08",
+      "authority": "Project guidance",
+      "access": "Direct access to cited sections",
+      "claims": "3.2 Consistent responses and timing, rate limits, secure expiring single-use tokens, normal login and compromised-account recovery.",
+      "limitations": "Password reset and replacement of other factors require separate policies.",
+      "disposition": "accepted",
+      "citedIn": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "S8",
+      "title": "Object Reference Checks",
+      "publisher": "OWASP",
+      "date": "Undated living guidance",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html",
+      "accessed": "2026-12-08",
+      "authority": "Project guidance",
+      "access": "Direct access to cited sections",
+      "claims": "4.1 Random IDs are supplementary. Scope lookups to accessible objects, test with distinct users and use uniform denials where existence is sensitive.",
+      "limitations": "The chosen tenant and requester predicates depend on the application.",
+      "disposition": "accepted",
+      "citedIn": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "S9",
+      "title": "Input Validation",
+      "publisher": "OWASP",
+      "date": "Undated living guidance",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html",
+      "accessed": "2026-12-08",
+      "authority": "Project guidance",
+      "access": "Direct access to cited sections",
+      "claims": "5.1 Validate format and business meaning, constrain allowed choices and preserve legitimate free text.",
+      "limitations": "Dates and interval bounds are local product decisions.",
+      "disposition": "accepted",
+      "citedIn": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "SQL Injection Prevention",
+      "publisher": "OWASP",
+      "date": "Undated living guidance",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+      "accessed": "2026-12-08",
+      "authority": "Project guidance",
+      "access": "Direct access to cited sections",
+      "claims": "5.1 Parameterize values and use fixed mappings for query structure such as sort direction.",
+      "limitations": "Driver-specific syntax varies.",
+      "disposition": "accepted",
+      "citedIn": [
+        "5.1",
+        "5.4"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "Cross-Site Scripting Prevention",
+      "publisher": "OWASP",
+      "date": "Undated living guidance",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+      "accessed": "2026-12-08",
+      "authority": "Project guidance",
+      "access": "Direct access to cited sections",
+      "claims": "5.2 Use textContent for text in an ordinary HTML element and match escaping to context.",
+      "limitations": "Ordinary text instructions do not cover rich HTML.",
+      "disposition": "accepted",
+      "citedIn": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "CSV Injection",
+      "publisher": "OWASP",
+      "date": "Undated living guidance",
+      "url": "https://owasp.org/www-community/attacks/CSV_Injection",
+      "accessed": "2026-12-08",
+      "authority": "Project guidance",
+      "access": "Direct access to cited sections",
+      "claims": "5.2 Spreadsheet formula interpretation and save/reopen behavior vary across programs. CSV quoting alone is insufficient.",
+      "limitations": "The proposed export format and compatibility test are editorial judgments.",
+      "disposition": "accepted",
+      "citedIn": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "Threat Modeling Cheat Sheet",
+      "publisher": "OWASP",
+      "date": "Undated living guidance",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+      "accessed": "2026-12-08",
+      "authority": "Project guidance",
+      "access": "Direct access to cited sections",
+      "claims": "1.2 Prioritize by impact and likelihood and identify remaining exposure. 2.1 Map actors, flows, processes, storage and boundaries. Explore misuse of valid operations.",
+      "limitations": "A risk ranking requires local evidence. The queue design is illustrative.",
+      "disposition": "accepted",
+      "citedIn": [
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.3",
+        "2.4"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "SP 800-63B-4, Authenticators",
+      "publisher": "NIST",
+      "date": "2025-07",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/",
+      "accessed": "2026-12-11",
+      "authority": "Federal technical standard",
+      "access": "Direct access to cited sections",
+      "claims": "3.1 Section 3.2.5 identifies WebAuthn verifier name binding as phishing resistant. Sections 3.1.4 and 3.1.5 describe the limits of one-time passwords. Introduction. Chapter 3 uses NIST’s digital identity guidelines to explain phishing resistance.",
+      "limitations": "Technical mechanism only. This guide assigns no federal assurance level.",
+      "disposition": "accepted",
+      "citedIn": [
+        "Introduction",
+        "3.1"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "Unrestricted Resource Consumption",
+      "publisher": "OWASP",
+      "date": "2023, API4",
+      "url": "https://owasp.org/API-Security/editions/2023/en/0xa4-unrestricted-resource-consumption/",
+      "accessed": "2026-12-08",
+      "authority": "Security project guidance",
+      "access": "Public, relevant sections verified",
+      "claims": "6.2. A single batch can trigger many operations. Bound operation count, frequency, resource use and provider spend.",
+      "limitations": "Concurrency reservations and worker tests are the handbook’s design for the export service.",
+      "disposition": "accepted",
+      "citedIn": [
+        "6.2"
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "CSRF Prevention Cheat Sheet",
+      "publisher": "OWASP",
+      "date": "Undated, living documentation",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+      "accessed": "2026-12-08",
+      "authority": "Security project guidance",
+      "access": "Public, relevant sections verified",
+      "claims": "6.1. Cookie-authenticated state changes need CSRF defenses. Built-in session tokens require server validation. XSS can bypass them.",
+      "limitations": "The worked example assumes a stateful web session. Other authentication models need their own assessment.",
+      "disposition": "accepted",
+      "citedIn": [
+        "6.1"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "Cryptographic Storage Cheat Sheet",
+      "publisher": "OWASP",
+      "date": "Undated, living documentation",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html",
+      "accessed": "2026-12-08",
+      "authority": "Security project guidance",
+      "access": "Public, relevant sections verified",
+      "claims": "7.1–7.2. Reduce sensitive storage, prefer authenticated encryption, keep keys apart from ciphertext and plan for data encrypted under retiring keys.",
+      "limitations": "Illustrative recovery and retention decisions depend on the actual key service, backups and policy.",
+      "disposition": "accepted",
+      "citedIn": [
+        "7.1",
+        "7.2"
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "Transport Layer Security Cheat Sheet",
+      "publisher": "OWASP",
+      "date": "Undated, living documentation",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html",
+      "accessed": "2026-12-08",
+      "authority": "Security project guidance",
+      "access": "Public, relevant sections verified",
+      "claims": "7.1. TLS protects connections. Use no-store to prevent sensitive responses entering compliant shared and private caches.",
+      "limitations": "HTTP cache directives cannot control copies a recipient saves.",
+      "disposition": "accepted",
+      "citedIn": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "S19",
+      "title": "Secrets Management Cheat Sheet",
+      "publisher": "OWASP",
+      "date": "Undated, living documentation",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+      "accessed": "2026-12-08",
+      "authority": "Security project guidance",
+      "access": "Public, relevant sections verified",
+      "claims": "8.1–8.2. Limit secret access, use short leases, audit use, automate rotation and revoke exposed credentials.",
+      "limitations": "Provider invalidation behavior and available audit history vary.",
+      "disposition": "accepted",
+      "citedIn": [
+        "8.1",
+        "8.2"
+      ]
+    },
+    {
+      "id": "S20",
+      "title": "Security Best Practices in IAM",
+      "publisher": "Amazon Web Services",
+      "date": "Undated, living documentation",
+      "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+      "accessed": "2026-12-08",
+      "authority": "Vendor documentation",
+      "access": "Public, relevant sections verified",
+      "claims": "8.1. AWS roles deliver temporary workload credentials. Grant least privilege and inspect resource policies for external access.",
+      "limitations": "AWS-specific mechanisms. The split between worker and download service is an application design choice.",
+      "disposition": "accepted",
+      "citedIn": [
+        "8.1",
+        "8.3"
+      ]
+    },
+    {
+      "id": "S21",
+      "title": "Software Supply Chain Security Cheat Sheet",
+      "publisher": "OWASP",
+      "date": "Undated, living documentation",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Software_Supply_Chain_Security_Cheat_Sheet.html",
+      "accessed": "2026-12-08",
+      "authority": "Security project guidance",
+      "access": "Public, relevant sections verified",
+      "claims": "9.1. Inventory direct and indirect dependencies, constrain versions and monitor deployed components for advisories.",
+      "limitations": "The example triage and release decision are author synthesis. Inventory quality depends on build coverage.",
+      "disposition": "accepted",
+      "citedIn": [
+        "9.1",
+        "9.3",
+        "9.4"
+      ]
+    },
+    {
+      "id": "S22",
+      "title": "Verifying Artifacts",
+      "publisher": "SLSA",
+      "date": "v1.2",
+      "url": "https://slsa.dev/spec/v1.2/verifying-artifacts",
+      "accessed": "2026-12-08",
+      "authority": "Versioned specification",
+      "access": "Public, relevant sections verified",
+      "claims": "9.2. Check the signed statement against trusted identities, artifact digest and expected source and build parameters.",
+      "limitations": "The example assumes a verifier with independently maintained expectations. Trust in the builder remains necessary.",
+      "disposition": "accepted",
+      "citedIn": [
+        "9.2"
+      ]
+    },
+    {
+      "id": "S23",
+      "title": "Secure Use Reference",
+      "publisher": "GitHub",
+      "date": "Undated, living documentation",
+      "url": "https://docs.github.com/en/actions/reference/security/secure-use",
+      "accessed": "2026-12-08",
+      "authority": "Vendor documentation",
+      "access": "Public, relevant sections verified",
+      "claims": "10.1–10.2. Untrusted pull request code in privileged workflows can reach secrets or shared caches. Restrict workflow credentials.",
+      "limitations": "GitHub Actions behavior depends on event and permissions. The example separates jobs by trust.",
+      "disposition": "accepted",
+      "citedIn": [
+        "10.1",
+        "10.2"
+      ]
+    },
+    {
+      "id": "S24",
+      "title": "GitHub Copilot Agents",
+      "publisher": "GitHub",
+      "date": "Undated, living documentation",
+      "url": "https://docs.github.com/en/copilot/responsible-use/agents",
+      "accessed": "2026-12-10",
+      "authority": "Vendor documentation",
+      "access": "Public, relevant sections verified",
+      "claims": "10.2. Agent-generated code can introduce vulnerabilities. Review changes and test them before merging.",
+      "limitations": "Product documentation describes Copilot. The two proposed repairs, test records and measured file-body sizes in the review are illustrative.",
+      "disposition": "accepted",
+      "citedIn": [
+        "9.4",
+        "10.2"
+      ]
+    },
+    {
+      "id": "S25",
+      "title": "Deployments and Environments",
+      "publisher": "GitHub",
+      "date": "Undated, living documentation",
+      "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments",
+      "accessed": "2026-12-08",
+      "authority": "Vendor documentation",
+      "access": "Public, relevant sections verified",
+      "claims": "10.1. Environment protections can constrain branches, require a reviewer and prevent self-approval before a job gains environment secrets.",
+      "limitations": "Availability varies by plan and repository visibility. Administrator bypass and environment configuration matter.",
+      "disposition": "accepted",
+      "citedIn": [
+        "8.3",
+        "10.1"
+      ]
+    },
+    {
+      "id": "S26",
+      "title": "RAG Security Cheat Sheet",
+      "publisher": "OWASP",
+      "date": "Undated, living documentation",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html",
+      "accessed": "2026-12-08",
+      "authority": "Security project guidance",
+      "access": "Public, relevant sections verified",
+      "claims": "11.1. Document fragments inherit permissions. Enforce tenant restrictions during retrieval and treat retrieved content as untrusted.",
+      "limitations": "Cache handling and the invoice search test are design recommendations for this application.",
+      "disposition": "accepted",
+      "citedIn": [
+        "2.4",
+        "11.1",
+        "11.4"
+      ]
+    },
+    {
+      "id": "S27",
+      "title": "AI Agent Security Cheat Sheet",
+      "publisher": "OWASP",
+      "date": "Undated, living documentation",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+      "accessed": "2026-12-08",
+      "authority": "Security project guidance",
+      "access": "Public, relevant sections verified",
+      "claims": "11.1, 11.2 and 13.3. An independent executor must enforce scope and bind approval to the actor and exact action, with atomic consumption and replay protection.",
+      "limitations": "The proposed approval screen, export transaction and release criteria are author synthesis.",
+      "disposition": "accepted",
+      "citedIn": [
+        "11.1",
+        "11.2",
+        "11.4",
+        "13.3",
+        "Release review · Friday’s release decision"
+      ]
+    },
+    {
+      "id": "S28",
+      "title": "Making retries safe with idempotent APIs",
+      "publisher": "Amazon Web Services",
+      "date": "Undated, living documentation",
+      "url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
+      "accessed": "2026-12-08",
+      "authority": "Engineering guidance",
+      "access": "Public, relevant sections verified",
+      "claims": "11.3. Caller-provided identifiers distinguish retries from new intent. Persist the identifier and mutation atomically and reject changed parameters.",
+      "limitations": "AWS engineering experience. The billing job, worker recovery and reconciliation policy are illustrative.",
+      "disposition": "accepted",
+      "citedIn": [
+        "11.2",
+        "11.3"
+      ]
+    },
+    {
+      "id": "S29",
+      "title": "Logging Cheat Sheet",
+      "publisher": "OWASP",
+      "date": "Undated, living documentation",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+      "accessed": "2026-12-08",
+      "authority": "Security project guidance",
+      "access": "Public, relevant sections verified",
+      "claims": "12.1 and 12.2. Record authorization failures and interaction identifiers. Exclude secrets such as access tokens and protect log data.",
+      "limitations": "The alert conditions and event fields are an application-specific design.",
+      "disposition": "accepted",
+      "citedIn": [
+        "12.1",
+        "12.2",
+        "Release review · The Monday handoff"
+      ]
+    },
+    {
+      "id": "S30",
+      "title": "Incident Response, SP 800-61 Rev. 3",
+      "publisher": "NIST",
+      "date": "April 2025",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf",
+      "accessed": "2026-12-08",
+      "authority": "Federal guidance",
+      "access": "Public, relevant sections verified",
+      "claims": "12.2. Analyze the extent of the incident, contain it, preserve the integrity of records and verify restoration before returning to service.",
+      "limitations": "The export shutdown sequence and recovery checks are author synthesis. Notification requirements depend on context.",
+      "disposition": "accepted",
+      "citedIn": [
+        "12.2",
+        "12.3",
+        "Release review · The Monday handoff"
+      ]
+    },
+    {
+      "id": "S31",
+      "title": "Authorization Testing Automation",
+      "publisher": "OWASP",
+      "date": "Undated, living documentation",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Testing_Automation_Cheat_Sheet.html",
+      "accessed": "2026-12-08",
+      "authority": "Security project guidance",
+      "access": "Public, relevant sections verified",
+      "claims": "13.1. A permission matrix connects service operations and roles to expected outcomes and can drive integration tests.",
+      "limitations": "The ownership and timing dimensions extend the example matrix.",
+      "disposition": "accepted",
+      "citedIn": [
+        "13.1",
+        "13.4"
+      ]
+    },
+    {
+      "id": "S32",
+      "title": "Authorization Regression Testing",
+      "publisher": "OWASP",
+      "date": "Undated, living documentation",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Regression_Testing_Cheat_Sheet.html",
+      "accessed": "2026-12-08",
+      "authority": "Security project guidance",
+      "access": "Public, relevant sections verified",
+      "claims": "13.1 and 13.2. Test users with equal roles, privilege changes and tenant boundaries through actual application endpoints.",
+      "limitations": "Worker synchronization and storage assertions are test designs for the case.",
+      "disposition": "accepted",
+      "citedIn": [
+        "13.1",
+        "13.2",
+        "13.4"
+      ]
+    },
+    {
+      "id": "S33",
+      "title": "Evaluation best practices",
+      "publisher": "OpenAI",
+      "date": "Undated, living documentation",
+      "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices/",
+      "accessed": "2026-12-08",
+      "authority": "Provider guidance",
+      "access": "Public, relevant sections verified",
+      "claims": "13.3. Use routine, edge and adversarial inputs, evaluate tool choices and arguments, and repeat evaluations as the system changes.",
+      "limitations": "Model behavior varies. The proposed measures and stop conditions are engineering judgments.",
+      "disposition": "accepted",
+      "citedIn": [
+        "5.4",
+        "13.3"
+      ]
+    },
+    {
+      "id": "S34",
+      "title": "OpenID Connect Core 1.0, errata set 2",
+      "publisher": "OpenID Foundation",
+      "date": "December 15, 2023",
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html#ClaimStability",
+      "accessed": "2026-12-10",
+      "authority": "Protocol specification",
+      "access": "Public, relevant sections verified",
+      "claims": "3.3. After a valid OpenID Connect sign-in the issuer and subject pair identifies the user. A relying party cannot assume an email remains unique or stable. Section 3.1.3.7 specifies ID token validation.",
+      "limitations": "Merging library accounts, recording memberships and handling institutional transitions are worked design choices.",
+      "disposition": "accepted",
+      "citedIn": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "S35",
+      "title": "Password Storage Cheat Sheet",
+      "publisher": "OWASP",
+      "date": "Undated living guidance",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+      "accessed": "2026-12-10",
+      "authority": "Project guidance",
+      "access": "Public, relevant sections verified",
+      "claims": "3.4. Prefer a maintained, salted, adaptive password verifier. Argon2id is a recommended choice. Benchmark work factors on the deployed system, upgrade on successful authentication and account for dormant accounts.",
+      "limitations": "The conditional update and campus-capacity exercise are author synthesis. Parameters are deployment dependent.",
+      "disposition": "accepted",
+      "citedIn": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "S36",
+      "title": "SP 800-162, Guide to Attribute Based Access Control",
+      "publisher": "NIST",
+      "date": "January 2014, updated August 2, 2019",
+      "url": "https://csrc.nist.gov/pubs/sp/800/162/upd2/final",
+      "accessed": "2026-12-10",
+      "authority": "Federal technical guidance",
+      "access": "Public NIST abstract, sufficient for definition",
+      "claims": "4.1 and 4.4. Attribute-based access control evaluates attributes of subjects, objects, operations and sometimes environmental conditions against policy.",
+      "limitations": "Definition checked in the NIST abstract. The export facts, project relationships, precedence and review tests are example policies.",
+      "disposition": "accepted",
+      "citedIn": [
+        "4.1",
+        "4.4"
+      ]
+    },
+    {
+      "id": "S37",
+      "title": "Download and upload objects with presigned URLs",
+      "publisher": "Amazon Web Services",
+      "date": "Undated living documentation",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html",
+      "accessed": "2026-12-11",
+      "authority": "Provider documentation",
+      "access": "Public, relevant sections verified",
+      "claims": "4.2–4.3. S3 presigned URLs confer bearer access subject to signing permissions and policy. Expiry is evaluated at request start. An ongoing transfer may finish beyond expiry. Introduction. S3 evaluates expiry when it receives a request. A transfer started before expiry may finish. Restarting through the same URL after expiry requires a new request, which fails.",
+      "limitations": "Specific to Amazon S3. The application’s per-request revocation policy and gateway choice are design decisions for Cedar.",
+      "disposition": "accepted",
+      "citedIn": [
+        "Introduction",
+        "4.2",
+        "4.3"
+      ]
+    },
+    {
+      "id": "S38",
+      "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+      "publisher": "Python Software Foundation",
+      "date": "Python 3 documentation",
+      "url": "https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries",
+      "accessed": "2026-12-10",
+      "authority": "Library reference",
+      "access": "Public, relevant sections verified",
+      "claims": "5.1. Python sqlite3 accepts question mark placeholders bound to a sequence of values. The number of values must match the number of placeholders.",
+      "limitations": "The sort mapping, ISO date convention and tenant predicate are specific to the example.",
+      "disposition": "accepted",
+      "citedIn": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "S39",
+      "title": "File Upload Cheat Sheet",
+      "publisher": "OWASP",
+      "date": "Undated living guidance",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html",
+      "accessed": "2026-12-10",
+      "authority": "Project guidance",
+      "access": "Public, relevant sections verified",
+      "claims": "5.3. Limit allowed file types and sizes, validate content, select filenames on the server, restrict storage and permissions, and apply content processing suited to the file type.",
+      "limitations": "The volunteer portal’s publication states and resource limits are design choices. Image rewriting and scanning have distinct limits.",
+      "disposition": "accepted",
+      "citedIn": [
+        "5.3",
+        "Release review · The evidence packet"
+      ]
+    },
+    {
+      "id": "S40",
+      "title": "LLM05 Improper Output Handling",
+      "publisher": "OWASP",
+      "date": "2025 edition",
+      "url": "https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/",
+      "accessed": "2026-12-10",
+      "authority": "Project guidance",
+      "access": "Public, relevant sections verified",
+      "claims": "5.4. Validate model output at the downstream consumer, encode it for its destination and use parameterized database operations.",
+      "limitations": "The search shape, date semantics and fixtures are worked examples. Schema validation alone cannot decide object access.",
+      "disposition": "accepted",
+      "citedIn": [
+        "5.4"
+      ]
+    },
+    {
+      "id": "S41",
+      "title": "Receive Stripe events in your webhook endpoint",
+      "publisher": "Stripe",
+      "date": "Undated living documentation",
+      "url": "https://docs.stripe.com/webhooks#event-ordering",
+      "accessed": "2026-12-10",
+      "authority": "Provider documentation",
+      "access": "Public, relevant sections verified",
+      "claims": "2.3. Stripe documents retries, duplicate events, absence of delivery ordering guarantees, and signature verification for webhook endpoints. Also see the payment notification exercise in chapter 6.",
+      "limitations": "Stripe is a concrete comparison. The hypothetical payroll provider requires its own documented delivery and authentication contract.",
+      "disposition": "accepted",
+      "citedIn": [
+        "2.3",
+        "6.3"
+      ]
+    },
+    {
+      "id": "S44",
+      "title": "LLM10 Unbounded Consumption",
+      "publisher": "OWASP",
+      "date": "2025 edition",
+      "url": "https://genai.owasp.org/llmrisk/llm102025-unbounded-consumption/",
+      "accessed": "2026-12-10",
+      "authority": "Security project guidance",
+      "access": "Direct access to cited sections",
+      "claims": "6.4. Model applications need limits on input, per-user resource use, time and queued actions to contain availability and cost risk.",
+      "limitations": "Credits, reservations and the ticket-summary fallback are a worked example. The guide supplies no universal budget.",
+      "disposition": "accepted",
+      "citedIn": [
+        "6.4"
+      ]
+    },
+    {
+      "id": "S45",
+      "title": "Restore testing validation",
+      "publisher": "Amazon Web Services",
+      "date": "Undated, living documentation",
+      "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/restore-testing-validation.html",
+      "accessed": "2026-12-10",
+      "authority": "Vendor documentation",
+      "access": "Direct access to cited sections",
+      "claims": "7.3. AWS Backup allows validation of a restored application after the restore job reports completion, with a separate validation result.",
+      "limitations": "The data-age marker, recovery checks, time targets and isolated directory are the example team’s design.",
+      "disposition": "accepted",
+      "citedIn": [
+        "7.3"
+      ]
+    },
+    {
+      "id": "S46",
+      "title": "OpenID Connect in GitHub Actions",
+      "publisher": "GitHub",
+      "date": "Undated, living documentation",
+      "url": "https://docs.github.com/en/actions/concepts/security/openid-connect",
+      "accessed": "2026-12-10",
+      "authority": "Vendor documentation",
+      "access": "Direct access to cited sections",
+      "claims": "8.3. A workflow can exchange a job identity token for temporary cloud credentials when its claims meet the cloud role’s trust conditions.",
+      "limitations": "Claim support, the subject format and role permissions depend on repository and provider settings. The help-site policy is illustrative.",
+      "disposition": "accepted",
+      "citedIn": [
+        "8.3"
+      ]
+    },
+    {
+      "id": "S47",
+      "title": "Canarying Releases",
+      "publisher": "Google",
+      "date": "The Site Reliability Workbook, chapter 16",
+      "url": "https://sre.google/workbook/canarying-releases/",
+      "accessed": "2026-12-10",
+      "authority": "Practitioner reference",
+      "access": "Direct access to cited sections",
+      "claims": "10.3. A canary limits a change to part of a service and evaluates it against a control before expanding rollout.",
+      "limitations": "The dual representation, reading-list cases, scope and rollback evidence are design decisions for the example.",
+      "disposition": "accepted",
+      "citedIn": [
+        "10.3"
+      ]
+    },
+    {
+      "id": "S48",
+      "title": "Right to erasure",
+      "publisher": "Information Commissioner’s Office",
+      "date": "Undated, living guidance",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/right-to-erasure/",
+      "accessed": "2026-12-10",
+      "authority": "UK regulator guidance",
+      "access": "Direct access to cited sections",
+      "claims": "7.4. The backup-systems guidance discusses keeping backup data awaiting scheduled erasure out of active use.",
+      "limitations": "Applies to relevant UK erasure requests and exemptions. The deletion record and recovery procedure illustrate an engineering approach.",
+      "disposition": "accepted",
+      "citedIn": [
+        "7.4"
+      ]
+    },
+    {
+      "id": "S52",
+      "title": "Monitoring Distributed Systems",
+      "publisher": "Google SRE",
+      "date": "Accessible book chapter",
+      "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+      "accessed": "2026-12-10",
+      "authority": "First-party operations guidance",
+      "access": "Direct access to the cited chapter",
+      "claims": "12.1. Choose an actionable condition for paging and distinguish evidence of a symptom from internal observations of its cause.",
+      "limitations": "The chapter concerns reliability. Applying those principles to a workspace mismatch and telemetry coverage is author synthesis.",
+      "disposition": "accepted",
+      "citedIn": [
+        "12.1"
+      ]
+    },
+    {
+      "id": "S53",
+      "title": "Postmortem Culture: Learning from Failure",
+      "publisher": "Google SRE",
+      "date": "Accessible book chapter",
+      "url": "https://sre.google/workbook/postmortem-culture/",
+      "accessed": "2026-12-10",
+      "authority": "First-party operations guidance",
+      "access": "Direct access to the cited chapter",
+      "claims": "12.3. Assign an owner to each incident follow-up and specify a verifiable end state.",
+      "limitations": "The incident, response sequence, counts and actions are authored examples. No Google incident data is used.",
+      "disposition": "accepted",
+      "citedIn": [
+        "12.3"
+      ]
+    },
+    {
+      "id": "S62",
+      "title": "Secure Software Development Framework, Version 1.1",
+      "publisher": "NIST",
+      "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
+      "date": "February 2022",
+      "accessed": "2026-12-10",
+      "authority": "Government framework",
+      "access": "Relevant sections read directly.",
+      "claims": "Release exercise. Integrate secure development practices into the delivery lifecycle.",
+      "limitations": "The proposed Friday release, response criteria and handoff are editorial examples.",
+      "disposition": "accepted",
+      "citedIn": [
+        "Release review · The Monday handoff"
+      ]
+    },
+    {
+      "id": "S63",
+      "title": "We updated our RSA SSH host key",
+      "publisher": "GitHub",
+      "url": "https://github.blog/news-insights/company-news/we-updated-our-rsa-ssh-host-key/",
+      "date": "March 23, 2023 (replacement March 24 UTC)",
+      "accessed": "2026-12-11",
+      "authority": "First-party incident report",
+      "access": "Relevant sections read directly.",
+      "claims": "8.4. GitHub disclosed brief public exposure of its RSA SSH private host key, immediate containment and investigation, the approximate replacement time and its reason for acting. The notice identifies unaffected transports and host keys, verification guidance and an Actions checkout impact. Introduction. GitHub reported brief public exposure of its private RSA SSH host key. Its account leaves open whether anyone copied the exposed key.",
+      "limitations": "The notice gives no discovery timestamp, copy count or internal deliberations. GitHub’s assessment of abuse and suspected cause is its public assessment. The decision prompt, alternatives and release-runner exercise are editorial reconstruction.",
+      "disposition": "accepted",
+      "citedIn": [
+        "Introduction",
+        "8.4"
+      ]
+    },
+    {
+      "id": "S64",
+      "title": "Details of the Cloudflare outage on July 2, 2019",
+      "publisher": "Cloudflare",
+      "url": "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/",
+      "date": "July 12, 2019",
+      "accessed": "2026-12-11",
+      "authority": "First-party incident report",
+      "access": "Relevant sections read directly.",
+      "claims": "10.4. Rule deployment and alert sequence through 14:00 UTC, the live CPU profile, system trace and error logs, the shutdown proposal, execution and recovery times, and the one-city test before restoration. Also supports the two-build rollback cost, limits of functional testing and staged-rollout plans. Introduction. Cloudflare identified the web application firewall at 14:00 UTC. The team proposed disabling it worldwide at 14:02 UTC.",
+      "limitations": "The postmortem retrospectively timestamps observations. The prompt freezes the evidence at 14:00 UTC. The specific rule-level diagnosis and results of rollback testing appear in the debrief. The reader’s options and rehearsal are editorial.",
+      "disposition": "accepted",
+      "citedIn": [
+        "Introduction",
+        "10.4"
+      ]
+    },
+    {
+      "id": "S65",
+      "title": "Conversation state",
+      "publisher": "OpenAI",
+      "date": "Undated living documentation",
+      "url": "https://developers.openai.com/api/docs/guides/conversation-state/",
+      "accessed": "2026-12-10",
+      "authority": "Provider documentation",
+      "access": "Public, conversation-state mechanisms verified",
+      "claims": "2.4. Clients can supply message history, use a conversation, or chain responses with previous_response_id to use earlier context.",
+      "limitations": "The provider describes ways to carry context. The pilot's data policy, three request records and release decision are author synthesis.",
+      "disposition": "accepted",
+      "citedIn": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "S66",
+      "title": "PostgreSQL 18 · Transaction Isolation",
+      "publisher": "PostgreSQL Global Development Group",
+      "date": "PostgreSQL 18, section 13.2.1",
+      "url": "https://www.postgresql.org/docs/18/transaction-iso.html",
+      "accessed": "2026-12-10",
+      "authority": "Database reference documentation",
+      "access": "Public, Read Committed update behavior verified",
+      "claims": "3.4. At Read Committed, an update waiting on a concurrently updated row reevaluates its condition against the new row after the first writer commits.",
+      "limitations": "Specific to PostgreSQL's documented isolation level. The row revision, session generation and sign-in decisions are example application policy.",
+      "disposition": "accepted",
+      "citedIn": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "S67",
+      "title": "Consistency in SpiceDB",
+      "publisher": "AuthZed",
+      "url": "https://authzed.com/docs/spicedb/concepts/consistency",
+      "date": "Living product documentation",
+      "accessed": "2026-12-10",
+      "authority": "Maintainer documentation",
+      "access": "Directly verified consistency levels and ZedToken use.",
+      "claims": "4.2. Cached permission data can be stale. A minimum-revision check can require a decision at least as fresh as a given write.",
+      "limitations": "The gateway, event times, numeric revisions and access promise are teaching examples. SpiceDB revision tokens are opaque. The example time intervals are observed, not product guarantees.",
+      "disposition": "accepted",
+      "citedIn": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "S68",
+      "title": "Cloudflare outage caused by bad software deploy (updated)",
+      "publisher": "Cloudflare",
+      "url": "https://blog.cloudflare.com/cloudflare-outage/",
+      "date": "July 2, 2019, including the 20:09 UTC update",
+      "accessed": "2026-12-10",
+      "authority": "First-party, day-of incident update",
+      "access": "Read the initial summary and the 20:09 UTC update.",
+      "claims": "10.4. The new rules were in simulation mode. The update distinguishes the 14:02 decision to disable the managed rules, return of traffic and CPU by 14:09, and global restoration at 14:52 after rollback and testing.",
+      "limitations": "Written after the incident. The more detailed July 12 report supplies the 14:07 execution time. Neither retrospective report is a transcript of the incident call.",
+      "disposition": "accepted",
+      "citedIn": [
+        "10.4"
+      ]
+    }
+  ]
+}

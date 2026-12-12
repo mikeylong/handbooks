@@ -1,0 +1,24 @@
+{
+  "previousEdition": "software-security/v1.0.0",
+  "previousEditionDate": "2026-12-10",
+  "readerFacingContentChanged": true,
+  "summary": "Revised the introduction to show readers how to check the evidence behind a security claim.",
+  "changes": [
+    {
+      "id": "introduction-evidence",
+      "category": "Correction or clarification",
+      "section": "How do we know?",
+      "text": "The introduction uses an expiring S3 download to show when the service checks a signed link. It now cites the GitHub and Cloudflare incident reports where it introduces each case.",
+      "rationale": "Readers can check the examples against their sources and design the permission test themselves in Chapter 1.",
+      "sources": [
+        "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/",
+        "https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html",
+        "https://github.blog/news-insights/company-news/we-updated-our-rsa-ssh-host-key/",
+        "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/"
+      ],
+      "versionImpact": "patch",
+      "exactWording": "comparison/exact-source.patch",
+      "limitations": "The incident accounts document what each company reported. GitHub did not establish whether anyone copied its exposed key. The S3 example concerns the expiry check on an individual request."
+    }
+  ]
+}

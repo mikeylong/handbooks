@@ -1,0 +1,137 @@
+{
+  "id": "restore-decisions",
+  "layout": "grouped-map",
+  "title": "Membership changes and search receipts",
+  "width": 360,
+  "height": 159,
+  "nodes": [
+    {
+      "id": "old",
+      "kind": "node",
+      "label": "Snapshot 700\nA17 listed",
+      "x": 3,
+      "y": 42,
+      "width": 84,
+      "height": 40
+    },
+    {
+      "id": "close",
+      "kind": "node",
+      "label": "701\nClose A17",
+      "x": 105,
+      "y": 42,
+      "width": 80,
+      "height": 40
+    },
+    {
+      "id": "old-receipt",
+      "kind": "agent",
+      "label": "No receipt for 701",
+      "x": 259,
+      "y": 42,
+      "width": 98,
+      "height": 40
+    },
+    {
+      "id": "new",
+      "kind": "node",
+      "label": "702\nB52 joins, listed",
+      "x": 3,
+      "y": 103,
+      "width": 84,
+      "height": 40
+    },
+    {
+      "id": "hide",
+      "kind": "node",
+      "label": "703\nHide B52",
+      "x": 105,
+      "y": 103,
+      "width": 80,
+      "height": 40
+    },
+    {
+      "id": "new-receipts",
+      "kind": "agent",
+      "label": "Receipts for\n702 and 703",
+      "x": 259,
+      "y": 103,
+      "width": 98,
+      "height": 40
+    }
+  ],
+  "edges": [
+    {
+      "from": "old",
+      "to": "close",
+      "points": [
+        [
+          87,
+          62
+        ],
+        [
+          105,
+          62
+        ]
+      ]
+    },
+    {
+      "from": "close",
+      "to": "old-receipt",
+      "dashed": true,
+      "points": [
+        [
+          185,
+          62
+        ],
+        [
+          259,
+          62
+        ]
+      ]
+    },
+    {
+      "from": "new",
+      "to": "hide",
+      "points": [
+        [
+          87,
+          123
+        ],
+        [
+          105,
+          123
+        ]
+      ]
+    },
+    {
+      "from": "hide",
+      "to": "new-receipts",
+      "points": [
+        [
+          185,
+          123
+        ],
+        [
+          259,
+          123
+        ]
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "text": "Membership history",
+      "x": 3,
+      "y": 23,
+      "width": 182
+    },
+    {
+      "text": "Search log",
+      "x": 259,
+      "y": 23,
+      "width": 98
+    }
+  ],
+  "textEquivalent": "Snapshot 700 lists A17. Membership change 701 closes A17. The search log contains no receipt for 701. Change 702 enrolls B52 with a public listing. Change 703 makes B52 unlisted. The log contains receipts for 702 and 703."
+}

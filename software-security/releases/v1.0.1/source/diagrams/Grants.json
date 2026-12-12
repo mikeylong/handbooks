@@ -1,0 +1,129 @@
+{
+  "id": "grant-paths",
+  "layout": "grouped-map",
+  "title": "Two independent paths can authorize one edit",
+  "width": 360,
+  "height": 152,
+  "nodes": [
+    {
+      "id": "staff",
+      "label": "Project editor",
+      "x": 5,
+      "y": 34,
+      "width": 95,
+      "height": 30,
+      "kind": "node"
+    },
+    {
+      "id": "member",
+      "label": "Current project membership",
+      "x": 124,
+      "y": 30,
+      "width": 106,
+      "height": 38,
+      "kind": "node"
+    },
+    {
+      "id": "guest",
+      "label": "Guest editor",
+      "x": 5,
+      "y": 101,
+      "width": 95,
+      "height": 30,
+      "kind": "node"
+    },
+    {
+      "id": "invite",
+      "label": "Unexpired invitation for this draft",
+      "x": 124,
+      "y": 96,
+      "width": 106,
+      "height": 40,
+      "kind": "node"
+    },
+    {
+      "id": "draft",
+      "label": "Edit the named draft",
+      "x": 274,
+      "y": 65,
+      "width": 82,
+      "height": 42,
+      "kind": "node"
+    }
+  ],
+  "edges": [
+    {
+      "from": "staff",
+      "to": "member",
+      "points": [
+        [
+          100,
+          49
+        ],
+        [
+          124,
+          49
+        ]
+      ]
+    },
+    {
+      "from": "guest",
+      "to": "invite",
+      "points": [
+        [
+          100,
+          116
+        ],
+        [
+          124,
+          116
+        ]
+      ]
+    },
+    {
+      "from": "member",
+      "to": "draft",
+      "points": [
+        [
+          230,
+          49
+        ],
+        [
+          251,
+          49
+        ],
+        [
+          251,
+          78
+        ],
+        [
+          274,
+          78
+        ]
+      ]
+    },
+    {
+      "from": "invite",
+      "to": "draft",
+      "points": [
+        [
+          230,
+          116
+        ],
+        [
+          251,
+          116
+        ],
+        [
+          251,
+          94
+        ],
+        [
+          274,
+          94
+        ]
+      ]
+    }
+  ],
+  "textEquivalent": "The project editor relies on current membership. The guest relies on an unexpired invitation for a particular draft. Removing one grant ends access only if no other qualifying path remains under the studio’s policy."
+}

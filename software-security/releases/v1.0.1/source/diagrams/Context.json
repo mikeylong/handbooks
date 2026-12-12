@@ -1,0 +1,129 @@
+{
+  "id": "conversation-context",
+  "layout": "grouped-map",
+  "title": "Three sources contribute to the next model request",
+  "width": 360,
+  "height": 148,
+  "nodes": [
+    {
+      "id": "docs",
+      "label": "Retrieved passages",
+      "x": 2,
+      "y": 32,
+      "width": 106,
+      "height": 30,
+      "kind": "node"
+    },
+    {
+      "id": "history",
+      "label": "Conversation history",
+      "x": 126,
+      "y": 32,
+      "width": 109,
+      "height": 30,
+      "kind": "node"
+    },
+    {
+      "id": "summary",
+      "label": "Saved summary",
+      "x": 250,
+      "y": 32,
+      "width": 105,
+      "height": 30,
+      "kind": "node"
+    },
+    {
+      "id": "check",
+      "label": "Current workspace, source IDs and permissions",
+      "x": 64,
+      "y": 84,
+      "width": 233,
+      "height": 26,
+      "kind": "node"
+    },
+    {
+      "id": "model",
+      "label": "Model request",
+      "x": 126,
+      "y": 127,
+      "width": 109,
+      "height": 20,
+      "kind": "node"
+    }
+  ],
+  "edges": [
+    {
+      "from": "docs",
+      "to": "check",
+      "points": [
+        [
+          55,
+          62
+        ],
+        [
+          55,
+          74
+        ],
+        [
+          108,
+          74
+        ],
+        [
+          108,
+          84
+        ]
+      ]
+    },
+    {
+      "from": "history",
+      "to": "check",
+      "points": [
+        [
+          180,
+          62
+        ],
+        [
+          180,
+          84
+        ]
+      ]
+    },
+    {
+      "from": "summary",
+      "to": "check",
+      "points": [
+        [
+          301,
+          62
+        ],
+        [
+          301,
+          74
+        ],
+        [
+          251,
+          74
+        ],
+        [
+          251,
+          84
+        ]
+      ]
+    },
+    {
+      "from": "check",
+      "to": "model",
+      "points": [
+        [
+          180,
+          110
+        ],
+        [
+          180,
+          127
+        ]
+      ]
+    }
+  ],
+  "textEquivalent": "Current authorization applies to each retrieved passage, prior conversation content and saved summary before it enters the model request. If the source of a summary can no longer be checked, discard it and rebuild from authorized material."
+}

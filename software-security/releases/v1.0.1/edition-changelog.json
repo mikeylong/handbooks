@@ -1,0 +1,32 @@
+{
+  "version": "1.0.1",
+  "previousVersion": "1.0.0",
+  "summary": "Revised the introduction to show readers how to check the evidence behind a security claim.",
+  "items": [
+    {
+      "classificationLabel": "Correction or clarification",
+      "section": "Introduction",
+      "title": "How do we know?",
+      "whatChanged": "The introduction uses an expiring S3 download to show when the service checks a signed link. It now cites the GitHub and Cloudflare incident reports where it introduces each case.",
+      "why": "Readers can check the examples against their sources and design the permission test themselves in Chapter 1.",
+      "sources": [
+        {
+          "label": "NIST · SP 800-63B-4, Authenticators",
+          "url": "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/"
+        },
+        {
+          "label": "Amazon Web Services · Download and upload objects with presigned URLs",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html"
+        },
+        {
+          "label": "GitHub · We updated our RSA SSH host key",
+          "url": "https://github.blog/news-insights/company-news/we-updated-our-rsa-ssh-host-key/"
+        },
+        {
+          "label": "Cloudflare · Details of the Cloudflare outage on July 2, 2019",
+          "url": "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/"
+        }
+      ]
+    }
+  ]
+}

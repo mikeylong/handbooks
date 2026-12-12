@@ -106,7 +106,7 @@ for(const pin of books){
   await mkdir(editionDirectory,{recursive:true});
   await cp(resolve(source,manifest.pdf),resolve(editionDirectory,basename(manifest.pdf)));
   const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
-  const changes=await editionChangelog(source,edition,changelogs[pin.id]);
+  const changes=await editionChangelog(source,edition,changelogs[pin.id],retained.routes);
   const exerciseMaterials=await exerciseDownloadLinks(source,edition,approvedPackage);
   const firstEdition=changelogs[pin.id]?.kind==='first-edition';
   const editionHeading=firstEdition?'Edition details':'Changelog';

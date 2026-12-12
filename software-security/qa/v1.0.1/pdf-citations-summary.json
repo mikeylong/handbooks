@@ -1,0 +1,139 @@
+{
+  "status": "passed",
+  "date": "2026-12-11",
+  "method": "Measured visible citation glyphs with Poppler. Checked each glyph center against a unique link annotation and the corresponding numbered source row. Checked note labels and all nonspace title glyphs against the exact ledger URL. Apple PDFKit independently resolved every body glyph click and each source-label and title-link click. Compared marker and link geometry outside page 2, note rows, URL strings and adjacent links against audit data for the two published v1.0.0 SHA-256 hashes.",
+  "appearances": {
+    "daytime": {
+      "file": "software-security-v1.0.1-2026-12-11-daytime-r1.pdf",
+      "sha256": "37e95a572c49c2c97b60b4f0e4681bcb78273897f1e5bf63b6f7f8ceba121fad",
+      "publishedBaselineSha256": "2fd7875edf5104741d1c0037280fce4bb824081d415220089469a513dbbed2cb",
+      "bodyCitations": 150,
+      "unchangedBodyCitationsOutsidePage2": 146,
+      "sourceNotes": 55,
+      "separateAdjacentCitationPairs": 26,
+      "PDFKitGlyphCenterHits": 717,
+      "PDFKitSourceLabelAndTitleLinkHits": 112,
+      "sourceTitleGlyphCentersCheckedWithPoppler": 1920,
+      "introduction": [
+        {
+          "id": "S14",
+          "printedPdfPage": 2,
+          "markerBoxInPdfPoints": [
+            179.31,
+            406.0,
+            202.03,
+            418.0
+          ],
+          "notesPdfPage": 100,
+          "rowTopInPdfPoints": 155.9499,
+          "url": "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/"
+        },
+        {
+          "id": "S37",
+          "printedPdfPage": 2,
+          "markerBoxInPdfPoints": [
+            215.27,
+            337.0,
+            237.99,
+            349.0
+          ],
+          "notesPdfPage": 101,
+          "rowTopInPdfPoints": 74.48205,
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html"
+        },
+        {
+          "id": "S63",
+          "printedPdfPage": 2,
+          "markerBoxInPdfPoints": [
+            345.86,
+            268.0,
+            368.58,
+            280.0
+          ],
+          "notesPdfPage": 102,
+          "rowTopInPdfPoints": 239.3246,
+          "url": "https://github.blog/news-insights/company-news/we-updated-our-rsa-ssh-host-key/"
+        },
+        {
+          "id": "S64",
+          "printedPdfPage": 2,
+          "markerBoxInPdfPoints": [
+            197.57,
+            223.0,
+            220.29,
+            235.0
+          ],
+          "notesPdfPage": 102,
+          "rowTopInPdfPoints": 213.9899,
+          "url": "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/"
+        }
+      ]
+    },
+    "lateNight": {
+      "file": "software-security-v1.0.1-2026-12-11-late-night-r1.pdf",
+      "sha256": "121d2326c022c20ce0154ad3ba73f9ef0d4f8d6c23d076151e45a0fb50615d0e",
+      "publishedBaselineSha256": "a26771ca78774f9eca369ddfac8fd1634e609c08758f2777047c5c8a7fea6ca5",
+      "bodyCitations": 150,
+      "unchangedBodyCitationsOutsidePage2": 146,
+      "sourceNotes": 55,
+      "separateAdjacentCitationPairs": 26,
+      "PDFKitGlyphCenterHits": 717,
+      "PDFKitSourceLabelAndTitleLinkHits": 112,
+      "sourceTitleGlyphCentersCheckedWithPoppler": 1920,
+      "introduction": [
+        {
+          "id": "S14",
+          "printedPdfPage": 2,
+          "markerBoxInPdfPoints": [
+            179.31,
+            406.0,
+            202.03,
+            418.0
+          ],
+          "notesPdfPage": 100,
+          "rowTopInPdfPoints": 155.9499,
+          "url": "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/"
+        },
+        {
+          "id": "S37",
+          "printedPdfPage": 2,
+          "markerBoxInPdfPoints": [
+            215.27,
+            337.0,
+            237.99,
+            349.0
+          ],
+          "notesPdfPage": 101,
+          "rowTopInPdfPoints": 74.48205,
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html"
+        },
+        {
+          "id": "S63",
+          "printedPdfPage": 2,
+          "markerBoxInPdfPoints": [
+            345.86,
+            268.0,
+            368.58,
+            280.0
+          ],
+          "notesPdfPage": 102,
+          "rowTopInPdfPoints": 239.3246,
+          "url": "https://github.blog/news-insights/company-news/we-updated-our-rsa-ssh-host-key/"
+        },
+        {
+          "id": "S64",
+          "printedPdfPage": 2,
+          "markerBoxInPdfPoints": [
+            197.57,
+            223.0,
+            220.29,
+            235.0
+          ],
+          "notesPdfPage": 102,
+          "rowTopInPdfPoints": 213.9899,
+          "url": "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/"
+        }
+      ]
+    }
+  }
+}

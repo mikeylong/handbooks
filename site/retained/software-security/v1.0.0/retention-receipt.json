@@ -1,0 +1,116 @@
+{
+  "version": "1.0.0",
+  "sourceCommit": "f16f7535c99272433fd7f6dace2e8ed69b689ab8",
+  "approvedPackageSha256": "71c41b2e10be89ec5dc3af7cd70dec98244edd8a7a3e3361a61b0327a101c115",
+  "releaseManifestSha256": "bb47e427594ab2da193c43326e0fcec42b8653b5143dacbf8bf3d2fdcde38323",
+  "readerSnapshotSha256": "77a053a41a54be829e9e0562fd65acf3f4704b77cb48b4aa73545c36d581cfbc",
+  "routes": [
+    {
+      "url": "/software-security/editions/v1.0.0/index.html",
+      "source": "site/retained/software-security/v1.0.0/index.html",
+      "sha256": "1e2b2d2f0d5c979ed2b0326bd3b97255bd3c775a54cc3c87d1858be085a05006"
+    },
+    {
+      "url": "/software-security/editions/v1.0.0/software-security-v1.0.0.md",
+      "source": "site/retained/software-security/v1.0.0/software-security-v1.0.0.md",
+      "sha256": "7d62a8a314ed1950dc636086d5434b59a80b63ea33d6be03f4f7c02744c6b8a0"
+    },
+    {
+      "url": "/software-security/editions/v1.0.0/software-security-v1.0.0.index.json",
+      "source": "site/retained/software-security/v1.0.0/software-security-v1.0.0.index.json",
+      "sha256": "5b40a7a328276966f6e545dff3dca8617799c80509f48dac49c20a2cdafee259"
+    },
+    {
+      "url": "/software-security/editions/v1.0.0/software-security-v1.0.0-2026-12-10-daytime-r1.pdf",
+      "source": "software-security/output/pdf/software-security-v1.0.0-2026-12-10-daytime-r1.pdf",
+      "sha256": "2fd7875edf5104741d1c0037280fce4bb824081d415220089469a513dbbed2cb"
+    },
+    {
+      "url": "/software-security/editions/v1.0.0/software-security-v1.0.0-2026-12-10-late-night-r1.pdf",
+      "source": "software-security/output/pdf/software-security-v1.0.0-2026-12-10-late-night-r1.pdf",
+      "sha256": "a26771ca78774f9eca369ddfac8fd1634e609c08758f2777047c5c8a7fea6ca5"
+    },
+    {
+      "url": "/software-security/software-security-v1.0.0-2026-12-10-daytime-r1.pdf",
+      "source": "software-security/output/pdf/software-security-v1.0.0-2026-12-10-daytime-r1.pdf",
+      "sha256": "2fd7875edf5104741d1c0037280fce4bb824081d415220089469a513dbbed2cb"
+    }
+  ],
+  "liveVerification": {
+    "origin": "https://handbooks.surfaces.systems",
+    "checkedAt": "2026-12-12T09:34:00+00:00",
+    "routes": [
+      {
+        "url": "/software-security/",
+        "statuses": [
+          200
+        ],
+        "bytes": 238447,
+        "sha256": "77a053a41a54be829e9e0562fd65acf3f4704b77cb48b4aa73545c36d581cfbc",
+        "contentType": "text/html; charset=utf-8",
+        "contentDisposition": "inline; filename=\"software-security\""
+      },
+      {
+        "url": "/software-security/editions/v1.0.0/",
+        "statuses": [
+          308,
+          200
+        ],
+        "bytes": 7896,
+        "sha256": "1e2b2d2f0d5c979ed2b0326bd3b97255bd3c775a54cc3c87d1858be085a05006",
+        "contentType": "text/html; charset=utf-8",
+        "contentDisposition": "inline; filename=\"v1.0.0\""
+      },
+      {
+        "url": "/software-security/editions/v1.0.0/software-security-v1.0.0.md",
+        "statuses": [
+          200
+        ],
+        "bytes": 139989,
+        "sha256": "7d62a8a314ed1950dc636086d5434b59a80b63ea33d6be03f4f7c02744c6b8a0",
+        "contentType": "text/markdown; charset=utf-8",
+        "contentDisposition": "attachment; filename=\"software-security-v1.0.0.md\""
+      },
+      {
+        "url": "/software-security/editions/v1.0.0/software-security-v1.0.0.index.json",
+        "statuses": [
+          200
+        ],
+        "bytes": 26505,
+        "sha256": "5b40a7a328276966f6e545dff3dca8617799c80509f48dac49c20a2cdafee259",
+        "contentType": "application/json; charset=utf-8",
+        "contentDisposition": "inline; filename=\"software-security-v1.0.0.index.json\""
+      },
+      {
+        "url": "/software-security/editions/v1.0.0/software-security-v1.0.0-2026-12-10-daytime-r1.pdf",
+        "statuses": [
+          200
+        ],
+        "bytes": 18717722,
+        "sha256": "2fd7875edf5104741d1c0037280fce4bb824081d415220089469a513dbbed2cb",
+        "contentType": "application/pdf",
+        "contentDisposition": "attachment; filename=\"software-security-v1.0.0-2026-12-10-daytime-r1.pdf\""
+      },
+      {
+        "url": "/software-security/editions/v1.0.0/software-security-v1.0.0-2026-12-10-late-night-r1.pdf",
+        "statuses": [
+          200
+        ],
+        "bytes": 32711003,
+        "sha256": "a26771ca78774f9eca369ddfac8fd1634e609c08758f2777047c5c8a7fea6ca5",
+        "contentType": "application/pdf",
+        "contentDisposition": "attachment; filename=\"software-security-v1.0.0-2026-12-10-late-night-r1.pdf\""
+      },
+      {
+        "url": "/software-security/software-security-v1.0.0-2026-12-10-daytime-r1.pdf",
+        "statuses": [
+          200
+        ],
+        "bytes": 18717722,
+        "sha256": "2fd7875edf5104741d1c0037280fce4bb824081d415220089469a513dbbed2cb",
+        "contentType": "application/pdf",
+        "contentDisposition": "attachment; filename=\"software-security-v1.0.0-2026-12-10-daytime-r1.pdf\""
+      }
+    ]
+  }
+}

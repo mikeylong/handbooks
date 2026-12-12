@@ -1,0 +1,73 @@
+{
+  "artifacts": {
+    "pdfTextPatch": "exact-pdf-text.patch",
+    "readerFacingContentPatch": "reader-facing-content.patch",
+    "sourcePatch": "exact-source.patch"
+  },
+  "candidate": {
+    "ignoredChangelogPages": [
+      105
+    ],
+    "ignoredNavigationPages": [
+      3,
+      103,
+      104
+    ],
+    "metadata": {
+      "author": "Michael Long",
+      "subject": "Content edition 1.0.1 \u00b7 2026-12-11 \u00b7 PDF appearance revision 1",
+      "title": "Software Security \u00b7 Daytime version"
+    },
+    "pages": 105,
+    "pdf": "candidate/software-security-v1.0.1-2026-12-11-daytime-r1.pdf",
+    "pdfSha256": "37e95a572c49c2c97b60b4f0e4681bcb78273897f1e5bf63b6f7f8ceba121fad"
+  },
+  "comparisons": {
+    "contentMetadataChanged": true,
+    "metadataChanged": true,
+    "navigationTextChanged": true,
+    "normalizedSubstantiveTextChanged": true,
+    "outlineIncludingChangelogChanged": true,
+    "rawPdfTextChanged": true,
+    "sourceChanged": true,
+    "substantiveLinksChanged": true,
+    "substantiveOutlineChanged": false
+  },
+  "decisionProjection": {
+    "excludedSurfaces": [
+      "changelog pages",
+      "contents and index pages",
+      "changelog outline entries",
+      "exact PDF appearance title suffixes"
+    ],
+    "reason": "Derivative edition navigation and prior changelog history cannot determine whether substantive reader-facing content changed."
+  },
+  "limitations": [
+    "Rendering-only differences require visual comparison.",
+    "Semantic change categories and rationales must be authored from accepted exact diffs.",
+    "Pass page maps to avoid relying on heading heuristics for surface roles."
+  ],
+  "previous": {
+    "ignoredChangelogPages": [],
+    "ignoredNavigationPages": [
+      3,
+      103,
+      104
+    ],
+    "metadata": {
+      "author": "Michael Long",
+      "subject": "Content edition 1.0.0 \u00b7 2026-12-10 \u00b7 PDF appearance revision 1",
+      "title": "Software Security \u00b7 Daytime version"
+    },
+    "pages": 104,
+    "pdf": "previous/software-security-v1.0.0-2026-12-10-daytime-r1.pdf",
+    "pdfSha256": "2fd7875edf5104741d1c0037280fce4bb824081d415220089469a513dbbed2cb"
+  },
+  "readerFacingContentChanged": true,
+  "schemaVersion": 2,
+  "sourceSha256": {
+    "candidate": "ff46f193ceb4c40d9698c5d777ddbab16bad4a39b484e8667039be19220fb605",
+    "previous": "18fe9b935caa14dd96b45cde89ee5876ab890ed5e82607ad9254cc138f6349b5"
+  },
+  "summary": "The candidate contains reader-facing changes that require semantic classification."
+}

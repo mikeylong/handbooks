@@ -1,0 +1,132 @@
+--- previous/software-security-v1.0.0-2026-12-10-daytime-r1.pdf
++++ candidate/software-security-v1.0.1-2026-12-11-daytime-r1.pdf
+@@ -4,7 +4,7 @@
+ A practical field guide to building and operating
+ secure software.
+ Michael Long
+-December 10, 2026 · Version 1.0.0
++December 11, 2026 · Version 1.0.1
+ --- PDF page 2 ---
+ ii
+ How do we know?
+@@ -12,66 +12,63 @@
+ a service can reopen. Before you sign off, ask two questions. Where did
+ this security requirement come from? What did this version of the
+ software actually do?
+-Follow the numbered references to the 55 entries in Notes and sources.
+-Chapter 3 uses NIST's digital identity guidance to explain what makes a
+-sign-in method resistant to phishing. [S14] Chapter 4 uses Amazon's
+-documentation to establish when its S3 storage service checks whether a
+-signed download link has expired. [S37]
+-Consider Mina, who handles billing for Cedar. OWASP recommends
+-checking permission on every request. [S2] Cedar promises that once
+-Mina loses access, she cannot start a new download through a link she
+-saved earlier. To test that promise, open a sample invoice as Mina,
+-remove her access, then request the file again through the same link. In
+-the release note, record the build identifier and how many invoice bytes
+-each request returned. A colleague can check whether this build kept the
+-promise.
+-Mina's invoices, the museum archive and the other practice scenarios
+-use illustrative records and results. The historical facts in the GitHub
+-and Cloudflare cases come from the companies' own incident reports.
+-Chapters 8 and 10 reconstruct a decision using the observations each
+-team reported having at the time. Make your call, then compare it with
+-the team's response and read its original account.
++The numbered notes link to the original sources. For example, Chapter 3
++uses NIST's digital identity guidelines to explain what makes a sign-in
++method resistant to phishing. [S14]
++A signed link to a file in Amazon S3 expires at noon. Will a download that
++started at 11:59 stop halfway through? S3 checks the time when it
++receives the request, so the download can finish. If the connection drops
++at 12:01, the same link can't restart it. [S37]
++The billing and museum exercises are fictional. The incident chapters
++draw on GitHub's and Cloudflare's own accounts. GitHub reported that
++its private RSA SSH host key had briefly appeared in a public repository.
++Its account leaves open whether anyone copied the exposed key. [S63]
++Cloudflare's timeline puts two minutes between the moment its
++engineers traced an outage to their web application firewall and the
++proposal to turn it off worldwide. [S64]
+ --- PDF page 3 ---
+ iii
+ Contents
+ How do we know?
+  ii
+-9. Dependencies and supply chains
+- 56
+-1. Thinking like a security engineer
+- 1
+ 10. Secure development and
+ deployment
+  64
+-2. Threat modeling and trust boundaries
+- 6
++1. Thinking like a security engineer
++ 1
+ 11. AI applications and autonomous
+ agents
+  71
++2. Threat modeling and trust boundaries
++ 6
++12. Monitoring and incident response
++ 77
+ 3. Authentication and identity
+  13
+-12. Monitoring and incident response
+- 77
++13. Security reviews and testing
++ 82
+ 4. Authorization and permissions
+  21
+-13. Security reviews and testing
+- 82
++Review worksheets
++ 88
+ 5. Input validation and injection
+  29
+-Review worksheets
+- 88
++Release review at Frame House
++ 90
+ 6. Securing APIs and web applications
+  35
+-Release review at Frame House
+- 90
++Notes and sources
++ 97
+ 7. Data protection and cryptography
+  43
+-Notes and sources
+- 97
++Index of terms
++ 100
+ 8. Secrets and service identities
+  50
+-Index of terms
+- 100
++Changelog
++ 102
++9. Dependencies and supply chains
++ 56
+ --- PDF page 4 ---
+ 1
+ CHAPTER 01
+@@ -2859,3 +2856,19 @@
+ Workflow permissions · 65
+ Workload identity · 51
+ Workspace isolation · 22
++--- PDF page 105 ---
++SOFTWARE SECURITY
++CHANGELOG
++102
++Changelog
++Changes since Software Security v1.0.0 (December 10, 2026).
++Correction or clarification
++The introduction uses an expiring S3 download to show when the service
++checks a signed link. It now cites the GitHub and Cloudflare incident
++reports where it introduces each case.
++Readers can check the examples against their sources and design the
++permission test themselves in Chapter 1.
++NIST · SP 800-63B-4, Authenticators
++Amazon Web Services · Download and upload objects with presigned URLs
++GitHub · We updated our RSA SSH host key
++Cloudflare · Details of the Cloudflare outage on July 2, 2019

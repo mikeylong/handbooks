@@ -1,0 +1,51 @@
+--- previous/software-security-v1.0.0-2026-12-10-daytime-r1.pdf
++++ candidate/software-security-v1.0.1-2026-12-11-daytime-r1.pdf
+@@ -4,7 +4,7 @@
+ A practical field guide to building and operating
+ secure software.
+ Michael Long
+-December 10, 2026 · Version 1.0.0
++December 11, 2026 · Version 1.0.1
+ --- PDF page 2 ---
+ ii
+ How do we know?
+@@ -12,25 +12,20 @@
+ a service can reopen. Before you sign off, ask two questions. Where did
+ this security requirement come from? What did this version of the
+ software actually do?
+-Follow the numbered references to the 55 entries in Notes and sources.
+-Chapter 3 uses NIST's digital identity guidance to explain what makes a
+-sign-in method resistant to phishing. [S14] Chapter 4 uses Amazon's
+-documentation to establish when its S3 storage service checks whether a
+-signed download link has expired. [S37]
+-Consider Mina, who handles billing for Cedar. OWASP recommends
+-checking permission on every request. [S2] Cedar promises that once
+-Mina loses access, she cannot start a new download through a link she
+-saved earlier. To test that promise, open a sample invoice as Mina,
+-remove her access, then request the file again through the same link. In
+-the release note, record the build identifier and how many invoice bytes
+-each request returned. A colleague can check whether this build kept the
+-promise.
+-Mina's invoices, the museum archive and the other practice scenarios
+-use illustrative records and results. The historical facts in the GitHub
+-and Cloudflare cases come from the companies' own incident reports.
+-Chapters 8 and 10 reconstruct a decision using the observations each
+-team reported having at the time. Make your call, then compare it with
+-the team's response and read its original account.
++The numbered notes link to the original sources. For example, Chapter 3
++uses NIST's digital identity guidelines to explain what makes a sign-in
++method resistant to phishing. [S14]
++A signed link to a file in Amazon S3 expires at noon. Will a download that
++started at 11:59 stop halfway through? S3 checks the time when it
++receives the request, so the download can finish. If the connection drops
++at 12:01, the same link can't restart it. [S37]
++The billing and museum exercises are fictional. The incident chapters
++draw on GitHub's and Cloudflare's own accounts. GitHub reported that
++its private RSA SSH host key had briefly appeared in a public repository.
++Its account leaves open whether anyone copied the exposed key. [S63]
++Cloudflare's timeline puts two minutes between the moment its
++engineers traced an outage to their web application firewall and the
++proposal to turn it off worldwide. [S64]
+ --- PDF page 4 ---
+ 1
+ CHAPTER 01
