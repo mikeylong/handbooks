@@ -1,0 +1,37 @@
+{
+  "id": "deposit",
+  "title": "One deposit opens three different decisions",
+  "layout": "branch-actions",
+  "nodes": [
+    {
+      "id": "receipt",
+      "label": "Intake receipt",
+      "detail": "The contributor sees the deposit ID and processing state."
+    },
+    {
+      "id": "preview",
+      "label": "Thumbnail delivery",
+      "detail": "Membership controls who can see image bytes."
+    },
+    {
+      "id": "dispatch",
+      "label": "Caption dispatch",
+      "detail": "Rights must permit sending an image outside the archive."
+    }
+  ],
+  "edges": [
+    {
+      "from": "wait",
+      "to": "receipt"
+    },
+    {
+      "from": "wait",
+      "to": "preview"
+    },
+    {
+      "from": "wait",
+      "to": "dispatch"
+    }
+  ],
+  "textEquivalent": "A deposit may produce an intake receipt, a thumbnail for conservators, or an outbound request for a caption. Permission to issue a receipt establishes neither permission to deliver a thumbnail nor permission to transmit an image to the model."
+}

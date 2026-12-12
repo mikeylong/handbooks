@@ -1,0 +1,58 @@
+--- software-security-v1.0.0.md
++++ software-security-v1.0.1.md
+@@ -1,12 +1,11 @@
+ ---
+ title: "Software Security"
+-version: "1.0.0"
+-date: "2026-12-10"
++version: "1.0.1"
++date: "2026-12-11"
+ format: "machine-readable-markdown-v1"
+-publication_status: "published"
++publication_status: "candidate"
+ canonical_url: "https://handbooks.surfaces.systems/software-security/"
+-source_reader_sha256: "5f22726dbf88316c70f74aeaa3d53a077fce99428109a93288b233a64fdb5981"
+-approved_reader_sha256: "f04f843b9efeedc2fee3251d338f991223d3268e35dfb7d3fd79751063a024e5"
++source_reader_sha256: "c1d09e6c1672899c16e59330f8e5bfe7951191e4b64cc9cd48d30ac71db4dccf"
+ ---
+ 
+ # Software Security
+@@ -15,11 +14,11 @@
+ 
+ This handbook is for engineers who decide whether a feature can ship or a service can reopen. Before you sign off, ask two questions. Where did this security requirement come from? What did this version of the software actually do?
+ 
+-Follow the numbered references to the 55 entries in Notes and sources. Chapter 3 uses NIST's digital identity guidance to explain what makes a sign-in method resistant to phishing. [\[S14\]](#s14-nist--sp-800-63b-4-authenticators) Chapter 4 uses Amazon's documentation to establish when its S3 storage service checks whether a signed download link has expired. [\[S37\]](#s37-amazon-web-services--download-and-upload-objects-with-presigned-urls)
+-
+-Consider Mina, who handles billing for Cedar. OWASP recommends checking permission on every request. [\[S2\]](#s2-owasp--authorization) Cedar promises that once Mina loses access, she cannot start a new download through a link she saved earlier. To test that promise, open a sample invoice as Mina, remove her access, then request the file again through the same link. In the release note, record the build identifier and how many invoice bytes each request returned. A colleague can check whether this build kept the promise.
+-
+-Mina's invoices, the museum archive and the other practice scenarios use illustrative records and results. The historical facts in the GitHub and Cloudflare cases come from the companies' own incident reports. Chapters 8 and 10 reconstruct a decision using the observations each team reported having at the time. Make your call, then compare it with the team's response and read its original account.
++The numbered notes link to the original sources. For example, Chapter 3 uses NIST's digital identity guidelines to explain what makes a sign-in method resistant to phishing. [\[S14\]](#s14-nist--sp-800-63b-4-authenticators)
++
++A signed link to a file in Amazon S3 expires at noon. Will a download that started at 11:59 stop halfway through? S3 checks the time when it receives the request, so the download can finish. If the connection drops at 12:01, the same link can't restart it. [\[S37\]](#s37-amazon-web-services--download-and-upload-objects-with-presigned-urls)
++
++The billing and museum exercises are fictional. The incident chapters draw on GitHub's and Cloudflare's own accounts. GitHub reported that its private RSA SSH host key had briefly appeared in a public repository. Its account leaves open whether anyone copied the exposed key. [\[S63\]](#s63-github--we-updated-our-rsa-ssh-host-key) Cloudflare's timeline puts two minutes between the moment its engineers traced an outage to their web application firewall and the proposal to turn it off worldwide. [\[S64\]](#s64-cloudflare--details-of-the-cloudflare-outage-on-july-2-2019)
+ 
+ CHAPTER 01
+ 
+@@ -1588,3 +1587,21 @@
+ - **Workflow permissions:** [65](#keep-release-credentials-out-of-tests)
+ - **Workload identity:** [51](#split-the-worker-from-the-download-service)
+ - **Workspace isolation:** [22](#check-the-specific-file-being-requested)
++
++## Changelog
++
++Changes since Software Security v1.0.0 (December 10, 2026).
++
++#### Correction or clarification
++
++The introduction uses an expiring S3 download to show when the service checks a signed link. It now cites the GitHub and Cloudflare incident reports where it introduces each case.
++
++Readers can check the examples against their sources and design the permission test themselves in Chapter 1.
++
++[NIST · SP 800-63B-4, Authenticators](https://pages.nist.gov/800-63-4/sp800-63b/authenticators/)
++
++[Amazon Web Services · Download and upload objects with presigned URLs](https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html)
++
++[GitHub · We updated our RSA SSH host key](https://github.blog/news-insights/company-news/we-updated-our-rsa-ssh-host-key/)
++
++[Cloudflare · Details of the Cloudflare outage on July 2, 2019](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/)

@@ -126,7 +126,8 @@ def build_story(*, reader=False):
 
     story.extend([SetNextRunningHead("Notes and sources"), PageBreak(), P("Notes and sources", H1),
                   P("The source markers identify standards, technical guidance and incident reports. The two incident accounts link to the organizations that published them. The review exercises and release decisions are the author’s synthesis.", SMALL)])
-    for source in load("evidence/sources.json")["sources"]:
+    sources = load("evidence/sources.json")["sources"]
+    for source in sources:
         label = source["publisher"] + " · " + source["title"]
         if reader:
             note = P(f'<b>[{source["id"]}]</b> <link href="{escape(source["url"])}">{escape(label)}</link>', BODY_TIGHT)
@@ -136,6 +137,14 @@ def build_story(*, reader=False):
         story.append(Spacer(1, 1.0 * mm))
     story.extend([SetNextRunningHead("Index of terms"), PageBreak(), P("Index of terms", H1),
                   P("Page numbers link to the section that explains each term.", SMALL), TermIndex(BOOK)])
+    changes = load("source/changelog.json")
+    story.extend([SetNextRunningHead("Changelog"), PageBreak(), P("Changelog", H1),
+                  prose(f"Changes since {changes['previousEdition']} ({changes['previousDate']}).")])
+    reference_titles = {source["url"]: source["publisher"] + " · " + source["title"] for source in sources}
+    for entry in changes["entries"]:
+        story.extend([heading(entry["category"], 3), prose(entry["text"]), prose(entry["rationale"])])
+        for url in entry["sources"]:
+            story.append(P(f'<link href="{escape(url)}">{escape(reference_titles[url])}</link>', BODY_TIGHT))
     return story
 
 

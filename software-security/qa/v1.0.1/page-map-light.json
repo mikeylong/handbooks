@@ -1,0 +1,2971 @@
+{
+  "schemaVersion": 1,
+  "artifactProfile": "candidate",
+  "book": "software-security",
+  "edition": {
+    "id": "software-security",
+    "title": "Software Security",
+    "version": "1.0.1",
+    "date": "2026-12-11"
+  },
+  "sha256": "37e95a572c49c2c97b60b4f0e4681bcb78273897f1e5bf63b6f7f8ceba121fad",
+  "pdfSha256": "37e95a572c49c2c97b60b4f0e4681bcb78273897f1e5bf63b6f7f8ceba121fad",
+  "bytes": 18722813,
+  "pageNumbering": "pdfPage and page are one-based; folio is the measured PDF page label",
+  "measurement": {
+    "runtime": "pypdf; shared validate-pdf.py raster_image_paints and required_raster_illustration_report",
+    "identity": {
+      "title": "Software Security \u00b7 Daytime version",
+      "coverVersion": "1.0.1",
+      "coverDatePrecision": "day",
+      "subject": "Content edition 1.0.1 \u00b7 2026-12-11 \u00b7 PDF appearance revision 1"
+    },
+    "chapterCount": 13,
+    "requiredRasterIllustrationPages": 13,
+    "rasterImagePaints": 13,
+    "limitations": "Measured structural/edition/illustration evidence only; not candidate validation or visual approval."
+  },
+  "pages": [
+    {
+      "pdfPage": 1,
+      "page": 1,
+      "folio": "i",
+      "role": "cover",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 132,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 2,
+      "page": 2,
+      "folio": "ii",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1148,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "How do we know?",
+          "pdfPage": 2,
+          "depth": 0
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "page": 3,
+      "folio": "iii",
+      "role": "contents",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 663,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 4,
+      "page": 4,
+      "folio": "1",
+      "role": "chapter-opener",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 139,
+      "rasterImagePaints": [
+        {
+          "page": 4,
+          "name": "/FormXob.8db6be5678dd894da250824bf91dfdd9",
+          "object": "88 0",
+          "width": 1536,
+          "height": 1024,
+          "xPpi": 375.14,
+          "yPpi": 375.14,
+          "hasSMask": false,
+          "hasMask": false,
+          "isImageMask": false,
+          "opaque": true
+        }
+      ],
+      "outlineDestinations": [
+        {
+          "title": "1. Thinking like a security engineer",
+          "pdfPage": 4,
+          "depth": 0
+        }
+      ],
+      "chapter": 1,
+      "section": "1. Thinking like a security engineer",
+      "requiredRasterIllustration": {
+        "paintCount": 1,
+        "minimumEffectivePpi": 240,
+        "requireOpaque": true
+      }
+    },
+    {
+      "pdfPage": 5,
+      "page": 5,
+      "folio": "2",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1433,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Write down what must stay true",
+          "pdfPage": 5,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "page": 6,
+      "folio": "3",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1550,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Decide which failure to fix first",
+          "pdfPage": 6,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "page": 7,
+      "folio": "4",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1186,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Give an exception an end date",
+          "pdfPage": 7,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "page": 8,
+      "folio": "5",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 989,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 9,
+      "page": 9,
+      "folio": "6",
+      "role": "chapter-opener",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 165,
+      "rasterImagePaints": [
+        {
+          "page": 9,
+          "name": "/FormXob.974cc9d0af4d9dc591027c9d4b3e8103",
+          "object": "99 0",
+          "width": 1536,
+          "height": 1024,
+          "xPpi": 375.14,
+          "yPpi": 375.14,
+          "hasSMask": false,
+          "hasMask": false,
+          "isImageMask": false,
+          "opaque": true
+        }
+      ],
+      "outlineDestinations": [
+        {
+          "title": "2. Threat modeling and trust boundaries",
+          "pdfPage": 9,
+          "depth": 0
+        }
+      ],
+      "chapter": 2,
+      "section": "2. Threat modeling and trust boundaries",
+      "requiredRasterIllustration": {
+        "paintCount": 1,
+        "minimumEffectivePpi": 240,
+        "requireOpaque": true
+      }
+    },
+    {
+      "pdfPage": 10,
+      "page": 10,
+      "folio": "7",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1335,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Follow a request across boundaries",
+          "pdfPage": 10,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 11,
+      "page": 11,
+      "folio": "8",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1123,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Trace what an AI assistant can influence",
+          "pdfPage": 11,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 12,
+      "page": 12,
+      "folio": "9",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1971,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 13,
+      "page": 13,
+      "folio": "10",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1970,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Review a change to a trusted integration",
+          "pdfPage": 13,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 14,
+      "page": 14,
+      "folio": "11",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1202,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Decide what may leave the application",
+          "pdfPage": 14,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 15,
+      "page": 15,
+      "folio": "12",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1418,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 16,
+      "page": 16,
+      "folio": "13",
+      "role": "chapter-opener",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 151,
+      "rasterImagePaints": [
+        {
+          "page": 16,
+          "name": "/FormXob.47860a50daa60d38b72ecaf993f66635",
+          "object": "109 0",
+          "width": 1536,
+          "height": 1024,
+          "xPpi": 375.14,
+          "yPpi": 375.14,
+          "hasSMask": false,
+          "hasMask": false,
+          "isImageMask": false,
+          "opaque": true
+        }
+      ],
+      "outlineDestinations": [
+        {
+          "title": "3. Authentication and identity",
+          "pdfPage": 16,
+          "depth": 0
+        }
+      ],
+      "chapter": 3,
+      "section": "3. Authentication and identity",
+      "requiredRasterIllustration": {
+        "paintCount": 1,
+        "minimumEffectivePpi": 240,
+        "requireOpaque": true
+      }
+    },
+    {
+      "pdfPage": 17,
+      "page": 17,
+      "folio": "14",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1553,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Protect the session after sign-in",
+          "pdfPage": 17,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 18,
+      "page": 18,
+      "folio": "15",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1411,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Recover an account without leaving a way back",
+          "pdfPage": 18,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 19,
+      "page": 19,
+      "folio": "16",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1188,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 20,
+      "page": 20,
+      "folio": "17",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1760,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Keep a person's account through a sign-in change",
+          "pdfPage": 20,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 21,
+      "page": 21,
+      "folio": "18",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1456,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Upgrade stored passwords while people can still sign in",
+          "pdfPage": 21,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 22,
+      "page": 22,
+      "folio": "19",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1545,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 23,
+      "page": 23,
+      "folio": "20",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 831,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 24,
+      "page": 24,
+      "folio": "21",
+      "role": "chapter-opener",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 154,
+      "rasterImagePaints": [
+        {
+          "page": 24,
+          "name": "/FormXob.07c72458ca07546fb5442cc4d3c564c8",
+          "object": "119 0",
+          "width": 1536,
+          "height": 1024,
+          "xPpi": 375.14,
+          "yPpi": 375.14,
+          "hasSMask": false,
+          "hasMask": false,
+          "isImageMask": false,
+          "opaque": true
+        }
+      ],
+      "outlineDestinations": [
+        {
+          "title": "4. Authorization and permissions",
+          "pdfPage": 24,
+          "depth": 0
+        }
+      ],
+      "chapter": 4,
+      "section": "4. Authorization and permissions",
+      "requiredRasterIllustration": {
+        "paintCount": 1,
+        "minimumEffectivePpi": 240,
+        "requireOpaque": true
+      }
+    },
+    {
+      "pdfPage": 25,
+      "page": 25,
+      "folio": "22",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1335,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Check the specific file being requested",
+          "pdfPage": 25,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 26,
+      "page": 26,
+      "folio": "23",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 674,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 27,
+      "page": 27,
+      "folio": "24",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1494,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Recheck access when a queued job runs",
+          "pdfPage": 27,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 28,
+      "page": 28,
+      "folio": "25",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 829,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 29,
+      "page": 29,
+      "folio": "26",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1120,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 30,
+      "page": 30,
+      "folio": "27",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1848,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Choose who serves a private file",
+          "pdfPage": 30,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 31,
+      "page": 31,
+      "folio": "28",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1318,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Model the relationship that grants access",
+          "pdfPage": 31,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 32,
+      "page": 32,
+      "folio": "29",
+      "role": "chapter-opener",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 150,
+      "rasterImagePaints": [
+        {
+          "page": 32,
+          "name": "/FormXob.802fe9a26b31f3aa79e780ef3a7fc5dd",
+          "object": "128 0",
+          "width": 1536,
+          "height": 1024,
+          "xPpi": 375.14,
+          "yPpi": 375.14,
+          "hasSMask": false,
+          "hasMask": false,
+          "isImageMask": false,
+          "opaque": true
+        }
+      ],
+      "outlineDestinations": [
+        {
+          "title": "5. Input validation and injection",
+          "pdfPage": 32,
+          "depth": 0
+        }
+      ],
+      "chapter": 5,
+      "section": "5. Input validation and injection",
+      "requiredRasterIllustration": {
+        "paintCount": 1,
+        "minimumEffectivePpi": 240,
+        "requireOpaque": true
+      }
+    },
+    {
+      "pdfPage": 33,
+      "page": 33,
+      "folio": "30",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1308,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Keep data out of query structure",
+          "pdfPage": 33,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 34,
+      "page": 34,
+      "folio": "31",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1466,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Check where a value will be read",
+          "pdfPage": 34,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 35,
+      "page": 35,
+      "folio": "32",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1646,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Put an upload through a narrow processing path",
+          "pdfPage": 35,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 36,
+      "page": 36,
+      "folio": "33",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1758,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 37,
+      "page": 37,
+      "folio": "34",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1534,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Validate the meaning of a model's proposed filter",
+          "pdfPage": 37,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 38,
+      "page": 38,
+      "folio": "35",
+      "role": "chapter-opener",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 166,
+      "rasterImagePaints": [
+        {
+          "page": 38,
+          "name": "/FormXob.f30b18ec77e9232f2718f7b0e022e1bb",
+          "object": "137 0",
+          "width": 1536,
+          "height": 1024,
+          "xPpi": 375.14,
+          "yPpi": 375.14,
+          "hasSMask": false,
+          "hasMask": false,
+          "isImageMask": false,
+          "opaque": true
+        }
+      ],
+      "outlineDestinations": [
+        {
+          "title": "6. Securing APIs and web applications",
+          "pdfPage": 38,
+          "depth": 0
+        }
+      ],
+      "chapter": 6,
+      "section": "6. Securing APIs and web applications",
+      "requiredRasterIllustration": {
+        "paintCount": 1,
+        "minimumEffectivePpi": 240,
+        "requireOpaque": true
+      }
+    },
+    {
+      "pdfPage": 39,
+      "page": 39,
+      "folio": "36",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1568,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Protect the action behind the button",
+          "pdfPage": 39,
+          "depth": 1
+        },
+        {
+          "title": "Limit the work each request creates",
+          "pdfPage": 39,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 40,
+      "page": 40,
+      "folio": "37",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1446,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 41,
+      "page": 41,
+      "folio": "38",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 804,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 42,
+      "page": 42,
+      "folio": "39",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1172,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 43,
+      "page": 43,
+      "folio": "40",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1355,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Accept a payment notification only once",
+          "pdfPage": 43,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 44,
+      "page": 44,
+      "folio": "41",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1649,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Budget a model request before dispatch",
+          "pdfPage": 44,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 45,
+      "page": 45,
+      "folio": "42",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1356,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 46,
+      "page": 46,
+      "folio": "43",
+      "role": "chapter-opener",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 168,
+      "rasterImagePaints": [
+        {
+          "page": 46,
+          "name": "/FormXob.82ac37e3515da5cee9b9b993b2c5cc71",
+          "object": "144 0",
+          "width": 1536,
+          "height": 1024,
+          "xPpi": 375.14,
+          "yPpi": 375.14,
+          "hasSMask": false,
+          "hasMask": false,
+          "isImageMask": false,
+          "opaque": true
+        }
+      ],
+      "outlineDestinations": [
+        {
+          "title": "7. Data protection and cryptography",
+          "pdfPage": 46,
+          "depth": 0
+        }
+      ],
+      "chapter": 7,
+      "section": "7. Data protection and cryptography",
+      "requiredRasterIllustration": {
+        "paintCount": 1,
+        "minimumEffectivePpi": 240,
+        "requireOpaque": true
+      }
+    },
+    {
+      "pdfPage": 47,
+      "page": 47,
+      "folio": "44",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1375,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Find the copies a download leaves behind",
+          "pdfPage": 47,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 48,
+      "page": 48,
+      "folio": "45",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1436,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Rotate keys without losing the archive",
+          "pdfPage": 48,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 49,
+      "page": 49,
+      "folio": "46",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1301,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Prove a backup can serve a customer",
+          "pdfPage": 49,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 50,
+      "page": 50,
+      "folio": "47",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1376,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 51,
+      "page": 51,
+      "folio": "48",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1004,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Keep a deletion from reversing after restore",
+          "pdfPage": 51,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 52,
+      "page": 52,
+      "folio": "49",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1183,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 53,
+      "page": 53,
+      "folio": "50",
+      "role": "chapter-opener",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 162,
+      "rasterImagePaints": [
+        {
+          "page": 53,
+          "name": "/FormXob.30d95a86554d57f6da9fcac831180e81",
+          "object": "399 0",
+          "width": 1536,
+          "height": 1024,
+          "xPpi": 375.14,
+          "yPpi": 375.14,
+          "hasSMask": false,
+          "hasMask": false,
+          "isImageMask": false,
+          "opaque": true
+        }
+      ],
+      "outlineDestinations": [
+        {
+          "title": "8. Secrets and service identities",
+          "pdfPage": 53,
+          "depth": 0
+        }
+      ],
+      "chapter": 8,
+      "section": "8. Secrets and service identities",
+      "requiredRasterIllustration": {
+        "paintCount": 1,
+        "minimumEffectivePpi": 240,
+        "requireOpaque": true
+      }
+    },
+    {
+      "pdfPage": 54,
+      "page": 54,
+      "folio": "51",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1559,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Split the worker from the download service",
+          "pdfPage": 54,
+          "depth": 1
+        },
+        {
+          "title": "Retire a credential that escaped",
+          "pdfPage": 54,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 55,
+      "page": 55,
+      "folio": "52",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1754,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Trade a stored deployment key for a short session",
+          "pdfPage": 55,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 56,
+      "page": 56,
+      "folio": "53",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1317,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 57,
+      "page": 57,
+      "folio": "54",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1423,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Case study \u00b7 A GitHub key appears in public",
+          "pdfPage": 57,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 58,
+      "page": 58,
+      "folio": "55",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1566,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 59,
+      "page": 59,
+      "folio": "56",
+      "role": "chapter-opener",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 152,
+      "rasterImagePaints": [
+        {
+          "page": 59,
+          "name": "/FormXob.e2fea36a6b05ae5649f6c8589dc3589f",
+          "object": "412 0",
+          "width": 1536,
+          "height": 1024,
+          "xPpi": 375.14,
+          "yPpi": 375.14,
+          "hasSMask": false,
+          "hasMask": false,
+          "isImageMask": false,
+          "opaque": true
+        }
+      ],
+      "outlineDestinations": [
+        {
+          "title": "9. Dependencies and supply chains",
+          "pdfPage": 59,
+          "depth": 0
+        }
+      ],
+      "chapter": 9,
+      "section": "9. Dependencies and supply chains",
+      "requiredRasterIllustration": {
+        "paintCount": 1,
+        "minimumEffectivePpi": 240,
+        "requireOpaque": true
+      }
+    },
+    {
+      "pdfPage": 60,
+      "page": 60,
+      "folio": "57",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1338,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Trace a dependency into production",
+          "pdfPage": 60,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 61,
+      "page": 61,
+      "folio": "58",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1329,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Verify what the builder produced",
+          "pdfPage": 61,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 62,
+      "page": 62,
+      "folio": "59",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1565,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Triage an advisory with incomplete inventory",
+          "pdfPage": 62,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 63,
+      "page": 63,
+      "folio": "60",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1380,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 64,
+      "page": 64,
+      "folio": "61",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1120,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 65,
+      "page": 65,
+      "folio": "62",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1196,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Evaluate a library suggested by a coding assistant",
+          "pdfPage": 65,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 66,
+      "page": 66,
+      "folio": "63",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1228,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 67,
+      "page": 67,
+      "folio": "64",
+      "role": "chapter-opener",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 174,
+      "rasterImagePaints": [
+        {
+          "page": 67,
+          "name": "/FormXob.ada8dfdd7bbea187acda33f59500f5f2",
+          "object": "82 0",
+          "width": 1536,
+          "height": 1024,
+          "xPpi": 375.14,
+          "yPpi": 375.14,
+          "hasSMask": false,
+          "hasMask": false,
+          "isImageMask": false,
+          "opaque": true
+        }
+      ],
+      "outlineDestinations": [
+        {
+          "title": "10. Secure development and deployment",
+          "pdfPage": 67,
+          "depth": 0
+        }
+      ],
+      "chapter": 10,
+      "section": "10. Secure development and deployment",
+      "requiredRasterIllustration": {
+        "paintCount": 1,
+        "minimumEffectivePpi": 240,
+        "requireOpaque": true
+      }
+    },
+    {
+      "pdfPage": 68,
+      "page": 68,
+      "folio": "65",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1654,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Keep release credentials out of tests",
+          "pdfPage": 68,
+          "depth": 1
+        },
+        {
+          "title": "Review a coding agent's changes",
+          "pdfPage": 68,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 69,
+      "page": 69,
+      "folio": "66",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1755,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 70,
+      "page": 70,
+      "folio": "67",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1620,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Design a rollout that can be stopped",
+          "pdfPage": 70,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 71,
+      "page": 71,
+      "folio": "68",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 862,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 72,
+      "page": 72,
+      "folio": "69",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1405,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Case study \u00b7 An outage at Cloudflare",
+          "pdfPage": 72,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 73,
+      "page": 73,
+      "folio": "70",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1558,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 74,
+      "page": 74,
+      "folio": "71",
+      "role": "chapter-opener",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 163,
+      "rasterImagePaints": [
+        {
+          "page": 74,
+          "name": "/FormXob.9689ab2a23299ac56aed0d87586748a2",
+          "object": "93 0",
+          "width": 1536,
+          "height": 1024,
+          "xPpi": 375.14,
+          "yPpi": 375.14,
+          "hasSMask": false,
+          "hasMask": false,
+          "isImageMask": false,
+          "opaque": true
+        }
+      ],
+      "outlineDestinations": [
+        {
+          "title": "11. AI applications and autonomous agents",
+          "pdfPage": 74,
+          "depth": 0
+        }
+      ],
+      "chapter": 11,
+      "section": "11. AI applications and autonomous agents",
+      "requiredRasterIllustration": {
+        "paintCount": 1,
+        "minimumEffectivePpi": 240,
+        "requireOpaque": true
+      }
+    },
+    {
+      "pdfPage": 75,
+      "page": 75,
+      "folio": "72",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1671,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Decide what the model can see",
+          "pdfPage": 75,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 76,
+      "page": 76,
+      "folio": "73",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1431,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Approve the exact export",
+          "pdfPage": 76,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 77,
+      "page": 77,
+      "folio": "74",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1575,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Recover a missing result",
+          "pdfPage": 77,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 78,
+      "page": 78,
+      "folio": "75",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1629,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 79,
+      "page": 79,
+      "folio": "76",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1209,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Decide what a conversation can retain",
+          "pdfPage": 79,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 80,
+      "page": 80,
+      "folio": "77",
+      "role": "chapter-opener",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 165,
+      "rasterImagePaints": [
+        {
+          "page": 80,
+          "name": "/FormXob.57cb945926944697eb06cf03f5d48156",
+          "object": "104 0",
+          "width": 1536,
+          "height": 1024,
+          "xPpi": 375.14,
+          "yPpi": 375.14,
+          "hasSMask": false,
+          "hasMask": false,
+          "isImageMask": false,
+          "opaque": true
+        }
+      ],
+      "outlineDestinations": [
+        {
+          "title": "12. Monitoring and incident response",
+          "pdfPage": 80,
+          "depth": 0
+        }
+      ],
+      "chapter": 12,
+      "section": "12. Monitoring and incident response",
+      "requiredRasterIllustration": {
+        "paintCount": 1,
+        "minimumEffectivePpi": 240,
+        "requireOpaque": true
+      }
+    },
+    {
+      "pdfPage": 81,
+      "page": 81,
+      "folio": "78",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1294,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Trace an export across services",
+          "pdfPage": 81,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 82,
+      "page": 82,
+      "folio": "79",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1351,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Contain a suspected disclosure",
+          "pdfPage": 82,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 83,
+      "page": 83,
+      "folio": "80",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1192,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 84,
+      "page": 84,
+      "folio": "81",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1565,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Bound the exposure and reopen in stages",
+          "pdfPage": 84,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 85,
+      "page": 85,
+      "folio": "82",
+      "role": "chapter-opener",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 145,
+      "rasterImagePaints": [
+        {
+          "page": 85,
+          "name": "/FormXob.2abf592c65f251e3c7c1698e3e0557a2",
+          "object": "114 0",
+          "width": 1536,
+          "height": 1024,
+          "xPpi": 375.14,
+          "yPpi": 375.14,
+          "hasSMask": false,
+          "hasMask": false,
+          "isImageMask": false,
+          "opaque": true
+        }
+      ],
+      "outlineDestinations": [
+        {
+          "title": "13. Security reviews and testing",
+          "pdfPage": 85,
+          "depth": 0
+        }
+      ],
+      "chapter": 13,
+      "section": "13. Security reviews and testing",
+      "requiredRasterIllustration": {
+        "paintCount": 1,
+        "minimumEffectivePpi": 240,
+        "requireOpaque": true
+      }
+    },
+    {
+      "pdfPage": 86,
+      "page": 86,
+      "folio": "83",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1470,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Review who can do what",
+          "pdfPage": 86,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 87,
+      "page": 87,
+      "folio": "84",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1710,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Test a permission change in flight",
+          "pdfPage": 87,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 88,
+      "page": 88,
+      "folio": "85",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1776,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Score the actions an agent takes",
+          "pdfPage": 88,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 89,
+      "page": 89,
+      "folio": "86",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1693,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Review delivery to a second recipient",
+          "pdfPage": 89,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 90,
+      "page": 90,
+      "folio": "87",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1002,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 91,
+      "page": 91,
+      "folio": "88",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 956,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Review worksheets",
+          "pdfPage": 91,
+          "depth": 0
+        },
+        {
+          "title": "A. Trace a change in authority",
+          "pdfPage": 91,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 92,
+      "page": 92,
+      "folio": "89",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1216,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "B. Make a release decision",
+          "pdfPage": 92,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 93,
+      "page": 93,
+      "folio": "90",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 972,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Release review at Frame House",
+          "pdfPage": 93,
+          "depth": 0
+        },
+        {
+          "title": "The launch request",
+          "pdfPage": 93,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 94,
+      "page": 94,
+      "folio": "91",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1813,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "The evidence packet",
+          "pdfPage": 94,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 95,
+      "page": 95,
+      "folio": "92",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 970,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Write the decision",
+          "pdfPage": 95,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 96,
+      "page": 96,
+      "folio": "93",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1729,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Friday's release decision",
+          "pdfPage": 96,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 97,
+      "page": 97,
+      "folio": "94",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1759,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "The Monday handoff",
+          "pdfPage": 97,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 98,
+      "page": 98,
+      "folio": "95",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 810,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Monday morning, three receipts",
+          "pdfPage": 98,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 99,
+      "page": 99,
+      "folio": "96",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1504,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Mark up your decision",
+          "pdfPage": 99,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 100,
+      "page": 100,
+      "folio": "97",
+      "role": "references",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 900,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Notes and sources",
+          "pdfPage": 100,
+          "depth": 0
+        }
+      ]
+    },
+    {
+      "pdfPage": 101,
+      "page": 101,
+      "folio": "98",
+      "role": "references",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1019,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 102,
+      "page": 102,
+      "folio": "99",
+      "role": "references",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1031,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 103,
+      "page": 103,
+      "folio": "100",
+      "role": "index",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1212,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Index of terms",
+          "pdfPage": 103,
+          "depth": 0
+        }
+      ]
+    },
+    {
+      "pdfPage": 104,
+      "page": 104,
+      "folio": "101",
+      "role": "index",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1145,
+      "rasterImagePaints": [],
+      "outlineDestinations": []
+    },
+    {
+      "pdfPage": 105,
+      "page": 105,
+      "folio": "102",
+      "role": "changelog",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 628,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Changelog",
+          "pdfPage": 105,
+          "depth": 0
+        }
+      ]
+    }
+  ]
+}

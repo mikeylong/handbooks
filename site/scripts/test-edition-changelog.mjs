@@ -19,6 +19,20 @@ try {
   assert.ok(html.includes('>Primary source: Reference</a>'));
   assert.ok(html.includes('>Law &amp; guidance</a>'));
   assert.match(html,/target="_blank" rel="noopener noreferrer"/);
+  assert.ok(html.includes('<p>Compared with Version 1.0.0.</p>'));
+
+  const previous = '1.0.0';
+  const baselineEdition = {...edition, baseline:{version:previous}};
+  const linkedBytes = JSON.stringify({...log, previousVersion:previous});
+  await writeFile(join(root,'linked-changes.json'),linkedBytes);
+  const linkedRecord = {...record,path:'linked-changes.json',sha256:digest(linkedBytes),previousEdition:previous};
+  const previousRoute = '/future-handbook/editions/v1.0.0/';
+  const retainedRoutes = [{url:previousRoute+'index.html'}];
+  const linked = await editionChangelog(root,baselineEdition,linkedRecord,retainedRoutes);
+  assert.ok(linked.includes(`<a href="${previousRoute}">published edition v1.0.0</a>`));
+  await assert.rejects(()=>editionChangelog(root,baselineEdition,linkedRecord,[]),/missing from the retained routes/);
+  await assert.rejects(()=>editionChangelog(root,edition,linkedRecord,retainedRoutes),/differs from the approved baseline/);
+  await assert.rejects(()=>editionChangelog(root,baselineEdition,{...record,previousEdition:previous},retainedRoutes),/differs from the approved baseline/);
   await assert.rejects(()=>editionChangelog(root,edition,null),/Missing changelog/);
   await assert.rejects(()=>editionChangelog(root,edition,{...record,version:'3.0.0'}),/Missing changelog/);
   await writeFile(join(root,'changes.json'),bytes+' ');

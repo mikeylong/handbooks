@@ -1,0 +1,90 @@
+{
+  "id": "grant-age",
+  "title": "Two copies of the same permission",
+  "layout": "grouped-map",
+  "width": 360,
+  "height": 142,
+  "nodes": [
+    {
+      "id": "replica",
+      "label": "Revision 41",
+      "x": 86,
+      "y": 35,
+      "width": 144,
+      "height": 27,
+      "kind": "node",
+      "fontSize": 8.4
+    },
+    {
+      "id": "gateway",
+      "label": "Cached allow from 41",
+      "x": 158,
+      "y": 73,
+      "width": 180,
+      "height": 27,
+      "kind": "agent",
+      "fontSize": 8.4
+    }
+  ],
+  "edges": [],
+  "labels": [
+    {
+      "text": "Regional copy",
+      "x": 0,
+      "y": 40,
+      "width": 80
+    },
+    {
+      "text": "Gateway",
+      "x": 0,
+      "y": 78,
+      "width": 80
+    },
+    {
+      "text": "0 s",
+      "x": 73,
+      "y": 108,
+      "width": 30
+    },
+    {
+      "text": "6 s",
+      "x": 145,
+      "y": 108,
+      "width": 30
+    },
+    {
+      "text": "12 s",
+      "x": 217,
+      "y": 108,
+      "width": 30
+    },
+    {
+      "text": "18 s",
+      "x": 289,
+      "y": 108,
+      "width": 30
+    },
+    {
+      "text": "21 s",
+      "x": 325,
+      "y": 108,
+      "width": 30
+    }
+  ],
+  "textEquivalent": "The regional copy can return revision 41 from the acknowledgment at second 0 until it applies revision 42 at second 12. The gateway caches the allow decision at second 6 and reuses it until second 21. At second 18 the regional copy has caught up and the gateway still allows a new download.",
+  "measurement": {
+    "unit": "seconds",
+    "axisOrigin": 86,
+    "pointsPerSecond": 12,
+    "intervals": {
+      "replica": [
+        0,
+        12
+      ],
+      "gateway": [
+        6,
+        21
+      ]
+    }
+  }
+}

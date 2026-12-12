@@ -1,0 +1,115 @@
+{
+  "id": "key-versions",
+  "title": "Which copies still depend on the old key?",
+  "layout": "grouped-map",
+  "width": 360,
+  "height": 138,
+  "nodes": [
+    {
+      "id": "old",
+      "label": "Retired write key · K1",
+      "x": 15,
+      "y": 35,
+      "width": 135,
+      "height": 29,
+      "kind": "node"
+    },
+    {
+      "id": "new",
+      "label": "Active write key · K2",
+      "x": 209,
+      "y": 35,
+      "width": 135,
+      "height": 29,
+      "kind": "node"
+    },
+    {
+      "id": "archive",
+      "label": "Older archive",
+      "x": 0,
+      "y": 100,
+      "width": 85,
+      "height": 27,
+      "kind": "node"
+    },
+    {
+      "id": "backup",
+      "label": "Retained backup",
+      "x": 101,
+      "y": 100,
+      "width": 93,
+      "height": 27,
+      "kind": "node"
+    },
+    {
+      "id": "fresh",
+      "label": "New archive",
+      "x": 227,
+      "y": 100,
+      "width": 101,
+      "height": 27,
+      "kind": "node"
+    }
+  ],
+  "edges": [
+    {
+      "from": "old",
+      "to": "archive",
+      "points": [
+        [
+          65,
+          64
+        ],
+        [
+          65,
+          82
+        ],
+        [
+          42,
+          82
+        ],
+        [
+          42,
+          100
+        ]
+      ]
+    },
+    {
+      "from": "old",
+      "to": "backup",
+      "points": [
+        [
+          107,
+          64
+        ],
+        [
+          107,
+          82
+        ],
+        [
+          147,
+          82
+        ],
+        [
+          147,
+          100
+        ]
+      ]
+    },
+    {
+      "from": "new",
+      "to": "fresh",
+      "points": [
+        [
+          276,
+          64
+        ],
+        [
+          276,
+          100
+        ]
+      ]
+    }
+  ],
+  "textEquivalent": "New archives use key K2. An older archive and its retained backup still need key K1 for recovery. Stopping new writes with K1 does not remove those dependencies."
+}

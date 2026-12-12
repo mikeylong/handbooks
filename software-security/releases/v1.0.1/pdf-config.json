@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "software-security",
+  "title": "Software Security",
+  "version": "1.0.1",
+  "date": "2026-12-11",
+  "renderer": "reportlab",
+  "source": "source/build_handbook.py",
+  "story": "build_story",
+  "docClass": "GuideDocTemplate",
+  "fonts": "toolkit",
+  "pageSizePoints": [
+    420,
+    594.96
+  ],
+  "chapterCount": 13,
+  "runningDeck": "A practical field guide",
+  "pageLabelStyle": "frontmatter-roman",
+  "releasedPdf": "output/pdf/software-security-v1.0.0-2026-12-10-daytime-r1.pdf",
+  "releasedSha256": "2fd7875edf5104741d1c0037280fce4bb824081d415220089469a513dbbed2cb",
+  "baselineMode": "content-edition",
+  "readerInputs": [
+    "source/manuscript.json",
+    "evidence/sources.json",
+    "source/release-exercise.json",
+    "source/index-terms.json",
+    "source/changelog.json"
+  ],
+  "pages": 105
+}

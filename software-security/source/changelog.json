@@ -1,0 +1,17 @@
+{
+  "previousEdition": "Software Security v1.0.0",
+  "previousDate": "December 10, 2026",
+  "entries": [
+    {
+      "category": "Correction or clarification",
+      "text": "The introduction uses an expiring S3 download to show when the service checks a signed link. It now cites the GitHub and Cloudflare incident reports where it introduces each case.",
+      "rationale": "Readers can check the examples against their sources and design the permission test themselves in Chapter 1.",
+      "sources": [
+        "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/",
+        "https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html",
+        "https://github.blog/news-insights/company-news/we-updated-our-rsa-ssh-host-key/",
+        "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/"
+      ]
+    }
+  ]
+}

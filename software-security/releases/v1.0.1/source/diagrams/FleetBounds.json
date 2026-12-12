@@ -1,0 +1,101 @@
+{
+  "id": "fleet-bounds",
+  "title": "Two inventories of the same 100 devices",
+  "layout": "grouped-map",
+  "width": 360,
+  "height": 182,
+  "nodes": [
+    {
+      "id": "morning-affected",
+      "label": "30\naffected",
+      "x": 10,
+      "y": 51,
+      "width": 102,
+      "height": 41,
+      "kind": "agent",
+      "fontSize": 8
+    },
+    {
+      "id": "morning-stale",
+      "label": "10\nstale",
+      "x": 112,
+      "y": 51,
+      "width": 34,
+      "height": 41,
+      "kind": "node",
+      "fontSize": 8
+    },
+    {
+      "id": "morning-fixed",
+      "label": "60\nfixed",
+      "x": 146,
+      "y": 51,
+      "width": 204,
+      "height": 41,
+      "kind": "node",
+      "fontSize": 8
+    },
+    {
+      "id": "evening-affected",
+      "label": "20\naffected",
+      "x": 10,
+      "y": 122,
+      "width": 68,
+      "height": 41,
+      "kind": "agent",
+      "fontSize": 8
+    },
+    {
+      "id": "evening-stale",
+      "label": "30\nstale",
+      "x": 78,
+      "y": 122,
+      "width": 102,
+      "height": 41,
+      "kind": "node",
+      "fontSize": 8
+    },
+    {
+      "id": "evening-fixed",
+      "label": "50\nfixed",
+      "x": 180,
+      "y": 122,
+      "width": 170,
+      "height": 41,
+      "kind": "node",
+      "fontSize": 8
+    }
+  ],
+  "edges": [],
+  "labels": [
+    {
+      "text": "Morning inventory",
+      "x": 3,
+      "y": 31,
+      "width": 348
+    },
+    {
+      "text": "Evening inventory",
+      "x": 3,
+      "y": 103,
+      "width": 348
+    }
+  ],
+  "textEquivalent": "Morning reports show 30 devices on the affected build, 10 with stale reports and 60 on the fixed build. Evening reports show 20 affected, 30 stale and 50 fixed. Each inventory covers 100 devices.",
+  "measurement": {
+    "unit": "devices",
+    "pointsPerDevice": 3.4,
+    "cohorts": {
+      "morning": [
+        30,
+        10,
+        60
+      ],
+      "evening": [
+        20,
+        30,
+        50
+      ]
+    }
+  }
+}

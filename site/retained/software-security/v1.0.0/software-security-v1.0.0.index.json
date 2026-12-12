@@ -1,0 +1,991 @@
+{
+  "schemaVersion": 1,
+  "book": "software-security",
+  "version": "1.0.0",
+  "sourceReaderSha256": "5f22726dbf88316c70f74aeaa3d53a077fce99428109a93288b233a64fdb5981",
+  "sha256": "7d62a8a314ed1950dc636086d5434b59a80b63ea33d6be03f4f7c02744c6b8a0",
+  "sections": [
+    {
+      "title": "How do we know?",
+      "anchor": "how-do-we-know",
+      "level": 2
+    },
+    {
+      "title": "Thinking like a security engineer",
+      "anchor": "thinking-like-a-security-engineer",
+      "level": 2
+    },
+    {
+      "title": "Write down what must stay true",
+      "anchor": "write-down-what-must-stay-true",
+      "level": 3
+    },
+    {
+      "title": "Would you accept the file?",
+      "anchor": "would-you-accept-the-file",
+      "level": 4
+    },
+    {
+      "title": "Decide which failure to fix first",
+      "anchor": "decide-which-failure-to-fix-first",
+      "level": 3
+    },
+    {
+      "title": "Give an exception an end date",
+      "anchor": "give-an-exception-an-end-date",
+      "level": 3
+    },
+    {
+      "title": "A decision record for the overnight shift",
+      "anchor": "a-decision-record-for-the-overnight-shift",
+      "level": 4
+    },
+    {
+      "title": "Threat modeling and trust boundaries",
+      "anchor": "threat-modeling-and-trust-boundaries",
+      "level": 2
+    },
+    {
+      "title": "Follow a request across boundaries",
+      "anchor": "follow-a-request-across-boundaries",
+      "level": 3
+    },
+    {
+      "title": "What the queue can carry",
+      "anchor": "what-the-queue-can-carry",
+      "level": 4
+    },
+    {
+      "title": "Trace what an AI assistant can influence",
+      "anchor": "trace-what-an-ai-assistant-can-influence",
+      "level": 3
+    },
+    {
+      "title": "Two designs for a dispute summary",
+      "anchor": "two-designs-for-a-dispute-summary",
+      "level": 4
+    },
+    {
+      "title": "Review a change to a trusted integration",
+      "anchor": "review-a-change-to-a-trusted-integration",
+      "level": 3
+    },
+    {
+      "title": "Decide what may leave the application",
+      "anchor": "decide-what-may-leave-the-application",
+      "level": 3
+    },
+    {
+      "title": "Three requests, one accurate reminder",
+      "anchor": "three-requests-one-accurate-reminder",
+      "level": 4
+    },
+    {
+      "title": "Follow the material into the draft",
+      "anchor": "follow-the-material-into-the-draft",
+      "level": 4
+    },
+    {
+      "title": "Authentication and identity",
+      "anchor": "authentication-and-identity",
+      "level": 2
+    },
+    {
+      "title": "Protect the session after sign-in",
+      "anchor": "protect-the-session-after-sign-in",
+      "level": 3
+    },
+    {
+      "title": "Recover an account without leaving a way back",
+      "anchor": "recover-an-account-without-leaving-a-way-back",
+      "level": 3
+    },
+    {
+      "title": "A recovery handoff",
+      "anchor": "a-recovery-handoff",
+      "level": 4
+    },
+    {
+      "title": "Keep a person's account through a sign-in change",
+      "anchor": "keep-a-persons-account-through-a-sign-in-change",
+      "level": 3
+    },
+    {
+      "title": "The library account record",
+      "anchor": "the-library-account-record",
+      "level": 4
+    },
+    {
+      "title": "Upgrade stored passwords while people can still sign in",
+      "anchor": "upgrade-stored-passwords-while-people-can-still-sign-in",
+      "level": 3
+    },
+    {
+      "title": "Read the two writers' log",
+      "anchor": "read-the-two-writers-log",
+      "level": 4
+    },
+    {
+      "title": "Authorization and permissions",
+      "anchor": "authorization-and-permissions",
+      "level": 2
+    },
+    {
+      "title": "Check the specific file being requested",
+      "anchor": "check-the-specific-file-being-requested",
+      "level": 3
+    },
+    {
+      "title": "The facts needed for one decision",
+      "anchor": "the-facts-needed-for-one-decision",
+      "level": 4
+    },
+    {
+      "title": "Recheck access when a queued job runs",
+      "anchor": "recheck-access-when-a-queued-job-runs",
+      "level": 3
+    },
+    {
+      "title": "A download at second 18",
+      "anchor": "a-download-at-second-18",
+      "level": 4
+    },
+    {
+      "title": "Check the two clocks",
+      "anchor": "check-the-two-clocks",
+      "level": 4
+    },
+    {
+      "title": "Choose who serves a private file",
+      "anchor": "choose-who-serves-a-private-file",
+      "level": 3
+    },
+    {
+      "title": "Model the relationship that grants access",
+      "anchor": "model-the-relationship-that-grants-access",
+      "level": 3
+    },
+    {
+      "title": "Input validation and injection",
+      "anchor": "input-validation-and-injection",
+      "level": 2
+    },
+    {
+      "title": "Keep data out of query structure",
+      "anchor": "keep-data-out-of-query-structure",
+      "level": 3
+    },
+    {
+      "title": "Keep the template and the data separate",
+      "anchor": "keep-the-template-and-the-data-separate",
+      "level": 4
+    },
+    {
+      "title": "Check where a value will be read",
+      "anchor": "check-where-a-value-will-be-read",
+      "level": 3
+    },
+    {
+      "title": "Put an upload through a narrow processing path",
+      "anchor": "put-an-upload-through-a-narrow-processing-path",
+      "level": 3
+    },
+    {
+      "title": "States for a profile photo",
+      "anchor": "states-for-a-profile-photo",
+      "level": 4
+    },
+    {
+      "title": "Validate the meaning of a model's proposed filter",
+      "anchor": "validate-the-meaning-of-a-models-proposed-filter",
+      "level": 3
+    },
+    {
+      "title": "Three search receipts",
+      "anchor": "three-search-receipts",
+      "level": 4
+    },
+    {
+      "title": "Read the query service's decision",
+      "anchor": "read-the-query-services-decision",
+      "level": 4
+    },
+    {
+      "title": "Securing APIs and web applications",
+      "anchor": "securing-apis-and-web-applications",
+      "level": 2
+    },
+    {
+      "title": "Protect the action behind the button",
+      "anchor": "protect-the-action-behind-the-button",
+      "level": 3
+    },
+    {
+      "title": "Limit the work each request creates",
+      "anchor": "limit-the-work-each-request-creates",
+      "level": 3
+    },
+    {
+      "title": "Two requests from the service owner",
+      "anchor": "two-requests-from-the-service-owner",
+      "level": 4
+    },
+    {
+      "title": "Compare your dispatch plan",
+      "anchor": "compare-your-dispatch-plan",
+      "level": 4
+    },
+    {
+      "title": "Accept a payment notification only once",
+      "anchor": "accept-a-payment-notification-only-once",
+      "level": 3
+    },
+    {
+      "title": "Fulfilment review",
+      "anchor": "fulfilment-review",
+      "level": 4
+    },
+    {
+      "title": "Budget a model request before dispatch",
+      "anchor": "budget-a-model-request-before-dispatch",
+      "level": 3
+    },
+    {
+      "title": "Read the ledger before the next call",
+      "anchor": "read-the-ledger-before-the-next-call",
+      "level": 4
+    },
+    {
+      "title": "Two balances after the same reservation",
+      "anchor": "two-balances-after-the-same-reservation",
+      "level": 4
+    },
+    {
+      "title": "Data protection and cryptography",
+      "anchor": "data-protection-and-cryptography",
+      "level": 2
+    },
+    {
+      "title": "Find the copies a download leaves behind",
+      "anchor": "find-the-copies-a-download-leaves-behind",
+      "level": 3
+    },
+    {
+      "title": "Rotate keys without losing the archive",
+      "anchor": "rotate-keys-without-losing-the-archive",
+      "level": 3
+    },
+    {
+      "title": "Prove a backup can serve a customer",
+      "anchor": "prove-a-backup-can-serve-a-customer",
+      "level": 3
+    },
+    {
+      "title": "Sign the recovery record",
+      "anchor": "sign-the-recovery-record",
+      "level": 4
+    },
+    {
+      "title": "Keep a deletion from reversing after restore",
+      "anchor": "keep-a-deletion-from-reversing-after-restore",
+      "level": 3
+    },
+    {
+      "title": "Decide which routes can reopen",
+      "anchor": "decide-which-routes-can-reopen",
+      "level": 4
+    },
+    {
+      "title": "What the operator can release",
+      "anchor": "what-the-operator-can-release",
+      "level": 4
+    },
+    {
+      "title": "Secrets and service identities",
+      "anchor": "secrets-and-service-identities",
+      "level": 2
+    },
+    {
+      "title": "Split the worker from the download service",
+      "anchor": "split-the-worker-from-the-download-service",
+      "level": 3
+    },
+    {
+      "title": "Retire a credential that escaped",
+      "anchor": "retire-a-credential-that-escaped",
+      "level": 3
+    },
+    {
+      "title": "Trade a stored deployment key for a short session",
+      "anchor": "trade-a-stored-deployment-key-for-a-short-session",
+      "level": 3
+    },
+    {
+      "title": "Help-site publisher trust record",
+      "anchor": "help-site-publisher-trust-record",
+      "level": 4
+    },
+    {
+      "title": "Case study · A GitHub key appears in public",
+      "anchor": "case-study--a-github-key-appears-in-public",
+      "level": 3
+    },
+    {
+      "title": "What would you tell the release engineer?",
+      "anchor": "what-would-you-tell-the-release-engineer",
+      "level": 4
+    },
+    {
+      "title": "What GitHub did and why",
+      "anchor": "what-github-did-and-why",
+      "level": 4
+    },
+    {
+      "title": "Dependencies and supply chains",
+      "anchor": "dependencies-and-supply-chains",
+      "level": 2
+    },
+    {
+      "title": "Trace a dependency into production",
+      "anchor": "trace-a-dependency-into-production",
+      "level": 3
+    },
+    {
+      "title": "Verify what the builder produced",
+      "anchor": "verify-what-the-builder-produced",
+      "level": 3
+    },
+    {
+      "title": "A release reviewer's verification table",
+      "anchor": "a-release-reviewers-verification-table",
+      "level": 4
+    },
+    {
+      "title": "Triage an advisory with incomplete inventory",
+      "anchor": "triage-an-advisory-with-incomplete-inventory",
+      "level": 3
+    },
+    {
+      "title": "Advisory decision register",
+      "anchor": "advisory-decision-register",
+      "level": 4
+    },
+    {
+      "title": "Should the desktop team stand down?",
+      "anchor": "should-the-desktop-team-stand-down",
+      "level": 4
+    },
+    {
+      "title": "Evaluate a library suggested by a coding assistant",
+      "anchor": "evaluate-a-library-suggested-by-a-coding-assistant",
+      "level": 3
+    },
+    {
+      "title": "Review the calendar import change",
+      "anchor": "review-the-calendar-import-change",
+      "level": 4
+    },
+    {
+      "title": "The reviewer's change request",
+      "anchor": "the-reviewers-change-request",
+      "level": 4
+    },
+    {
+      "title": "Secure development and deployment",
+      "anchor": "secure-development-and-deployment",
+      "level": 2
+    },
+    {
+      "title": "Keep release credentials out of tests",
+      "anchor": "keep-release-credentials-out-of-tests",
+      "level": 3
+    },
+    {
+      "title": "Review a coding agent's changes",
+      "anchor": "review-a-coding-agents-changes",
+      "level": 3
+    },
+    {
+      "title": "Two green builds, one review decision",
+      "anchor": "two-green-builds-one-review-decision",
+      "level": 4
+    },
+    {
+      "title": "Design a rollout that can be stopped",
+      "anchor": "design-a-rollout-that-can-be-stopped",
+      "level": 3
+    },
+    {
+      "title": "Edit the rollout note",
+      "anchor": "edit-the-rollout-note",
+      "level": 4
+    },
+    {
+      "title": "A note the next operator can use",
+      "anchor": "a-note-the-next-operator-can-use",
+      "level": 4
+    },
+    {
+      "title": "Case study · An outage at Cloudflare",
+      "anchor": "case-study--an-outage-at-cloudflare",
+      "level": 3
+    },
+    {
+      "title": "Make the call at 14:00 UTC",
+      "anchor": "make-the-call-at-1400-utc",
+      "level": 4
+    },
+    {
+      "title": "What Cloudflare did and why",
+      "anchor": "what-cloudflare-did-and-why",
+      "level": 4
+    },
+    {
+      "title": "AI applications and autonomous agents",
+      "anchor": "ai-applications-and-autonomous-agents",
+      "level": 2
+    },
+    {
+      "title": "Decide what the model can see",
+      "anchor": "decide-what-the-model-can-see",
+      "level": 3
+    },
+    {
+      "title": "Approve the exact export",
+      "anchor": "approve-the-exact-export",
+      "level": 3
+    },
+    {
+      "title": "One approval, three requests",
+      "anchor": "one-approval-three-requests",
+      "level": 4
+    },
+    {
+      "title": "Check the two changes",
+      "anchor": "check-the-two-changes",
+      "level": 4
+    },
+    {
+      "title": "Recover a missing result",
+      "anchor": "recover-a-missing-result",
+      "level": 3
+    },
+    {
+      "title": "Decide what a conversation can retain",
+      "anchor": "decide-what-a-conversation-can-retain",
+      "level": 3
+    },
+    {
+      "title": "Monitoring and incident response",
+      "anchor": "monitoring-and-incident-response",
+      "level": 2
+    },
+    {
+      "title": "Trace an export across services",
+      "anchor": "trace-an-export-across-services",
+      "level": 3
+    },
+    {
+      "title": "Write the first incident update",
+      "anchor": "write-the-first-incident-update",
+      "level": 4
+    },
+    {
+      "title": "Contain a suspected disclosure",
+      "anchor": "contain-a-suspected-disclosure",
+      "level": 3
+    },
+    {
+      "title": "Take the next shift",
+      "anchor": "take-the-next-shift",
+      "level": 4
+    },
+    {
+      "title": "The outgoing lead's handoff",
+      "anchor": "the-outgoing-leads-handoff",
+      "level": 4
+    },
+    {
+      "title": "Bound the exposure and reopen in stages",
+      "anchor": "bound-the-exposure-and-reopen-in-stages",
+      "level": 3
+    },
+    {
+      "title": "Security reviews and testing",
+      "anchor": "security-reviews-and-testing",
+      "level": 2
+    },
+    {
+      "title": "Review who can do what",
+      "anchor": "review-who-can-do-what",
+      "level": 3
+    },
+    {
+      "title": "Test a permission change in flight",
+      "anchor": "test-a-permission-change-in-flight",
+      "level": 3
+    },
+    {
+      "title": "Score the actions an agent takes",
+      "anchor": "score-the-actions-an-agent-takes",
+      "level": 3
+    },
+    {
+      "title": "Nine runs of the frozen candidate",
+      "anchor": "nine-runs-of-the-frozen-candidate",
+      "level": 4
+    },
+    {
+      "title": "Review delivery to a second recipient",
+      "anchor": "review-delivery-to-a-second-recipient",
+      "level": 3
+    },
+    {
+      "title": "What to check at the mail sink",
+      "anchor": "what-to-check-at-the-mail-sink",
+      "level": 4
+    },
+    {
+      "title": "Review worksheets",
+      "anchor": "review-worksheets",
+      "level": 2
+    },
+    {
+      "title": "A. Trace a change in authority",
+      "anchor": "a-trace-a-change-in-authority",
+      "level": 3
+    },
+    {
+      "title": "B. Make a release decision",
+      "anchor": "b-make-a-release-decision",
+      "level": 3
+    },
+    {
+      "title": "Release review at Frame House",
+      "anchor": "release-review-at-frame-house",
+      "level": 2
+    },
+    {
+      "title": "The launch request",
+      "anchor": "the-launch-request",
+      "level": 3
+    },
+    {
+      "title": "The evidence packet",
+      "anchor": "the-evidence-packet",
+      "level": 3
+    },
+    {
+      "title": "Write the decision",
+      "anchor": "write-the-decision",
+      "level": 3
+    },
+    {
+      "title": "Pilot decision record",
+      "anchor": "pilot-decision-record",
+      "level": 4
+    },
+    {
+      "title": "Friday's release decision",
+      "anchor": "fridays-release-decision",
+      "level": 3
+    },
+    {
+      "title": "The Monday handoff",
+      "anchor": "the-monday-handoff",
+      "level": 3
+    },
+    {
+      "title": "Monday morning, three receipts",
+      "anchor": "monday-morning-three-receipts",
+      "level": 3
+    },
+    {
+      "title": "Mark up your decision",
+      "anchor": "mark-up-your-decision",
+      "level": 3
+    },
+    {
+      "title": "Notes and sources",
+      "anchor": "notes-and-sources",
+      "level": 2
+    },
+    {
+      "title": "[S1] OWASP · Threat Modeling",
+      "anchor": "s1-owasp--threat-modeling",
+      "level": 4
+    },
+    {
+      "title": "[S2] OWASP · Authorization",
+      "anchor": "s2-owasp--authorization",
+      "level": 4
+    },
+    {
+      "title": "[S3] OWASP · LLM01 Prompt Injection",
+      "anchor": "s3-owasp--llm01-prompt-injection",
+      "level": 4
+    },
+    {
+      "title": "[S4] OWASP · LLM06 Excessive Agency",
+      "anchor": "s4-owasp--llm06-excessive-agency",
+      "level": 4
+    },
+    {
+      "title": "[S5] OWASP · Authentication",
+      "anchor": "s5-owasp--authentication",
+      "level": 4
+    },
+    {
+      "title": "[S6] OWASP · Session Management",
+      "anchor": "s6-owasp--session-management",
+      "level": 4
+    },
+    {
+      "title": "[S7] OWASP · Forgot Password",
+      "anchor": "s7-owasp--forgot-password",
+      "level": 4
+    },
+    {
+      "title": "[S8] OWASP · Object Reference Checks",
+      "anchor": "s8-owasp--object-reference-checks",
+      "level": 4
+    },
+    {
+      "title": "[S9] OWASP · Input Validation",
+      "anchor": "s9-owasp--input-validation",
+      "level": 4
+    },
+    {
+      "title": "[S10] OWASP · SQL Injection Prevention",
+      "anchor": "s10-owasp--sql-injection-prevention",
+      "level": 4
+    },
+    {
+      "title": "[S11] OWASP · Cross-Site Scripting Prevention",
+      "anchor": "s11-owasp--cross-site-scripting-prevention",
+      "level": 4
+    },
+    {
+      "title": "[S12] OWASP · CSV Injection",
+      "anchor": "s12-owasp--csv-injection",
+      "level": 4
+    },
+    {
+      "title": "[S13] OWASP · Threat Modeling Cheat Sheet",
+      "anchor": "s13-owasp--threat-modeling-cheat-sheet",
+      "level": 4
+    },
+    {
+      "title": "[S14] NIST · SP 800-63B-4, Authenticators",
+      "anchor": "s14-nist--sp-800-63b-4-authenticators",
+      "level": 4
+    },
+    {
+      "title": "[S15] OWASP · Unrestricted Resource Consumption",
+      "anchor": "s15-owasp--unrestricted-resource-consumption",
+      "level": 4
+    },
+    {
+      "title": "[S16] OWASP · CSRF Prevention Cheat Sheet",
+      "anchor": "s16-owasp--csrf-prevention-cheat-sheet",
+      "level": 4
+    },
+    {
+      "title": "[S17] OWASP · Cryptographic Storage Cheat Sheet",
+      "anchor": "s17-owasp--cryptographic-storage-cheat-sheet",
+      "level": 4
+    },
+    {
+      "title": "[S18] OWASP · Transport Layer Security Cheat Sheet",
+      "anchor": "s18-owasp--transport-layer-security-cheat-sheet",
+      "level": 4
+    },
+    {
+      "title": "[S19] OWASP · Secrets Management Cheat Sheet",
+      "anchor": "s19-owasp--secrets-management-cheat-sheet",
+      "level": 4
+    },
+    {
+      "title": "[S20] Amazon Web Services · Security Best Practices in IAM",
+      "anchor": "s20-amazon-web-services--security-best-practices-in-iam",
+      "level": 4
+    },
+    {
+      "title": "[S21] OWASP · Software Supply Chain Security Cheat Sheet",
+      "anchor": "s21-owasp--software-supply-chain-security-cheat-sheet",
+      "level": 4
+    },
+    {
+      "title": "[S22] SLSA · Verifying Artifacts",
+      "anchor": "s22-slsa--verifying-artifacts",
+      "level": 4
+    },
+    {
+      "title": "[S23] GitHub · Secure Use Reference",
+      "anchor": "s23-github--secure-use-reference",
+      "level": 4
+    },
+    {
+      "title": "[S24] GitHub · GitHub Copilot Agents",
+      "anchor": "s24-github--github-copilot-agents",
+      "level": 4
+    },
+    {
+      "title": "[S25] GitHub · Deployments and Environments",
+      "anchor": "s25-github--deployments-and-environments",
+      "level": 4
+    },
+    {
+      "title": "[S26] OWASP · RAG Security Cheat Sheet",
+      "anchor": "s26-owasp--rag-security-cheat-sheet",
+      "level": 4
+    },
+    {
+      "title": "[S27] OWASP · AI Agent Security Cheat Sheet",
+      "anchor": "s27-owasp--ai-agent-security-cheat-sheet",
+      "level": 4
+    },
+    {
+      "title": "[S28] Amazon Web Services · Making retries safe with idempotent APIs",
+      "anchor": "s28-amazon-web-services--making-retries-safe-with-idempotent-apis",
+      "level": 4
+    },
+    {
+      "title": "[S29] OWASP · Logging Cheat Sheet",
+      "anchor": "s29-owasp--logging-cheat-sheet",
+      "level": 4
+    },
+    {
+      "title": "[S30] NIST · Incident Response, SP 800-61 Rev. 3",
+      "anchor": "s30-nist--incident-response-sp-800-61-rev-3",
+      "level": 4
+    },
+    {
+      "title": "[S31] OWASP · Authorization Testing Automation",
+      "anchor": "s31-owasp--authorization-testing-automation",
+      "level": 4
+    },
+    {
+      "title": "[S32] OWASP · Authorization Regression Testing",
+      "anchor": "s32-owasp--authorization-regression-testing",
+      "level": 4
+    },
+    {
+      "title": "[S33] OpenAI · Evaluation best practices",
+      "anchor": "s33-openai--evaluation-best-practices",
+      "level": 4
+    },
+    {
+      "title": "[S34] OpenID Foundation · OpenID Connect Core 1.0, errata set 2",
+      "anchor": "s34-openid-foundation--openid-connect-core-10-errata-set-2",
+      "level": 4
+    },
+    {
+      "title": "[S35] OWASP · Password Storage Cheat Sheet",
+      "anchor": "s35-owasp--password-storage-cheat-sheet",
+      "level": 4
+    },
+    {
+      "title": "[S36] NIST · SP 800-162, Guide to Attribute Based Access Control",
+      "anchor": "s36-nist--sp-800-162-guide-to-attribute-based-access-control",
+      "level": 4
+    },
+    {
+      "title": "[S37] Amazon Web Services · Download and upload objects with presigned URLs",
+      "anchor": "s37-amazon-web-services--download-and-upload-objects-with-presigned-urls",
+      "level": 4
+    },
+    {
+      "title": "[S38] Python Software Foundation · sqlite3 - DB-API 2.0 interface for SQLite databases",
+      "anchor": "s38-python-software-foundation--sqlite3---db-api-20-interface-for-sqlite-databases",
+      "level": 4
+    },
+    {
+      "title": "[S39] OWASP · File Upload Cheat Sheet",
+      "anchor": "s39-owasp--file-upload-cheat-sheet",
+      "level": 4
+    },
+    {
+      "title": "[S40] OWASP · LLM05 Improper Output Handling",
+      "anchor": "s40-owasp--llm05-improper-output-handling",
+      "level": 4
+    },
+    {
+      "title": "[S41] Stripe · Receive Stripe events in your webhook endpoint",
+      "anchor": "s41-stripe--receive-stripe-events-in-your-webhook-endpoint",
+      "level": 4
+    },
+    {
+      "title": "[S44] OWASP · LLM10 Unbounded Consumption",
+      "anchor": "s44-owasp--llm10-unbounded-consumption",
+      "level": 4
+    },
+    {
+      "title": "[S45] Amazon Web Services · Restore testing validation",
+      "anchor": "s45-amazon-web-services--restore-testing-validation",
+      "level": 4
+    },
+    {
+      "title": "[S46] GitHub · OpenID Connect in GitHub Actions",
+      "anchor": "s46-github--openid-connect-in-github-actions",
+      "level": 4
+    },
+    {
+      "title": "[S47] Google · Canarying Releases",
+      "anchor": "s47-google--canarying-releases",
+      "level": 4
+    },
+    {
+      "title": "[S48] Information Commissioner's Office · Right to erasure",
+      "anchor": "s48-information-commissioners-office--right-to-erasure",
+      "level": 4
+    },
+    {
+      "title": "[S52] Google SRE · Monitoring Distributed Systems",
+      "anchor": "s52-google-sre--monitoring-distributed-systems",
+      "level": 4
+    },
+    {
+      "title": "[S53] Google SRE · Postmortem Culture: Learning from Failure",
+      "anchor": "s53-google-sre--postmortem-culture-learning-from-failure",
+      "level": 4
+    },
+    {
+      "title": "[S62] NIST · Secure Software Development Framework, Version 1.1",
+      "anchor": "s62-nist--secure-software-development-framework-version-11",
+      "level": 4
+    },
+    {
+      "title": "[S63] GitHub · We updated our RSA SSH host key",
+      "anchor": "s63-github--we-updated-our-rsa-ssh-host-key",
+      "level": 4
+    },
+    {
+      "title": "[S64] Cloudflare · Details of the Cloudflare outage on July 2, 2019",
+      "anchor": "s64-cloudflare--details-of-the-cloudflare-outage-on-july-2-2019",
+      "level": 4
+    },
+    {
+      "title": "[S65] OpenAI · Conversation state",
+      "anchor": "s65-openai--conversation-state",
+      "level": 4
+    },
+    {
+      "title": "[S66] PostgreSQL Global Development Group · PostgreSQL 18 · Transaction Isolation",
+      "anchor": "s66-postgresql-global-development-group--postgresql-18--transaction-isolation",
+      "level": 4
+    },
+    {
+      "title": "[S67] AuthZed · Consistency in SpiceDB",
+      "anchor": "s67-authzed--consistency-in-spicedb",
+      "level": 4
+    },
+    {
+      "title": "[S68] Cloudflare · Cloudflare outage caused by bad software deploy (updated)",
+      "anchor": "s68-cloudflare--cloudflare-outage-caused-by-bad-software-deploy-updated",
+      "level": 4
+    },
+    {
+      "title": "Index of terms",
+      "anchor": "index-of-terms",
+      "level": 2
+    },
+    {
+      "title": "A",
+      "anchor": "a",
+      "level": 3
+    },
+    {
+      "title": "B",
+      "anchor": "b",
+      "level": 3
+    },
+    {
+      "title": "C",
+      "anchor": "c",
+      "level": 3
+    },
+    {
+      "title": "D",
+      "anchor": "d",
+      "level": 3
+    },
+    {
+      "title": "E",
+      "anchor": "e",
+      "level": 3
+    },
+    {
+      "title": "F",
+      "anchor": "f",
+      "level": 3
+    },
+    {
+      "title": "G",
+      "anchor": "g",
+      "level": 3
+    },
+    {
+      "title": "I",
+      "anchor": "i",
+      "level": 3
+    },
+    {
+      "title": "J",
+      "anchor": "j",
+      "level": 3
+    },
+    {
+      "title": "K",
+      "anchor": "k",
+      "level": 3
+    },
+    {
+      "title": "L",
+      "anchor": "l",
+      "level": 3
+    },
+    {
+      "title": "M",
+      "anchor": "m",
+      "level": 3
+    },
+    {
+      "title": "N",
+      "anchor": "n",
+      "level": 3
+    },
+    {
+      "title": "O",
+      "anchor": "o",
+      "level": 3
+    },
+    {
+      "title": "P",
+      "anchor": "p",
+      "level": 3
+    },
+    {
+      "title": "R",
+      "anchor": "r",
+      "level": 3
+    },
+    {
+      "title": "S",
+      "anchor": "s",
+      "level": 3
+    },
+    {
+      "title": "T",
+      "anchor": "t",
+      "level": 3
+    },
+    {
+      "title": "W",
+      "anchor": "w",
+      "level": 3
+    }
+  ],
+  "prompts": 0,
+  "figures": []
+}
