@@ -3325,5 +3325,12 @@ td > table > tbody > tr:only-child > td:only-child {
 /* Public handbook URLs must wrap at narrow reader widths. */
 #main-content p { overflow-wrap: anywhere; }
 
+@media screen {
+  /* Let auto-layout columns reserve space for complete words, times and IDs. */
+  #main-content .table-scroll :is(th, td) p {
+    overflow-wrap: break-word;
+  }
+}
+
 .edition-details h1 { font-size: clamp(2.5rem, 5vw, 4.5rem); font-weight: 400; line-height: 1.04; letter-spacing: -.04em; }
 .edition-details code { overflow-wrap: anywhere; }
