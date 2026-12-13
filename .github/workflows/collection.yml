@@ -82,6 +82,9 @@ jobs:
       - run: python production-ai-engineering/scripts/test-pdf-structure.py
       - run: npm install --prefix "$RUNNER_TEMP/pdf-browser" playwright@1.62.1
       - run: npx --prefix "$RUNNER_TEMP/pdf-browser" playwright install --with-deps chromium
+      - name: Verify table wrapping in frozen and future readers
+        run: |
+          node publish-evidence-backed-handbook/scripts/test-reader-table-wrapping.mjs "$RUNNER_TEMP/pdf-browser/node_modules/playwright" software-security/releases/v1.0.0/reader-snapshot.html software-security/reader/reader.css
       - name: Validate changed and unchanged Production AI PDFs end to end
         run: |
           browser=$(find "$HOME/.cache/ms-playwright" -path '*/chrome-linux64/chrome' -print -quit)

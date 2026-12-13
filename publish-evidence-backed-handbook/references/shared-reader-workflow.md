@@ -46,6 +46,8 @@ Keep these tests in the skill so every caller uses the same checks:
 
 Step markers inside single-cell nested tables must align with the adjacent first line of text. The shared reader stylesheet removes the wrapper's extra padding while preserving genuine nested data-table spacing. `checkReaderBrowser` checks this at 390 px and 1440 px in Light and Dark, including the next-edition and future-title fixtures.
 
+In scrollable data tables, give short words and timestamps their natural width when the browser sizes columns. Prose still wraps between words. Keep wide data inside the table’s horizontal scroll area and allow long strings to wrap in fixed-width compact comparisons. The shared screen stylesheet handles existing reader packages and new output. Run `scripts/test-reader-table-wrapping.mjs` with Playwright, a frozen reader HTML file and its book stylesheet to check actual lines at phone, tablet and desktop widths.
+
 ## Prompt examples
 
 Prompt directives render with a compact “Prompt” indicator, a tool/task heading, and a monospace body. For frozen legacy readers, a book-owned `prompt-bindings.json` records the approved reader hash and each prompt table's hash, title, and placement count. The collection build applies `scripts/prompt-blocks.mjs` without changing the frozen reader or PDFs. Unbound data tables remain unchanged; stale bindings fail the build.
