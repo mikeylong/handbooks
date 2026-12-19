@@ -167,7 +167,9 @@ def build_reader(book_root, config, output, chrome=None):
    identity=json.loads((r/'pdf-config.json').read_text())
    copy_figure_assets(x.figure,out,identity['id'],identity['version'])
    blocks.append(figure_html(x.figure,identity['id'],identity['version']))
-  elif isinstance(x,getattr(m,config['illustrationClass'])):blocks.append(f'<figure class="chapter-art"><img src="assets/chapter-{x.number:02d}.png" alt="{html.escape(config["artAlt"].format(number=x.number))}" loading="lazy"></figure>')
+  elif isinstance(x,getattr(m,config['illustrationClass'])):
+   alt=config.get('chapterAlt',{}).get(str(x.number),config['artAlt'].format(number=x.number))
+   blocks.append(f'<figure class="chapter-art"><img src="assets/chapter-{x.number:02d}.png" alt="{html.escape(alt)}" loading="lazy"></figure>')
   elif isinstance(x,tuple(getattr(m,name) for name in config['diagramClasses'])):
    # Preserve original authored diagrams by rendering their existing ReportLab flowable.
    from reportlab.pdfgen import canvas
@@ -227,6 +229,8 @@ def build_reader(book_root, config, output, chrome=None):
  # Reuse the production reader's dialog chrome with this edition's download metadata.
  dialogs=re.sub(r'../output/pdf/production-ai-engineering-[^\"]+\.pdf',pdf,dialogs).replace('Production AI Engineering',config["downloadTitle"])
  dialogs=re.sub(r'\b\d+ pages\b',f'{pages} pages',dialogs)
+ if config.get('searchPlaceholder'):
+  dialogs=re.sub(r'placeholder="[^"]*"',lambda _: 'placeholder="'+html.escape(config['searchPlaceholder'],quote=True)+'"',dialogs,count=1)
  credit=f"{html.escape(publication['author'])}, <a href=\"{html.escape(publication['authorSite'],quote=True)}\">surfaces.systems</a>"
  sidebar=f'<div class="sidebar-meta"><div class="sidebar-actions"><button class="text-button search-trigger js-only" type="button" data-open-search aria-haspopup="dialog" aria-controls="search-dialog" aria-keyshortcuts="/">Search</button><a class="text-link" href="{pdf}" download aria-label="Download {html.escape(config["downloadTitle"])} as a PDF, {pages} pages">PDF</a></div></div>'
  cover=f'<section class="cover" aria-labelledby="cover-title"><div class="cover-rule" aria-hidden="true"></div><h1 id="cover-title">{html.escape(title)}</h1><p class="cover-subtitle">{html.escape(config["subtitle"])}</p><p class="cover-credit">{credit}</p><p class="cover-date"><a href="{html.escape(publication["editionUrl"],quote=True)}">{date_label} · Version {version}</a></p><nav class="cover-actions site-only" aria-label="Handbook actions"><a class="action-link action-link-primary" href="#contents">Explore the handbook</a><a class="action-link" href="{pdf}" download aria-label="Download {html.escape(config["downloadTitle"])} as a PDF, {pages} pages">Download PDF <span>{pages} pages</span></a></nav></section>'

@@ -45,7 +45,8 @@ def render_concept_html(d):
     nodes = ''.join('<li data-diagram-node="'+e(n['id'])+'">'+
         ('<small>'+e(n['role'])+'</small>' if n.get('role') else '')+
         '<strong>'+e(n['label'])+'</strong><span>'+e(n['detail'])+'</span></li>' for n in d['nodes'])
-    return ('<figure class="reader-concept-diagram '+e(d['layout'])+'" role="img" aria-labelledby="'+e(d['id'])+'-title" aria-describedby="'+e(d['id'])+'-description" data-diagram-title="'+e(d['title'])+'" data-text-equivalent="'+e(d['textEquivalent'])+'">'+
+    portable = ' data-markdown-diagram="mermaid"' if d.get('markdownDiagram') == 'mermaid' else ''
+    return ('<figure class="reader-concept-diagram '+e(d['layout'])+'" role="img" aria-labelledby="'+e(d['id'])+'-title" aria-describedby="'+e(d['id'])+'-description" data-diagram-title="'+e(d['title'])+'" data-text-equivalent="'+e(d['textEquivalent'])+'"'+portable+'>'+
         '<figcaption id="'+e(d['id'])+'-title">'+e(d['title'])+'</figcaption>'+
         '<div class="concept-drawing" aria-hidden="true"><ol>'+nodes+'</ol>'+
         ('<p class="concept-feedback">'+e(d['feedback'])+'</p>' if d.get('feedback') else '')+'</div>'+

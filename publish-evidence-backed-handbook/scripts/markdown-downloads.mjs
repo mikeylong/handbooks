@@ -74,7 +74,23 @@ export function readerMarkdown(html,edition){
   }
   if(has(n,'reader-concept-diagram')){
    if(!n.attrs['data-diagram-title']||!n.attrs['data-text-equivalent'])throw Error('Concept diagram lacks text equivalent');
-   return '\n\n**'+esc(n.attrs['data-diagram-title'])+'**\n\n'+esc(n.attrs['data-text-equivalent'])+'\n\n';
+   const caption='\n\n**'+esc(n.attrs['data-diagram-title'])+'**\n\n'+esc(n.attrs['data-text-equivalent'])+'\n\n';
+   if(n.attrs['data-markdown-diagram']!=='mermaid')return caption;
+   // Only opt-in graphs whose edges are fixed by the shared layout.
+   const branch=has(n,'branch-actions'),sequence=has(n,'ordered-sequence');
+   const labels=descendants(n,'li').filter(x=>'data-diagram-node' in x.attrs).map(x=>plain(descendants(x,'strong')[0]).trim());
+   if(branch===sequence||labels.length<2||labels.some(s=>!s))throw Error('Unsupported portable concept diagram');
+   const node=(id,s)=>{
+    if(/[\r\n]/.test(s))throw Error('Expected a single-line diagram label');
+    return id+'["'+s.replace(/["<>&#`]/g,c=>'#'+c.codePointAt(0)+';')+'"]';
+   };
+   const graph=['flowchart TD'];
+   if(branch)graph.push(node('root',n.attrs['data-diagram-title']));
+   labels.forEach((label,i)=>{
+    graph.push(node('n'+i,label));
+    if(branch||i)graph.push((branch?'root':'n'+(i-1))+' --> n'+i);
+   });
+   return caption+codeBlock(graph.join('\n'),'mermaid');
   }
   if(has(n,'reader-screenshot')){
    const id=n.attrs['data-screenshot-figure'];

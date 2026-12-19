@@ -22,6 +22,8 @@ A candidate is ready only when every required hard gate passes and the perceptua
 
 ## Editorial gates
 
+- **Whole-manuscript prose is a hard gate.** Use the [mandatory AI-ism review loop](editorial-quality.md#mandatory-whole-manuscript-ai-ism-audit). Require complete reading-order coverage, a reason for each flag, an account of patterns found beyond the scan, and a fresh zero-finding pass over the final text. Run `scripts/prose-audit.py check` on a fresh export. Missing, incomplete, stale or failed records block the candidate regardless of the visual severity scale. Confirm the same wording reached every edition format. Retain the audit in private QA alongside the source diff. Structural validation and package checks alone cannot satisfy this gate.
+
 - A term index has alphabetical groups and one distinct entry per term. Compact page labels link to actual final section destinations. Reject concatenated paragraph indexes, quoted title dumps and stale page references; run the shared term-index tests and artifact validator.
 
 - The intended audience and reader job remain clear.

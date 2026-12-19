@@ -142,7 +142,19 @@
       .map((subheading) => subheading.innerText.replace(/\s+/g, " ").trim())
       .join(" ");
     const body = [...section.querySelectorAll("p, li, th, td, dt, dd, h4, h5, h6, pre, svg title, svg desc")]
-      .map((element) => element.textContent.replace(/\s+/g, " ").trim())
+      .map((element) => {
+        // CSS supplies these gaps on the page, but search excerpts use plain text.
+        const term = element.querySelector(":scope > .index-term");
+        const pages = element.querySelector(":scope > .index-pages");
+        if (term && pages) {
+          const prefix = pages.querySelectorAll("a").length > 1 ? "pp." : "p.";
+          return term.textContent.trim() + " (" + prefix + " " + pages.textContent.trim() + ")";
+        }
+        const text = element.hasAttribute("data-diagram-node")
+          ? [...element.children].map((child) => child.textContent).join(" ")
+          : element.textContent;
+        return text.replace(/\s+/g, " ").trim();
+      })
       .filter(Boolean)
       .join(" ");
     return {

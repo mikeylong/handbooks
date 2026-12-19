@@ -5,6 +5,8 @@ from copy import deepcopy
 
 d={'id':'choice','layout':'branch-actions','title':'Choose a response','nodes':[{'id':x,'label':f'Cause {x}','detail':f'Action {x}'} for x in 'abc'],'edges':[{'from':'wait','to':x} for x in 'abc'],'textEquivalent':'Cause a calls for action a; b calls for b; c calls for c.'}
 h=render_concept_html(d)
+assert 'data-markdown-diagram' not in h
+assert 'data-markdown-diagram="mermaid"' in render_concept_html(dict(d,markdownDiagram='mermaid'))
 assert 'role="img"' in h and 'aria-describedby="choice-description"' in h
 for n in d['nodes']:
  assert n['label'] in h and n['detail'] in h and 'data-diagram-node="'+n['id']+'"' in h

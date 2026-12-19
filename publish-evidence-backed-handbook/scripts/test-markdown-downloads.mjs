@@ -22,6 +22,21 @@ assert.throws(()=>readerMarkdown('<main id="main-content"></main>',edition),/no 
 assert.throws(()=>readerMarkdown(html,{...edition,id:'../private'}),/identity/);
 assert.throws(()=>readerMarkdown(html.replace('href="#second"','href="javascript:bad"'),edition),/Unsafe/);
 assert.throws(()=>markdownLink(edition),/Missing/);
+// Readers retain the text equivalent even when a portable graph is requested.
+function diagram(layout,portable=true){
+ const labels=['First','A &amp; B','Last'];
+ const nodes=labels.map((s,i)=>'<li data-diagram-node="'+i+'"><strong>'+s+'</strong><span>Detail</span></li>').join('');
+ const figure='<figure class="reader-concept-diagram '+layout+'" data-diagram-title="Steps" data-text-equivalent="Follow in order."'+(portable?' data-markdown-diagram="mermaid"':'')+'><ol>'+nodes+'</ol></figure>';
+ return readerMarkdown(html.replace('<p>Second chapter.</p>',figure),edition).markdown;
+}
+assert.doesNotMatch(diagram('ordered-sequence',false),/flowchart/);
+const sequence=diagram('ordered-sequence');
+assert.match(sequence,/Follow in order\./);
+assert.ok(sequence.includes('```mermaid\nflowchart TD'));
+assert.ok(sequence.includes('n1["A #38; B"]'));
+assert.match(sequence,/n0 --> n1[\s\S]*n1 --> n2/);
+assert.match(diagram('branch-actions'),/root --> n0[\s\S]*root --> n1[\s\S]*root --> n2/);
+assert.throws(()=>diagram('ownership-loop'),/Unsupported portable concept diagram/);
 // A future title must get a complete edition without per-book download markup.
 const future='<main id="main-content">'+Array.from({length:25},(_,i)=>`<section class="chapter"><h2>Chapter ${i+1}</h2><p>Known result ${i+1}.</p></section>`).join('')+'</main>';
 assert.equal(readerMarkdown(future,edition).index.sections.length,25);
