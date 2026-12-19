@@ -118,7 +118,8 @@ def _concatenate_matrix(
         return current
     return tuple(
         float(value)
-        for value in Transformation(current).transform(Transformation(values)).ctm
+        # Map local coordinates into the existing frame before applying its CTM.
+        for value in Transformation(values).transform(Transformation(current)).ctm
     )  # type: ignore[return-value]
 
 

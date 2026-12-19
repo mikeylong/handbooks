@@ -12,6 +12,7 @@ Produce a candidate handbook whose claims, editorial decisions, visual system, e
 - Term indexes use the collection format: alphabetical groups, one term per entry and compact linked printed-page references. Use the shared semantic index renderer and validate final HTML/PDF destinations. Never concatenate terms or expand an index into paragraphs of quoted section titles. Follow [references/term-index.md](references/term-index.md).
 
 - Work from an editable canonical source. Never hand-edit a generated PDF.
+- Every new or revised manuscript must pass the [whole-manuscript AI-ism audit](references/editorial-quality.md#mandatory-whole-manuscript-ai-ism-audit). Read the complete text, record findings, rewrite every confirmed violation in the source and start the review again from the beginning. Repeat until a fresh complete pass records zero confirmed violations and no unresolved flags. The audit is a hard editorial gate independent of layout and package validation.
 - Current hosted collection, reader and edition pages need a legible favicon and title-specific social sharing metadata in their static HTML. Use the shared generation and validation paths in [references/social-sharing.md](references/social-sharing.md); preserve historical packages and asset URLs.
 - Every hosted handbook must offer a machine-readable Markdown edition beside its PDF links. Use the shared Markdown/download runtime for current and future editions, preserving exact content-edition identity and released PDF bytes. Use exactly three reader locations: desktop sidebar, top cover, and mobile Contents menu. Omit bottom-of-main download controls; retain edition-page controls. Validate content coverage, code/prompt preservation, links, and responsive placement.
 - Keep reusable reader rendering, appearance assets, artwork and diagram processing, and validation in this skill. Books own content, assets, and semantic definitions and use thin adapters. Do not maintain copied runtime implementations in individual handbooks.
@@ -47,7 +48,7 @@ Identify the canonical source, previous approved PDF, candidate output path, int
 
 - For layout, typography, illustrations, or templates, read `references/design-system.md` and inspect the canonical specimen.
 - When new illustration is required or existing illustration is being replaced, read `references/illustration-workflow.md`. If its preferred image-generation path is missing or unavailable, or the user explicitly requests sourced open art, also read `references/open-image-fallback.md`.
-- For authoring or substantive revision, read `references/editorial-quality.md`.
+- For authoring, revision or assessment of prose, read `references/editorial-quality.md`, including the mandatory audit loop.
 - For external research or claim changes, read `references/research-and-evidence.md`.
 - For edition comparison, changelogs, versioning, or publication, read `references/edition-and-release.md`. Also read [references/retained-editions.md](references/retained-editions.md) before advancing a hosted edition.
 - Before calling a candidate ready, read `references/quality-gates.md`.
@@ -59,6 +60,8 @@ Identify the canonical source, previous approved PDF, candidate output path, int
 ### 3. Research and edit
 
 Build a claim-level source ledger before changing factual content. Distinguish direct evidence, author synthesis, inference, and unresolved uncertainty. Never use an inaccessible source as verified support merely because its title or snippet appears relevant.
+
+Export all reader-facing prose in reading order. Use `scripts/prose-audit.py scan` to begin each full editorial pass and `check` to verify its record. Inspect the language and the patterns across sections even when the scanner reports nothing. Preserve the complete history. A partial read, a changed source, an unreviewed hit or an outstanding finding blocks acceptance. In read-only review, report issues and stop before rewriting.
 
 ### 4. Acquire and freeze required illustration
 
@@ -81,6 +84,8 @@ Run `scripts/decide-changelog.py` against the exact comparison and accepted ledg
 Generate a candidate-specific page map after pagination stabilizes. Never validate a release candidate against the specimen page map.
 
 ### 8. Validate and inspect
+
+Re-export prose from the exact inputs used for the build. Recheck the audit against that export and compare the reader-facing text of each delivered format with the reviewed source. Any new or changed wording reopens step 3 and requires rebuilding affected outputs. Include the final input digest, pass counts, decision log and check result in the validation report.
 
 Run `scripts/validate-pdf.py` in `candidate` profile with the final PDF, candidate-specific page map, and changelog decision. The page map must mark every required illustration placement so validation fails when an opener has no raster image, more than one image paint, a mask, or insufficient effective resolution. Re-run edition comparison on that final PDF and confirm the decision remains stable. Then render every page with `scripts/render-proof.py`, inspect a full contact sheet, and compare representative candidate pages with the specimen roles in the page map. Use `scripts/render-pdfkit.swift` when Apple PDFKit evidence matters. Automated checks do not replace perceptual review in at least two independent PDF renderers when cross-viewer support matters.
 

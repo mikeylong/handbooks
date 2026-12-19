@@ -123,6 +123,12 @@ def reader_with_repeated_image_paints(
 
 
 class RequiredRasterIllustrationContractTests(unittest.TestCase):
+    def test_translated_frame_and_scaled_art_keep_the_frame_origin(self):
+        combined = VALIDATOR._concatenate_matrix(
+            (1, 0, 0, 1, 12, 20), (24, 0, 0, 16, 2, 3)
+        )
+        self.assertEqual(combined, (24, 0, 0, 16, 14, 23))
+
     def test_pages_without_opt_in_remain_backward_compatible(self):
         results, failures = VALIDATOR.required_raster_illustration_report(
             [{"pdfPage": 1, "role": "chapter-opener"}], [], 240
