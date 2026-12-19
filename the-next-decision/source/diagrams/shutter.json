@@ -1,0 +1,43 @@
+{
+  "id": "shutter",
+  "title": "A warning that arrives too late",
+  "layout": "ordered-sequence",
+  "nodes": [
+    {
+      "id": "step1",
+      "label": "Motor starts",
+      "detail": "At 0.0 s the carrier can hear the motor."
+    },
+    {
+      "id": "step2",
+      "label": "Last safe start",
+      "detail": "At 0.8 s the carrier must already be moving."
+    },
+    {
+      "id": "step3",
+      "label": "Lamp lights up",
+      "detail": "At 1.1 s the light comes on above the fork."
+    },
+    {
+      "id": "step4",
+      "label": "Shutter blocks",
+      "detail": "At 3.0 s the opening is too low to clear."
+    }
+  ],
+  "edges": [
+    {
+      "from": "step1",
+      "to": "step2"
+    },
+    {
+      "from": "step2",
+      "to": "step3"
+    },
+    {
+      "from": "step3",
+      "to": "step4"
+    }
+  ],
+  "textEquivalent": "The motor starts at 0.0 s. The carrier must start by 0.8 s. The lamp lights up at 1.1 s and the passage closes at 3.0 s.",
+  "markdownDiagram": "mermaid"
+}

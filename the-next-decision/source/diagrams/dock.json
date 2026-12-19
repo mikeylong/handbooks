@@ -1,0 +1,34 @@
+{
+  "id": "dock",
+  "title": "Follow the first east runner",
+  "layout": "ordered-sequence",
+  "nodes": [
+    {
+      "id": "step1",
+      "label": "Start the clock",
+      "detail": "Use the first frame with movement control."
+    },
+    {
+      "id": "step2",
+      "label": "Mark the first route",
+      "detail": "Record the first line crossed even on a retreat."
+    },
+    {
+      "id": "step3",
+      "label": "Classify the opening",
+      "detail": "Which came first, the runner’s shot, arrival at the fork or death?"
+    }
+  ],
+  "edges": [
+    {
+      "from": "step1",
+      "to": "step2"
+    },
+    {
+      "from": "step2",
+      "to": "step3"
+    }
+  ],
+  "textEquivalent": "Start when east can move. Keep the first route even if the runner turns back. Compare the runner’s first shot and arrival at the sheltered fork with the time of death.",
+  "markdownDiagram": "mermaid"
+}
