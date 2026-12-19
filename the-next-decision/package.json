@@ -1,0 +1,14 @@
+{
+  "name": "the-next-decision-handbook",
+  "private": true,
+  "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mikeylong/handbooks",
+    "directory": "the-next-decision"
+  },
+  "scripts": {
+    "build": "node ../scripts/validate-book-release.mjs the-next-decision",
+    "validate": "node ../scripts/validate-book-release.mjs the-next-decision"
+  }
+}

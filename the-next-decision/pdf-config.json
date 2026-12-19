@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "the-next-decision",
+  "title": "The Next Decision",
+  "version": "1.0.0",
+  "date": "2026-12-19",
+  "renderer": "reportlab",
+  "source": "source/build_handbook.py",
+  "story": "build_story",
+  "docClass": "GuideDocTemplate",
+  "fonts": "toolkit",
+  "pageSizePoints": [
+    420,
+    594.96
+  ],
+  "chapterCount": 5,
+  "runningDeck": "Multiplayer game design",
+  "pageLabelStyle": "frontmatter-roman",
+  "releasedPdf": null,
+  "releasedSha256": null,
+  "baselineMode": null,
+  "readerInputs": [
+    "source/manuscript.json",
+    "source/index-terms.json",
+    "evidence/sources.json",
+    "source/diagrams/boat.json",
+    "source/diagrams/crossing.json",
+    "source/diagrams/dock.json",
+    "source/diagrams/shutter.json"
+  ],
+  "pages": 39
+}

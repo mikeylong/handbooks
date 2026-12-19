@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "book": "the-next-decision",
+  "artwork": [
+    {
+      "chapter": 1,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen, model ID not exposed",
+      "acquisitionDate": "2026-12-19",
+      "selectionRationale": "A pawn faces a gap to a warehouse roof. A long stair reaches the same roof from below.",
+      "reviewStatus": "accepted",
+      "prompt": "Redraw reference 1, the exact composition and subject, as a separately authored night edition of this A5 handbook engraving. Use reference 2 for ivory highlights and hatching style only. Keep viewpoint, scale, silhouette, object count and relationships. Naturally pale lit upper surfaces, solid opaque charcoal shadows and dark recesses. Deep blacks with fine crosshatching. Retain internal opacity. True transparent alpha outside the subject and in open gaps for placing on a charcoal page. No inversion, glow, filled background, border, text, logo, lettering or watermark. Landscape 3:2.",
+      "generationPath": "art/original/dark1.png",
+      "references": [
+        {
+          "path": "the-next-decision/art/original/light1.png",
+          "sha256": "81dffc69d9837a0ed2d30e6ac3611c11157b1792f22f48b5b4ae86075fb02d57"
+        },
+        {
+          "path": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+          "sha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0"
+        }
+      ],
+      "light": "reader/assets/chapter-01.png",
+      "lightSha256": "c3394137fbbeaef30e5c0c168189e635d06319808ab6b66c9d712bfb77b560de",
+      "lightDimensions": [
+        1536,
+        1024
+      ],
+      "dark": "assets/chapter-art/dark/chapter-01.png",
+      "darkSha256": "d80f80b01eced7002aea8c69d953a9f194505fbc73f2126128747dd730d17491",
+      "darkDimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/original/dark1.png",
+      "originalSha256": "b1581b50dd9b9ea70252f37c15db58c81fb7ce404844ae9605b7083a4394b16c",
+      "compositionReference": {
+        "path": "art/original/light1.png",
+        "sha256": "81dffc69d9837a0ed2d30e6ac3611c11157b1792f22f48b5b4ae86075fb02d57"
+      },
+      "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+      "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+      "normalization": "magick INPUT -channel A -evaluate ThresholdBlack 0.5% -evaluate ThresholdWhite 98% +channel -strip PNG32:OUTPUT",
+      "outerBackground": "transparent",
+      "transparencyReview": {
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "foregroundBounds": [
+          141,
+          179,
+          1369,
+          907
+        ],
+        "pageBackground": "#191918",
+        "review": "Inspected on reader charcoal. Open exterior, dark recesses and opaque highlights."
+      }
+    },
+    {
+      "chapter": 2,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen, model ID not exposed",
+      "acquisitionDate": "2026-12-19",
+      "selectionRationale": "Two pawns start between a low arch and an exposed ramp winding around a water tower.",
+      "reviewStatus": "accepted",
+      "prompt": "Redraw reference 1, the exact composition and subject, as a separately authored night edition of this A5 handbook engraving. Use reference 2 for ivory highlights and hatching style only. Keep viewpoint, scale, silhouette, object count and relationships. Naturally pale lit upper surfaces, solid opaque charcoal shadows and dark recesses. Deep blacks with fine crosshatching. Retain internal opacity. True transparent alpha outside the subject and in open gaps for placing on a charcoal page. No inversion, glow, filled background, border, text, logo, lettering or watermark. Landscape 3:2.",
+      "generationPath": "art/original/dark2.png",
+      "references": [
+        {
+          "path": "the-next-decision/art/original/light2.png",
+          "sha256": "069490d0287b943cc024ef99c64594a8fe82393f3d01cf1965cca9f7aafd8aab"
+        },
+        {
+          "path": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+          "sha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0"
+        }
+      ],
+      "light": "reader/assets/chapter-02.png",
+      "lightSha256": "9c2b1ea831a3b24dcc8be404de5874cbb8eb59b76f623a35915908047550d1a3",
+      "lightDimensions": [
+        1536,
+        1024
+      ],
+      "dark": "assets/chapter-art/dark/chapter-02.png",
+      "darkSha256": "222918ceaeda6ef3f79d21c6fcffe71fa7f78845492d3564b98d377dfc22cccb",
+      "darkDimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/original/dark2.png",
+      "originalSha256": "61b3080dfdafd91c6e1438a7ea5c9cb4ca6cd1f190d1ae026b451941447d98c9",
+      "compositionReference": {
+        "path": "art/original/light2.png",
+        "sha256": "069490d0287b943cc024ef99c64594a8fe82393f3d01cf1965cca9f7aafd8aab"
+      },
+      "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+      "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+      "normalization": "magick INPUT -channel A -evaluate ThresholdBlack 0.5% -evaluate ThresholdWhite 98% +channel -strip PNG32:OUTPUT",
+      "outerBackground": "transparent",
+      "transparencyReview": {
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "foregroundBounds": [
+          123,
+          49,
+          1398,
+          962
+        ],
+        "pageBackground": "#191918",
+        "review": "Inspected on reader charcoal. Open exterior, dark recesses and opaque highlights."
+      }
+    },
+    {
+      "chapter": 3,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen, model ID not exposed",
+      "acquisitionDate": "2026-12-19",
+      "selectionRationale": "A pawn approaches a half-lowered shutter driven by an exposed gear and chain.",
+      "reviewStatus": "accepted",
+      "prompt": "Redraw reference 1, the exact composition and subject, as a separately authored night edition of this A5 handbook engraving. Use reference 2 for ivory highlights and hatching style only. Keep viewpoint, scale, silhouette, object count and relationships. Naturally pale lit upper surfaces, solid opaque charcoal shadows and dark recesses. Deep blacks with fine crosshatching. Retain internal opacity. True transparent alpha outside the subject and in open gaps for placing on a charcoal page. No inversion, glow, filled background, border, text, logo, lettering or watermark. Landscape 3:2.",
+      "generationPath": "art/original/dark3.png",
+      "references": [
+        {
+          "path": "the-next-decision/art/original/light3.png",
+          "sha256": "b859e3a91d5328abc6be9416e9b3fca03681a07bf76679b6651ecf61ac629d15"
+        },
+        {
+          "path": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+          "sha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0"
+        }
+      ],
+      "light": "reader/assets/chapter-03.png",
+      "lightSha256": "c8d82bcc2445524a3ae07bd040a478c2663005ff3e9a7e7f58c596bbd2cd03db",
+      "lightDimensions": [
+        1536,
+        1024
+      ],
+      "dark": "assets/chapter-art/dark/chapter-03.png",
+      "darkSha256": "f33becccbc2c49a1bb45925e36a297b23bbc10dd4b8158ddf43d2fe3e65833e7",
+      "darkDimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/original/dark3.png",
+      "originalSha256": "6276293a7bd1e38e9d03b5d446f54430ead47762f3d18f1f73c6cb2f1674c7e4",
+      "compositionReference": {
+        "path": "art/original/light3.png",
+        "sha256": "b859e3a91d5328abc6be9416e9b3fca03681a07bf76679b6651ecf61ac629d15"
+      },
+      "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+      "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+      "normalization": "magick INPUT -channel A -evaluate ThresholdBlack 0.5% -evaluate ThresholdWhite 98% +channel -strip PNG32:OUTPUT",
+      "outerBackground": "transparent",
+      "transparencyReview": {
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "foregroundBounds": [
+          334,
+          81,
+          1183,
+          903
+        ],
+        "pageBackground": "#191918",
+        "review": "Inspected on reader charcoal. Open exterior, dark recesses and opaque highlights."
+      }
+    },
+    {
+      "chapter": 4,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen, model ID not exposed",
+      "acquisitionDate": "2026-12-19",
+      "selectionRationale": "Three piers lead to one small boat. Two pawns approach from different directions.",
+      "reviewStatus": "accepted",
+      "prompt": "Redraw reference 1, the exact composition and subject, as a separately authored night edition of this A5 handbook engraving. Use reference 2 for ivory highlights and hatching style only. Keep viewpoint, scale, silhouette, object count and relationships. Naturally pale lit upper surfaces, solid opaque charcoal shadows and dark recesses. Deep blacks with fine crosshatching. Retain internal opacity. True transparent alpha outside the subject and in open gaps for placing on a charcoal page. No inversion, glow, filled background, border, text, logo, lettering or watermark. Landscape 3:2.",
+      "generationPath": "art/original/dark4.png",
+      "references": [
+        {
+          "path": "the-next-decision/art/original/light4.png",
+          "sha256": "915b4bc82da6d5416f2ee48533bb41f3bd8af3cccc20c9241d0b0a75728ba464"
+        },
+        {
+          "path": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+          "sha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0"
+        }
+      ],
+      "light": "reader/assets/chapter-04.png",
+      "lightSha256": "074af57affeffba0c1bbe26c21543ec5b2b1dba6644d112c86407e1b58259ebe",
+      "lightDimensions": [
+        1536,
+        1024
+      ],
+      "dark": "assets/chapter-art/dark/chapter-04.png",
+      "darkSha256": "4ee187c769744f2b0fb3f6225f5839e8d5ea22dd48f83205cbcb0fbdafc8990a",
+      "darkDimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/original/dark4.png",
+      "originalSha256": "30a0cc53361c931032f105b76d690df054355f282805de0d6fdb5eef5ba5f0ac",
+      "compositionReference": {
+        "path": "art/original/light4.png",
+        "sha256": "915b4bc82da6d5416f2ee48533bb41f3bd8af3cccc20c9241d0b0a75728ba464"
+      },
+      "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+      "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+      "normalization": "magick INPUT -channel A -evaluate ThresholdBlack 0.5% -evaluate ThresholdWhite 98% +channel -strip PNG32:OUTPUT",
+      "outerBackground": "transparent",
+      "transparencyReview": {
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "foregroundBounds": [
+          98,
+          92,
+          1435,
+          929
+        ],
+        "pageBackground": "#191918",
+        "review": "Inspected on reader charcoal. Open exterior, dark recesses and opaque highlights."
+      }
+    },
+    {
+      "chapter": 5,
+      "placement": "Chapter opener",
+      "acquisitionMode": "generated",
+      "generator": "Built-in image_gen.imagegen, model ID not exposed",
+      "acquisitionDate": "2026-12-19",
+      "selectionRationale": "A hand places a wooden screen between a pawn and a stair on a gridded prototype.",
+      "reviewStatus": "accepted",
+      "prompt": "Redraw reference 1, the exact composition and subject, as a separately authored night edition of this A5 handbook engraving. Use reference 2 for ivory highlights and hatching style only. Keep viewpoint, scale, silhouette, object count and relationships. Naturally pale lit upper surfaces, solid opaque charcoal shadows and dark recesses. Deep blacks with fine crosshatching. Retain internal opacity. True transparent alpha outside the subject and in open gaps for placing on a charcoal page. No inversion, glow, filled background, border, text, logo, lettering or watermark. Landscape 3:2.",
+      "generationPath": "art/original/dark5.png",
+      "references": [
+        {
+          "path": "the-next-decision/art/original/light5.png",
+          "sha256": "4ebef4660517299bcdd96c3d63723802632a4266ad0968150b64aa0f9285c0a3"
+        },
+        {
+          "path": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+          "sha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0"
+        }
+      ],
+      "light": "reader/assets/chapter-05.png",
+      "lightSha256": "6c79322b8c25a2f48441d366b876d789ed316edcc4963717197331d6fb75e91e",
+      "lightDimensions": [
+        1536,
+        1024
+      ],
+      "dark": "assets/chapter-art/dark/chapter-05.png",
+      "darkSha256": "2d00a3a12c0d3f668a911040b6dafa488856bdedd7aba596edd4c38dd504a03c",
+      "darkDimensions": [
+        1536,
+        1024
+      ],
+      "original": "art/original/dark5.png",
+      "originalSha256": "153cda5575b2adec1160d99d9813033be2868c1ab48ff95897f5e0e5486ef920",
+      "compositionReference": {
+        "path": "art/original/light5.png",
+        "sha256": "4ebef4660517299bcdd96c3d63723802632a4266ad0968150b64aa0f9285c0a3"
+      },
+      "styleReference": "publish-evidence-backed-handbook/assets/design-system/dark-illustration-reference.png",
+      "styleReferenceSha256": "960dedf14a56d562ba2bc2c2fe4646ca2dec6517be91210b43762812b615ede0",
+      "normalization": "magick INPUT -channel A -evaluate ThresholdBlack 0.5% -evaluate ThresholdWhite 98% +channel -strip PNG32:OUTPUT",
+      "outerBackground": "transparent",
+      "transparencyReview": {
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "foregroundBounds": [
+          180,
+          15,
+          1438,
+          1008
+        ],
+        "pageBackground": "#191918",
+        "review": "Inspected on reader charcoal. Open exterior, dark recesses and opaque highlights."
+      }
+    }
+  ]
+}

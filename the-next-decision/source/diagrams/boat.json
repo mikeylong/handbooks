@@ -1,0 +1,38 @@
+{
+  "id": "boat",
+  "title": "The four seconds before boarding",
+  "layout": "branch-actions",
+  "nodes": [
+    {
+      "id": "step1",
+      "label": "Watch the pier",
+      "detail": "Stop a runner but expose the ramp."
+    },
+    {
+      "id": "step2",
+      "label": "Wait by the boat",
+      "detail": "Board immediately and risk a hit."
+    },
+    {
+      "id": "step3",
+      "label": "Draw a shot",
+      "detail": "Feint a crossing to reveal a guard."
+    }
+  ],
+  "edges": [
+    {
+      "from": "wait",
+      "to": "step1"
+    },
+    {
+      "from": "wait",
+      "to": "step2"
+    },
+    {
+      "from": "wait",
+      "to": "step3"
+    }
+  ],
+  "textEquivalent": "Before boarding opens, the ramp team can watch the pier and leave the ramp exposed, wait by the boat for an immediate start, or draw fire to locate a guard.",
+  "markdownDiagram": "mermaid"
+}

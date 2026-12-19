@@ -1,0 +1,38 @@
+{
+  "id": "crossing",
+  "title": "Routes past the booth",
+  "layout": "branch-actions",
+  "nodes": [
+    {
+      "id": "step1",
+      "label": "Guard looks away",
+      "detail": "Sprint to reach the far door."
+    },
+    {
+      "id": "step2",
+      "label": "Guard holds",
+      "detail": "Follow the wall and cover the exit."
+    },
+    {
+      "id": "step3",
+      "label": "Guard out of sight",
+      "detail": "Send a scout to draw a shot."
+    }
+  ],
+  "edges": [
+    {
+      "from": "wait",
+      "to": "step1"
+    },
+    {
+      "from": "wait",
+      "to": "step2"
+    },
+    {
+      "from": "wait",
+      "to": "step3"
+    }
+  ],
+  "textEquivalent": "Sprint while the guard looks away. Under fire, use the wall and cover the exit. A scout can draw a shot to locate a guard hidden in the booth.",
+  "markdownDiagram": "mermaid"
+}

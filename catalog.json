@@ -3,6 +3,33 @@
   "publicGallery": "site/output/site",
   "books": [
     {
+      "id": "the-next-decision",
+      "title": "The Next Decision",
+      "directory": "the-next-decision",
+      "status": "published",
+      "pages": 39,
+      "source": "source/build_handbook.py",
+      "pdf": "output/pdf/the-next-decision-v1.0.0-2026-12-19-daytime-r1.pdf",
+      "pdfSha256": "2e9cc2e73a114ac098873d20eb5d07a4babe0c07e14284f57e7109c7cf789685",
+      "version": "1.0.0",
+      "repository": "https://github.com/mikeylong/handbooks",
+      "publicUrl": "https://handbooks.surfaces.systems/the-next-decision/",
+      "editionUrl": "https://handbooks.surfaces.systems/the-next-decision/editions/v1.0.0/",
+      "coverPlaceholder": "{{THE_NEXT_DECISION_COVER}}",
+      "build": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "validate": [
+        [
+          "npm",
+          "run",
+          "validate"
+        ]
+      ]
+    },
+    {
       "id": "software-security",
       "title": "Software Security",
       "directory": "software-security",
@@ -252,6 +279,7 @@
     "ai-consulting": "1.0.4",
     "claude-design": "2.1.6",
     "ai-native-organization": "1.1.4",
-    "software-security": "1.0.1"
+    "software-security": "1.0.1",
+    "the-next-decision": "1.0.0"
   }
 }

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "book": "the-next-decision",
+  "title": "The Next Decision",
+  "version": "1.0.0",
+  "date": "2026-12-19",
+  "pdf": "output/pdf/the-next-decision-v1.0.0-2026-12-19-daytime-r1.pdf",
+  "sha256": "2e9cc2e73a114ac098873d20eb5d07a4babe0c07e14284f57e7109c7cf789685",
+  "pages": 39,
+  "variants": [
+    {
+      "theme": "light",
+      "displayName": "Daytime version",
+      "appearanceRevision": 1,
+      "approvalStatus": "approved",
+      "path": "the-next-decision/output/pdf/the-next-decision-v1.0.0-2026-12-19-daytime-r1.pdf",
+      "publicUrl": "/the-next-decision/editions/v1.0.0/the-next-decision-v1.0.0-2026-12-19-daytime-r1.pdf",
+      "downloadFilename": "the-next-decision-v1.0.0-2026-12-19-daytime-r1.pdf",
+      "sha256": "2e9cc2e73a114ac098873d20eb5d07a4babe0c07e14284f57e7109c7cf789685",
+      "bytes": 5515315,
+      "pages": 39,
+      "pageMap": {
+        "path": "the-next-decision/qa/page-map-light.json",
+        "sha256": "19d1c4751160959734b493aa61810d36df10c3ff9c5faef22135cc5fa343c969"
+      },
+      "appearanceDate": "2026-12-19"
+    },
+    {
+      "theme": "dark",
+      "displayName": "Late night version",
+      "appearanceRevision": 1,
+      "approvalStatus": "approved",
+      "path": "the-next-decision/output/pdf/the-next-decision-v1.0.0-2026-12-19-late-night-r1.pdf",
+      "publicUrl": "/the-next-decision/editions/v1.0.0/the-next-decision-v1.0.0-2026-12-19-late-night-r1.pdf",
+      "downloadFilename": "the-next-decision-v1.0.0-2026-12-19-late-night-r1.pdf",
+      "sha256": "d5233c14f0e8f7535cf9b738574dbfa3aedb247a92248573ee4e5aa4d18b265c",
+      "bytes": 9719362,
+      "pages": 39,
+      "pageMap": {
+        "path": "the-next-decision/qa/page-map-dark.json",
+        "sha256": "609a1e99288f34cf96c98d714d174524fc60d3cef278f7c313b4bdb53cc93731"
+      },
+      "proof": {
+        "parity": {
+          "path": "the-next-decision/qa/parity.json",
+          "sha256": "c2158b8b8f2a518ddfb25e12f83111e7e1132aaeb399401066d79b1e1cce6cb7"
+        },
+        "visualApproval": {
+          "status": "approved",
+          "sha256": "d5233c14f0e8f7535cf9b738574dbfa3aedb247a92248573ee4e5aa4d18b265c",
+          "date": "2026-12-19",
+          "version": "1.0.0",
+          "baseline": null,
+          "authority": "Michael Long authorized publication of The Next Decision, first edition.",
+          "review": "the-next-decision/releases/v1.0.0/visual-review.md"
+        }
+      },
+      "appearanceDate": "2026-12-19"
+    }
+  ]
+}
