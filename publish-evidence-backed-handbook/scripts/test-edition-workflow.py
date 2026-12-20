@@ -52,14 +52,9 @@ def main() -> None:
     output = safe_output_file(args.output, "Output") if args.output else None
     page_role_regression = json.loads(run([sys.executable, str(SCRIPTS / "test-edition-page-roles.py")]).stdout)
 
-    build_base = [
-        sys.executable,
-        str(SCRIPTS / "build-specimen.py"),
-        "--changelog-mode",
-        "omit",
-    ]
+    build_base = [sys.executable, str(SCRIPTS / "build-specimen.py")]
     if args.browser:
-        build_base[2:2] = ["--browser", args.browser]
+        build_base.extend(["--browser", args.browser])
     if args.disable_browser_sandbox:
         build_base.append("--disable-browser-sandbox")
 
@@ -69,31 +64,37 @@ def main() -> None:
         candidate_pdf = temp / "candidate.pdf"
         previous_map = temp / "previous-page-map.json"
         candidate_map = temp / "candidate-page-map.json"
-        for pdf, page_map in ((previous_pdf, previous_map), (candidate_pdf, candidate_map)):
-            run(build_base + ["--output", str(pdf), "--page-map-output", str(page_map)])
+        included_pdf = temp / "included.pdf"
+        included_map = temp / "included-page-map.json"
+        for mode, pdf, page_map in (
+            ("omit", previous_pdf, previous_map),
+            ("omit", candidate_pdf, candidate_map),
+            ("include", included_pdf, included_map),
+        ):
+            run(build_base + [
+                "--changelog-mode", mode,
+                "--output", str(pdf),
+                "--page-map-output", str(page_map),
+            ])
+
+        def compare_to_candidate(
+            pdf: Path, page_map: Path, destination: Path, *, same_source: bool
+        ) -> dict[str, Any]:
+            command = [
+                sys.executable, str(SCRIPTS / "compare-editions.py"),
+                "--previous-pdf", str(pdf),
+                "--candidate-pdf", str(candidate_pdf),
+                "--previous-page-map", str(page_map),
+                "--candidate-page-map", str(candidate_map),
+                "--output-dir", str(destination),
+            ]
+            if same_source:
+                command.extend(["--previous-source", str(SOURCE), "--candidate-source", str(SOURCE)])
+            run(command)
+            return load(destination / "edition-diff.json")
 
         comparison = temp / "comparison"
-        run(
-            [
-                sys.executable,
-                str(SCRIPTS / "compare-editions.py"),
-                "--previous-pdf",
-                str(previous_pdf),
-                "--candidate-pdf",
-                str(candidate_pdf),
-                "--previous-source",
-                str(SOURCE),
-                "--candidate-source",
-                str(SOURCE),
-                "--previous-page-map",
-                str(previous_map),
-                "--candidate-page-map",
-                str(candidate_map),
-                "--output-dir",
-                str(comparison),
-            ]
-        )
-        identical_diff = load(comparison / "edition-diff.json")
+        identical_diff = compare_to_candidate(previous_pdf, previous_map, comparison, same_source=True)
         if identical_diff["summary"] != UNCHANGED_SUMMARY:
             raise SystemExit("Identical unchanged fixtures were classified as changed")
 
@@ -221,30 +222,30 @@ def main() -> None:
         if not any("forbids changelog pages" in item for item in negative_validation["failures"]):
             raise SystemExit("Negative gate did not identify the prohibited changelog page")
 
+        # Hold the source and renderer constant so only the changelog and its navigation change.
         circular_comparison = temp / "circular-comparison"
-        run(
-            [
-                sys.executable,
-                str(SCRIPTS / "compare-editions.py"),
-                "--previous-pdf",
-                str(SPECIMEN),
-                "--candidate-pdf",
-                str(candidate_pdf),
-                "--previous-page-map",
-                str(SPECIMEN_MAP),
-                "--candidate-page-map",
-                str(candidate_map),
-                "--output-dir",
-                str(circular_comparison),
-            ]
-        )
-        circular_diff = load(circular_comparison / "edition-diff.json")
-        if circular_diff["summary"] != UNCHANGED_SUMMARY:
+        circular_diff = compare_to_candidate(included_pdf, included_map, circular_comparison, same_source=True)
+        before, after = circular_diff["previous"], circular_diff["candidate"]
+        if (
+            before["ignoredChangelogPages"] != [before["pages"]]
+            or after["ignoredChangelogPages"]
+            or before["pages"] != after["pages"] + 1
+        ):
+            raise SystemExit("Expected removal of exactly one final changelog page")
+        if circular_diff["readerFacingContentChanged"] or circular_diff["summary"] != UNCHANGED_SUMMARY:
             raise SystemExit("Removing derivative changelog surfaces caused a circular change decision")
-        if not circular_diff["comparisons"]["rawPdfTextChanged"]:
+        raw_bytes = (circular_comparison / "exact-pdf-text.patch").stat().st_size
+        if not circular_diff["comparisons"]["rawPdfTextChanged"] or not raw_bytes:
             raise SystemExit("Circular regression fixture did not preserve the raw exact diff")
         if (circular_comparison / "reader-facing-content.patch").stat().st_size != 0:
             raise SystemExit("Derivative changelog removal leaked into the substantive patch")
+
+        # The frozen specimen also loses real cover text. It must still trigger a change.
+        historical_comparison = temp / "historical-comparison"
+        historical_diff = compare_to_candidate(SPECIMEN, SPECIMEN_MAP, historical_comparison, same_source=False)
+        cover_patch = (historical_comparison / "reader-facing-content.patch").read_text(encoding="utf-8")
+        if not historical_diff["readerFacingContentChanged"] or "-CANONICAL REFERENCE" not in cover_patch.splitlines():
+            raise SystemExit("Removing the changelog concealed a genuine change to the historical cover")
 
         changed_diff_path = temp / "changed-diff.json"
         changed_ledger_path = temp / "changed-ledger.json"
@@ -332,7 +333,8 @@ def main() -> None:
                 "firstEditionDecisionValidation": load(first_edition_validation_path)["status"],
                 "staleChangelogArtifactRejected": stale_decision["status"] == "failed",
                 "mismatchedCandidateRejected": negative_validation["status"] == "failed",
-                "derivativeRemovalRawDiffBytes": (circular_comparison / "exact-pdf-text.patch").stat().st_size,
+                "historicalCoverChangeDetected": historical_diff["readerFacingContentChanged"],
+                "derivativeRemovalRawDiffBytes": raw_bytes,
                 "derivativeRemovalSubstantiveDiffBytes": (circular_comparison / "reader-facing-content.patch").stat().st_size,
                 "derivativeRemovalDecision": circular_diff["summary"],
                 "changedCandidateValidation": load(changed_validation_path)["status"],
