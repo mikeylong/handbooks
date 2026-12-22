@@ -1,34 +1,52 @@
 {
   "id": "dock",
-  "title": "Follow the first east runner",
-  "layout": "ordered-sequence",
+  "layout": "quantitative",
+  "kind": "schematic",
+  "width": 360,
+  "height": 204,
+  "title": "Two routes from the seam",
+  "textEquivalent": "East runs from the truck to the seam. The stair leads through the door, up the first steps and around the bend to the landing. The dock passes the crates. Both routes reach the sheltered fork. West crosses a separate stripe on the approach to the roof above the ticket window. X marks the screen position between the roof and the first steps.",
   "nodes": [
-    {
-      "id": "step1",
-      "label": "Start the clock",
-      "detail": "Use the first frame with movement control."
-    },
-    {
-      "id": "step2",
-      "label": "Mark the first route",
-      "detail": "Record the first line crossed even on a retreat."
-    },
-    {
-      "id": "step3",
-      "label": "Classify the opening",
-      "detail": "Which came first, the runner’s shot, arrival at the fork or death?"
-    }
+    {"id": "stripe", "label": "Stripe", "x": 291, "y": 44, "bold": true},
+    {"id": "roof", "label": "Roof", "x": 146, "y": 44, "anchor": "end", "bold": true},
+    {"id": "screen", "label": "X", "x": 161, "y": 70, "anchor": "middle", "bold": true},
+    {"id": "panel", "label": "Screen", "x": 206, "y": 70},
+    {"id": "truck", "label": "Truck", "x": 8, "y": 130},
+    {"id": "seam", "label": "Seam", "x": 86, "y": 130, "bold": true},
+    {"id": "door", "label": "Door", "x": 78, "y": 84, "anchor": "middle"},
+    {"id": "steps", "label": "First steps", "x": 161, "y": 107, "anchor": "middle"},
+    {"id": "bend", "label": "Bend", "x": 222, "y": 84, "anchor": "middle"},
+    {"id": "landing", "label": "Landing", "x": 282, "y": 84, "anchor": "middle", "bold": true},
+    {"id": "dock", "label": "Dock", "x": 195, "y": 152, "anchor": "middle"},
+    {"id": "fork", "label": "Fork", "x": 330, "y": 130, "bold": true},
+    {"id": "crates", "label": "Crates", "x": 195, "y": 197, "anchor": "middle"}
   ],
   "edges": [
-    {
-      "from": "step1",
-      "to": "step2"
-    },
-    {
-      "from": "step2",
-      "to": "step3"
-    }
+    {"from": "stripe", "to": "roof", "points": [[280,40],[167,40]]},
+    {"from": "roof", "to": "screen", "points": [[161,44],[161,59]], "dashed": true, "arrow": false},
+    {"from": "screen", "to": "panel", "arrow": false},
+    {"from": "screen", "to": "steps", "points": [[161,74],[161,86]], "dashed": true},
+    {"from": "truck", "to": "seam", "points": [[41,126],[72,126]]},
+    {"from": "seam", "to": "door", "points": [[78,126],[78,90]], "arrow": false},
+    {"from": "door", "to": "steps", "points": [[78,90],[159,90]]},
+    {"from": "steps", "to": "bend", "points": [[161,90],[220,90]]},
+    {"from": "bend", "to": "landing", "points": [[222,90],[280,90]]},
+    {"from": "landing", "to": "fork", "points": [[282,90],[321,90],[321,120]]},
+    {"from": "seam", "to": "dock", "points": [[78,126],[78,160],[193,160]]},
+    {"from": "dock", "to": "fork", "points": [[195,160],[321,160],[321,132]]},
+    {"from": "crates", "to": "dock", "points": [[195,182],[195,166]], "dashed": true}
   ],
-  "textEquivalent": "Start when east can move. Keep the first route even if the runner turns back. Compare the runner’s first shot and arrival at the sheltered fork with the time of death.",
-  "markdownDiagram": "mermaid"
+  "marks": [
+    {"rect": [279,30,4,20], "fill": "paper"},
+    {"rect": [124,65,30,2], "fill": "ink"},
+    {"rect": [168,65,30,2], "fill": "ink"},
+    {"dot": [161,40,3]},
+    {"dot": [78,126,3]},
+    {"dot": [78,90,2]},
+    {"dot": [161,90,2]},
+    {"dot": [222,90,2]},
+    {"dot": [282,90,2]},
+    {"dot": [195,160,2]},
+    {"dot": [321,126,3]}
+  ]
 }

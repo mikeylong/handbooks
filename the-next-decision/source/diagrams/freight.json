@@ -1,0 +1,44 @@
+{
+  "id": "freight",
+  "layout": "quantitative",
+  "kind": "schematic",
+  "width": 360,
+  "height": 171,
+  "title": "Who can fire in the freight yard?",
+  "textEquivalent": "Both strips start at the gate. Each tick marks a tenth of a second. The guard can hit the sprinter from 1.2 to 3.8 seconds. The sprinter can fire back only from 3.6 to 3.8 and reaches the door at 4.0. Along the wall both can fire from 4.0 to 5.2. The runner reaches the door at 5.5.",
+  "nodes": [
+    {"id": "sprint", "label": "Sprint", "x": 10, "y": 69, "bold": true},
+    {"id": "short", "label": "0.2 s to reply", "x": 246, "y": 69, "anchor": "end"},
+    {"id": "fast", "label": "4.0 s", "x": 267, "y": 87},
+    {"id": "wall", "label": "Wall", "x": 10, "y": 110, "bold": true},
+    {"id": "long", "label": "1.2 s to reply", "x": 343, "y": 110, "anchor": "end"},
+    {"id": "slow", "label": "5.5 s", "x": 350, "y": 38, "anchor": "end"},
+    {"id": "hidden", "label": "Out of sight", "x": 31, "y": 157},
+    {"id": "guard", "label": "Guard alone", "x": 151, "y": 157},
+    {"id": "both", "label": "Both can fire", "x": 271, "y": 157}
+  ],
+  "edges": [
+    {"from": "sprint", "to": "fast"},
+    {"from": "sprint", "to": "short"},
+    {"from": "wall", "to": "slow"},
+    {"from": "wall", "to": "long"}
+  ],
+  "scale": {
+    "left": 10, "right": 350, "maximum": 5.5, "top": 44, "step": 0.1,
+    "ticks": [0, 1, 2, 3, 4, 5],
+    "portable": {
+      "rows": ["sprint", "wall"],
+      "legend": {"paper": [".", "hidden"], "hatch": ["x", "guard"], "ink": ["=", "both"]}
+    },
+    "guides": [{"value": 4, "to": 115}, {"value": 5.5, "to": 115}],
+    "rows": [
+      {"y": 74, "height": 18, "spans": [[0, 1.2, "paper"], [1.2, 3.6, "hatch"], [3.6, 3.8, "ink"], [3.8, 4, "paper"]]},
+      {"y": 115, "height": 18, "spans": [[0, 4, "paper"], [4, 5.2, "ink"], [5.2, 5.5, "paper"]]}
+    ]
+  },
+  "marks": [
+    {"rect": [10, 147, 15, 12], "fill": "paper"},
+    {"rect": [130, 147, 15, 12], "fill": "hatch"},
+    {"rect": [250, 147, 15, 12], "fill": "ink"}
+  ]
+}

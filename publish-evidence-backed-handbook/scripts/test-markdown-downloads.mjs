@@ -97,3 +97,15 @@ assert.ok(readerMarkdown(concept,edition).markdown.includes('**Outcome loop**\n\
 assert.ok(!readerMarkdown(concept,edition).markdown.includes('Drawing labels'));
 assert.throws(()=>readerMarkdown(concept.replace('data-text-equivalent="The team delegates bounded work and reviews the evidence."',''),edition),/text equivalent/);
 console.log('Concept diagrams preserve their accessible text equivalent in Markdown.');
+
+// Reconstruct the portable graph only from labels found in the authored drawing.
+const graphMarkup=concept.replace('<div aria-hidden="true">Drawing labels</div>','<svg aria-hidden="true"><text>Raw</text><text>Approved</text><text>Returned</text></svg>')
+ .replace('data-diagram-title=',`data-chart-kind="schematic" data-markdown-graph='{"labels":["Raw","Approved","Returned"],"edges":[[0,1,"arrow"],[1,2,"dashed"],[2,0,"line"]]}' data-diagram-title=`);
+const schematic=readerMarkdown(graphMarkup,edition).markdown;
+assert.ok(schematic.includes('```mermaid\nflowchart TD\nn0["Raw"]\nn1["Approved"]\nn2["Returned"]\nn0 --> n1\nn1 -.-> n2\nn2 --- n0\n```'));
+assert.throws(()=>readerMarkdown(graphMarkup.replace('<text>Raw','<text>New'),edition),/labels must match/);
+assert.throws(()=>readerMarkdown(graphMarkup.replace('[0,1,"arrow"]','[0,3,"arrow"]'),edition),/Invalid schematic edge/);
+assert.throws(()=>readerMarkdown(graphMarkup.replace('"dashed"','"unsupported"'),edition),/Invalid schematic edge/);
+console.log('Schematic nodes and relationships verified against visible graph labels.');
+const strips=graphMarkup.replace('{"labels":','{"strips":"A ...xx\\nB ...==","labels":');
+assert.ok(readerMarkdown(strips,edition).markdown.includes('```text\nA ...xx\nB ...==\n```'));

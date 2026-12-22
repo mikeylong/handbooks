@@ -75,15 +75,29 @@ export function readerMarkdown(html,edition){
   if(has(n,'reader-concept-diagram')){
    if(!n.attrs['data-diagram-title']||!n.attrs['data-text-equivalent'])throw Error('Concept diagram lacks text equivalent');
    const caption='\n\n**'+esc(n.attrs['data-diagram-title'])+'**\n\n'+esc(n.attrs['data-text-equivalent'])+'\n\n';
+   const node=(id,s)=>{
+    if(/[\r\n]/.test(s))throw Error('Expected a single-line diagram label');
+    return id+'["'+s.replace(/["<>&#`]/g,c=>'#'+c.codePointAt(0)+';')+'"]';
+   };
+   if(n.attrs['data-chart-kind']==='schematic'){
+    const {labels,edges,strips}=JSON.parse(n.attrs['data-markdown-graph']??'{}');
+    const visible=new Set(descendants(n,'text').map(plain));
+    if(!Array.isArray(labels)||!Array.isArray(edges)||!edges.length||labels.some(s=>typeof s!=='string'||!s.trim()||!visible.has(s)))
+     throw Error('Schematic labels must match the drawing');
+    const used=new Set(),links=edges.map(([a,b,style])=>{
+     if(![a,b].every(i=>Number.isInteger(i)&&i>=0&&i<labels.length)||!['arrow','dashed','line'].includes(style))
+      throw Error('Invalid schematic edge');
+     used.add(a);used.add(b);
+     return 'n'+a+' '+({arrow:'-->',dashed:'-.->',line:'---'})[style]+' n'+b;
+    });
+    const graph=['flowchart TD',...labels.flatMap((s,i)=>used.has(i)?[node('n'+i,s)]:[]),...links];
+    return caption+(strips?codeBlock(strips,'text'):'')+codeBlock(graph.join('\n'),'mermaid');
+   }
    if(n.attrs['data-markdown-diagram']!=='mermaid')return caption;
    // Only opt-in graphs whose edges are fixed by the shared layout.
    const branch=has(n,'branch-actions'),sequence=has(n,'ordered-sequence');
    const labels=descendants(n,'li').filter(x=>'data-diagram-node' in x.attrs).map(x=>plain(descendants(x,'strong')[0]).trim());
    if(branch===sequence||labels.length<2||labels.some(s=>!s))throw Error('Unsupported portable concept diagram');
-   const node=(id,s)=>{
-    if(/[\r\n]/.test(s))throw Error('Expected a single-line diagram label');
-    return id+'["'+s.replace(/["<>&#`]/g,c=>'#'+c.codePointAt(0)+';')+'"]';
-   };
    const graph=['flowchart TD'];
    if(branch)graph.push(node('root',n.attrs['data-diagram-title']));
    labels.forEach((label,i)=>{
