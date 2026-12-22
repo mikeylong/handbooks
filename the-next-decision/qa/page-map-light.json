@@ -5,24 +5,24 @@
   "edition": {
     "id": "the-next-decision",
     "title": "The Next Decision",
-    "version": "1.0.0",
-    "date": "2026-12-19"
+    "version": "2.0.0",
+    "date": "2026-12-21"
   },
-  "sha256": "2e9cc2e73a114ac098873d20eb5d07a4babe0c07e14284f57e7109c7cf789685",
-  "pdfSha256": "2e9cc2e73a114ac098873d20eb5d07a4babe0c07e14284f57e7109c7cf789685",
-  "bytes": 5515315,
+  "sha256": "a9d3bb0104f64099e12be543e54deae54b7100b514c336b7ad353a467013ef10",
+  "pdfSha256": "a9d3bb0104f64099e12be543e54deae54b7100b514c336b7ad353a467013ef10",
+  "bytes": 4486533,
   "pageNumbering": "pdfPage and page are one-based; folio is the measured PDF page label",
   "measurement": {
     "runtime": "pypdf; shared validate-pdf.py raster_image_paints and required_raster_illustration_report",
     "identity": {
       "title": "The Next Decision \u00b7 Daytime version",
-      "coverVersion": "1.0.0",
+      "coverVersion": "2.0.0",
       "coverDatePrecision": "day",
-      "subject": "Content edition 1.0.0 \u00b7 2026-12-19 \u00b7 PDF appearance revision 1"
+      "subject": "Content edition 2.0.0 \u00b7 2026-12-21 \u00b7 PDF appearance revision 1"
     },
-    "chapterCount": 5,
-    "requiredRasterIllustrationPages": 5,
-    "rasterImagePaints": 5,
+    "chapterCount": 4,
+    "requiredRasterIllustrationPages": 4,
+    "rasterImagePaints": 4,
     "limitations": "Measured structural/edition/illustration evidence only; not candidate validation or visual approval."
   },
   "pages": [
@@ -64,7 +64,7 @@
         420.0,
         594.96
       ],
-      "textCharacters": 992,
+      "textCharacters": 1005,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
@@ -91,7 +91,7 @@
         420.0,
         594.96
       ],
-      "textCharacters": 290,
+      "textCharacters": 365,
       "rasterImagePaints": [],
       "outlineDestinations": []
     },
@@ -112,7 +112,7 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1017,
+      "textCharacters": 1488,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
@@ -124,19 +124,19 @@
       "readerVisuals": [
         {
           "kind": "table",
-          "bounds": [
-            36,
-            129,
-            384,
-            325
-          ],
           "headers": [
-            "Symptom",
+            "What you heard",
             "Check first"
           ],
           "row": [
-            "One opening",
-            "New jumps"
+            "We called it clear.",
+            "The last good look"
+          ],
+          "bounds": [
+            36,
+            130,
+            384,
+            496
           ]
         }
       ]
@@ -144,6 +144,181 @@
     {
       "pdfPage": 5,
       "page": 5,
+      "folio": "v",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1481,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Reading from the start",
+          "pdfPage": 5,
+          "depth": 1
+        }
+      ],
+      "readerVisuals": [
+        {
+          "kind": "table",
+          "headers": [
+            "What you heard",
+            "Check first"
+          ],
+          "row": [
+            "Everyone camps",
+            "The first possible"
+          ],
+          "bounds": [
+            36,
+            41,
+            384,
+            301
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "page": 6,
+      "folio": "vi",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1126,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Your first investigation",
+          "pdfPage": 6,
+          "depth": 0
+        },
+        {
+          "title": "Swap ends",
+          "pdfPage": 6,
+          "depth": 1
+        }
+      ],
+      "readerVisuals": [
+        {
+          "kind": "table",
+          "headers": [
+            "First race",
+            "Second race"
+          ],
+          "row": [
+            "I win by",
+            "I win by"
+          ],
+          "bounds": [
+            36,
+            364,
+            384,
+            419
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "page": 7,
+      "folio": "vii",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1386,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Move one thing",
+          "pdfPage": 7,
+          "depth": 1
+        },
+        {
+          "title": "How much can you find out tonight?",
+          "pdfPage": 7,
+          "depth": 1
+        }
+      ],
+      "readerVisuals": [
+        {
+          "kind": "table",
+          "headers": [
+            "A useful job",
+            "What to save"
+          ],
+          "row": [
+            "Find the quickest",
+            "Whether the other"
+          ],
+          "bounds": [
+            36,
+            385,
+            384,
+            503
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "page": 8,
+      "folio": "viii",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 645,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "One change for the next build",
+          "pdfPage": 8,
+          "depth": 0
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "page": 9,
       "folio": "1",
       "role": "chapter-opener",
       "mediaBox": [
@@ -158,17 +333,17 @@
         420.0,
         594.96
       ],
-      "textCharacters": 139,
+      "textCharacters": 189,
       "rasterImagePaints": [
         {
-          "page": 5,
-          "name": "/FormXob.fa3999ca8aae02a59d6ed4993c27f8e6",
-          "object": "64 0",
+          "page": 9,
+          "name": "/FormXob.b03a9cff59810cfb71eb0e717bc1486b",
+          "object": "168 0",
           "bounds": [
             62.59842,
-            223.65922,
+            212.89422000000002,
             357.40151999999995,
-            420.19462000000004
+            409.42962
           ],
           "width": 1536,
           "height": 1024,
@@ -182,13 +357,13 @@
       ],
       "outlineDestinations": [
         {
-          "title": "1. Movement and first contact",
-          "pdfPage": 5,
+          "title": "1. The last chance to turn",
+          "pdfPage": 9,
           "depth": 0
         }
       ],
       "chapter": 1,
-      "section": "1. Movement and first contact",
+      "section": "1. The last chance to turn",
       "requiredRasterIllustration": {
         "paintCount": 1,
         "minimumEffectivePpi": 240,
@@ -196,8 +371,8 @@
       }
     },
     {
-      "pdfPage": 6,
-      "page": 6,
+      "pdfPage": 10,
+      "page": 10,
       "folio": "2",
       "role": "body",
       "mediaBox": [
@@ -212,19 +387,38 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1319,
+      "textCharacters": 1296,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "01 \u00b7 Retest the map after a new move",
-          "pdfPage": 6,
+          "title": "Four runners at the same door",
+          "pdfPage": 10,
           "depth": 1
+        }
+      ],
+      "readerVisuals": [
+        {
+          "kind": "table",
+          "headers": [
+            "What you learn",
+            "What to try"
+          ],
+          "row": [
+            "They thought it was locked.",
+            "Give it the handle"
+          ],
+          "bounds": [
+            36,
+            245,
+            384,
+            371
+          ]
         }
       ]
     },
     {
-      "pdfPage": 7,
-      "page": 7,
+      "pdfPage": 11,
+      "page": 11,
       "folio": "3",
       "role": "body",
       "mediaBox": [
@@ -239,19 +433,38 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1320,
+      "textCharacters": 1441,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "02 \u00b7 Time the exposed part of the trip",
-          "pdfPage": 7,
+          "title": "Whose decision was it?",
+          "pdfPage": 11,
           "depth": 1
+        }
+      ],
+      "readerVisuals": [
+        {
+          "kind": "table",
+          "headers": [
+            "Question",
+            "At the truck"
+          ],
+          "row": [
+            "What could they do?",
+            "Stay up, reload"
+          ],
+          "bounds": [
+            36,
+            181,
+            384,
+            305
+          ]
         }
       ]
     },
     {
-      "pdfPage": 8,
-      "page": 8,
+      "pdfPage": 12,
+      "page": 12,
       "folio": "4",
       "role": "body",
       "mediaBox": [
@@ -266,19 +479,34 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1248,
+      "textCharacters": 1015,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "03 \u00b7 Separate fights that start together",
-          "pdfPage": 8,
+          "title": "Work back from the shutter",
+          "pdfPage": 12,
           "depth": 1
+        }
+      ],
+      "readerVisuals": [
+        {
+          "kind": "diagram",
+          "labels": [
+            "Last start",
+            "Lamp"
+          ],
+          "bounds": [
+            36,
+            161,
+            384,
+            314
+          ]
         }
       ]
     },
     {
-      "pdfPage": 9,
-      "page": 9,
+      "pdfPage": 13,
+      "page": 13,
       "folio": "5",
       "role": "body",
       "mediaBox": [
@@ -293,19 +521,51 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1069,
+      "textCharacters": 1068,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "04 \u00b7 Watch who turns to cover the flank",
-          "pdfPage": 9,
+          "title": "The cost of finding out",
+          "pdfPage": 13,
           "depth": 1
+        }
+      ],
+      "readerVisuals": [
+        {
+          "kind": "diagram",
+          "labels": [
+            "Sprint",
+            "Wall"
+          ],
+          "bounds": [
+            36,
+            160,
+            384,
+            334
+          ]
+        },
+        {
+          "kind": "table",
+          "headers": [
+            "Route",
+            "Trip"
+          ],
+          "row": [
+            "Sprint",
+            "4.0 s"
+          ],
+          "bounds": [
+            36,
+            345,
+            384,
+            399
+          ]
         }
       ]
     },
     {
-      "pdfPage": 10,
-      "page": 10,
+      "pdfPage": 14,
+      "page": 14,
       "folio": "6",
       "role": "body",
       "mediaBox": [
@@ -320,51 +580,13 @@
         420.0,
         594.96
       ],
-      "textCharacters": 982,
+      "textCharacters": 822,
       "rasterImagePaints": [],
-      "outlineDestinations": [
-        {
-          "title": "Crossing the freight yard",
-          "pdfPage": 10,
-          "depth": 1
-        }
-      ],
-      "readerVisuals": [
-        {
-          "kind": "table",
-          "bounds": [
-            36,
-            140,
-            384,
-            196
-          ],
-          "headers": [
-            "Route",
-            "Trip"
-          ],
-          "row": [
-            "Straight sprint",
-            "4.0 s"
-          ]
-        },
-        {
-          "kind": "diagram",
-          "bounds": [
-            36,
-            252,
-            384,
-            380
-          ],
-          "labels": [
-            "Guard holds",
-            "Guard out of sight"
-          ]
-        }
-      ]
+      "outlineDestinations": []
     },
     {
-      "pdfPage": 11,
-      "page": 11,
+      "pdfPage": 15,
+      "page": 15,
       "folio": "7",
       "role": "chapter-opener",
       "mediaBox": [
@@ -379,17 +601,17 @@
         420.0,
         594.96
       ],
-      "textCharacters": 159,
+      "textCharacters": 258,
       "rasterImagePaints": [
         {
-          "page": 11,
+          "page": 15,
           "name": "/FormXob.58ba3deb241011f247a38759a745c937",
-          "object": "73 0",
+          "object": "120 0",
           "bounds": [
             62.59842,
-            223.65922,
+            257.00922,
             357.40151999999995,
-            420.19462000000004
+            453.54462
           ],
           "width": 1536,
           "height": 1024,
@@ -403,13 +625,13 @@
       ],
       "outlineDestinations": [
         {
-          "title": "2. Exits, routes and landmarks",
-          "pdfPage": 11,
+          "title": "2. After both teams know the play",
+          "pdfPage": 15,
           "depth": 0
         }
       ],
       "chapter": 2,
-      "section": "2. Exits, routes and landmarks",
+      "section": "2. After both teams know the play",
       "requiredRasterIllustration": {
         "paintCount": 1,
         "minimumEffectivePpi": 240,
@@ -417,8 +639,8 @@
       }
     },
     {
-      "pdfPage": 12,
-      "page": 12,
+      "pdfPage": 16,
+      "page": 16,
       "folio": "8",
       "role": "body",
       "mediaBox": [
@@ -433,19 +655,19 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1194,
+      "textCharacters": 1295,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "05 \u00b7 Protect the first choice after spawn",
-          "pdfPage": 12,
+          "title": "What the wheel gives away",
+          "pdfPage": 16,
           "depth": 1
         }
       ]
     },
     {
-      "pdfPage": 13,
-      "page": 13,
+      "pdfPage": 17,
+      "page": 17,
       "folio": "9",
       "role": "body",
       "mediaBox": [
@@ -460,19 +682,38 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1310,
+      "textCharacters": 1299,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "06 \u00b7 Check the same play from both starts",
-          "pdfPage": 13,
+          "title": "The fifth trip to the ford",
+          "pdfPage": 17,
           "depth": 1
+        }
+      ],
+      "readerVisuals": [
+        {
+          "kind": "table",
+          "headers": [
+            "Last round",
+            "A play to try"
+          ],
+          "row": [
+            "One stayed behind.",
+            "Send two across"
+          ],
+          "bounds": [
+            36,
+            181,
+            384,
+            280
+          ]
         }
       ]
     },
     {
-      "pdfPage": 14,
-      "page": 14,
+      "pdfPage": 18,
+      "page": 18,
       "folio": "10",
       "role": "body",
       "mediaBox": [
@@ -487,21 +728,26 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1250,
+      "textCharacters": 1448,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "07 \u00b7 Change the risk along each route",
-          "pdfPage": 14,
+          "title": "The guest who knows where to go",
+          "pdfPage": 18,
+          "depth": 1
+        },
+        {
+          "title": "What a call is worth next round",
+          "pdfPage": 18,
           "depth": 1
         }
       ]
     },
     {
-      "pdfPage": 15,
-      "page": 15,
+      "pdfPage": 19,
+      "page": 19,
       "folio": "11",
-      "role": "body",
+      "role": "chapter-opener",
       "mediaBox": [
         0.0,
         0.0,
@@ -514,19 +760,46 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1293,
-      "rasterImagePaints": [],
+      "textCharacters": 176,
+      "rasterImagePaints": [
+        {
+          "page": 19,
+          "name": "/FormXob.a18a6c2b972d0ef9ca1666a395b0e53b",
+          "object": "273 0",
+          "bounds": [
+            62.59842,
+            212.89422000000002,
+            357.40151999999995,
+            409.42962
+          ],
+          "width": 1536,
+          "height": 1024,
+          "xPpi": 375.14,
+          "yPpi": 375.14,
+          "hasSMask": false,
+          "hasMask": false,
+          "isImageMask": false,
+          "opaque": true
+        }
+      ],
       "outlineDestinations": [
         {
-          "title": "08 \u00b7 Give each map a memorable problem",
-          "pdfPage": 15,
-          "depth": 1
+          "title": "3. When to leave it alone",
+          "pdfPage": 19,
+          "depth": 0
         }
-      ]
+      ],
+      "chapter": 3,
+      "section": "3. When to leave it alone",
+      "requiredRasterIllustration": {
+        "paintCount": 1,
+        "minimumEffectivePpi": 240,
+        "requireOpaque": true
+      }
     },
     {
-      "pdfPage": 16,
-      "page": 16,
+      "pdfPage": 20,
+      "page": 20,
       "folio": "12",
       "role": "body",
       "mediaBox": [
@@ -541,40 +814,34 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1021,
+      "textCharacters": 648,
       "rasterImagePaints": [],
-      "outlineDestinations": [
-        {
-          "title": "Reading a side swap",
-          "pdfPage": 16,
-          "depth": 1
-        }
-      ],
+      "outlineDestinations": [],
       "readerVisuals": [
         {
           "kind": "table",
-          "bounds": [
-            36,
-            125,
-            384,
-            216
-          ],
           "headers": [
-            "Team",
-            "Start"
+            "What you wanted",
+            "Where to look"
           ],
           "row": [
-            "Blue",
-            "Arch"
+            "Risk a shortcut",
+            "Take the long way."
+          ],
+          "bounds": [
+            36,
+            65,
+            384,
+            173
           ]
         }
       ]
     },
     {
-      "pdfPage": 17,
-      "page": 17,
+      "pdfPage": 21,
+      "page": 21,
       "folio": "13",
-      "role": "chapter-opener",
+      "role": "body",
       "mediaBox": [
         0.0,
         0.0,
@@ -587,46 +854,24 @@
         420.0,
         594.96
       ],
-      "textCharacters": 177,
-      "rasterImagePaints": [
-        {
-          "page": 17,
-          "name": "/FormXob.b03a9cff59810cfb71eb0e717bc1486b",
-          "object": "95 0",
-          "bounds": [
-            62.59842,
-            223.65922,
-            357.40151999999995,
-            420.19462000000004
-          ],
-          "width": 1536,
-          "height": 1024,
-          "xPpi": 375.14,
-          "yPpi": 375.14,
-          "hasSMask": false,
-          "hasMask": false,
-          "isImageMask": false,
-          "opaque": true
-        }
-      ],
+      "textCharacters": 951,
+      "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "3. Events and combat timing",
-          "pdfPage": 17,
-          "depth": 0
+          "title": "The last player around the corner",
+          "pdfPage": 21,
+          "depth": 1
+        },
+        {
+          "title": "Jumping off the ledge",
+          "pdfPage": 21,
+          "depth": 1
         }
-      ],
-      "chapter": 3,
-      "section": "3. Events and combat timing",
-      "requiredRasterIllustration": {
-        "paintCount": 1,
-        "minimumEffectivePpi": 240,
-        "requireOpaque": true
-      }
+      ]
     },
     {
-      "pdfPage": 18,
-      "page": 18,
+      "pdfPage": 22,
+      "page": 22,
       "folio": "14",
       "role": "body",
       "mediaBox": [
@@ -641,19 +886,19 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1260,
+      "textCharacters": 1064,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "09 \u00b7 Make the event change a plan",
-          "pdfPage": 18,
+          "title": "The trip just to talk",
+          "pdfPage": 22,
           "depth": 1
         }
       ]
     },
     {
-      "pdfPage": 19,
-      "page": 19,
+      "pdfPage": 23,
+      "page": 23,
       "folio": "15",
       "role": "body",
       "mediaBox": [
@@ -668,19 +913,38 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1270,
+      "textCharacters": 1380,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "10 \u00b7 Find the cheapest useful effect",
-          "pdfPage": 19,
+          "title": "The last order in a shared kitchen",
+          "pdfPage": 23,
           "depth": 1
+        }
+      ],
+      "readerVisuals": [
+        {
+          "kind": "table",
+          "headers": [
+            "What ran out",
+            "Change one rule"
+          ],
+          "row": [
+            "Time on the ticket",
+            "Extend the order"
+          ],
+          "bounds": [
+            36,
+            181,
+            384,
+            271
+          ]
         }
       ]
     },
     {
-      "pdfPage": 20,
-      "page": 20,
+      "pdfPage": 24,
+      "page": 24,
       "folio": "16",
       "role": "body",
       "mediaBox": [
@@ -695,19 +959,19 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1238,
+      "textCharacters": 1095,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "11 \u00b7 Separate aim time from survival time",
-          "pdfPage": 20,
+          "title": "How soon to send help",
+          "pdfPage": 24,
           "depth": 1
         }
       ]
     },
     {
-      "pdfPage": 21,
-      "page": 21,
+      "pdfPage": 25,
+      "page": 25,
       "folio": "17",
       "role": "body",
       "mediaBox": [
@@ -722,81 +986,20 @@
         420.0,
         594.96
       ],
-      "textCharacters": 891,
+      "textCharacters": 1001,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "A shutter at the depot",
-          "pdfPage": 21,
+          "title": "The round they'd play again",
+          "pdfPage": 25,
           "depth": 1
-        }
-      ],
-      "readerVisuals": [
-        {
-          "kind": "diagram",
-          "bounds": [
-            36,
-            123,
-            384,
-            293
-          ],
-          "labels": [
-            "Motor starts",
-            "Last safe start"
-          ]
         }
       ]
     },
     {
-      "pdfPage": 22,
-      "page": 22,
+      "pdfPage": 26,
+      "page": 26,
       "folio": "18",
-      "role": "body",
-      "mediaBox": [
-        0.0,
-        0.0,
-        420.0,
-        594.96
-      ],
-      "cropBox": [
-        0.0,
-        0.0,
-        420.0,
-        594.96
-      ],
-      "textCharacters": 1171,
-      "rasterImagePaints": [],
-      "outlineDestinations": [
-        {
-          "title": "The last order in a shared kitchen",
-          "pdfPage": 22,
-          "depth": 1
-        }
-      ],
-      "readerVisuals": [
-        {
-          "kind": "table",
-          "bounds": [
-            36,
-            178,
-            384,
-            251
-          ],
-          "headers": [
-            "Observation",
-            "Change one rule"
-          ],
-          "row": [
-            "Order expires first",
-            "Extend order timers"
-          ]
-        }
-      ]
-    },
-    {
-      "pdfPage": 23,
-      "page": 23,
-      "folio": "19",
       "role": "chapter-opener",
       "mediaBox": [
         0.0,
@@ -810,17 +1013,17 @@
         420.0,
         594.96
       ],
-      "textCharacters": 160,
+      "textCharacters": 227,
       "rasterImagePaints": [
         {
-          "page": 23,
-          "name": "/FormXob.a18a6c2b972d0ef9ca1666a395b0e53b",
-          "object": "50 0",
+          "page": 26,
+          "name": "/FormXob.fa3999ca8aae02a59d6ed4993c27f8e6",
+          "object": "53 0",
           "bounds": [
             62.59842,
-            196.21922000000006,
+            212.89422000000002,
             357.40151999999995,
-            392.75462000000005
+            409.42962
           ],
           "width": 1536,
           "height": 1024,
@@ -834,13 +1037,13 @@
       ],
       "outlineDestinations": [
         {
-          "title": "4. Playing for the exit",
-          "pdfPage": 23,
+          "title": "4. Back to the loading dock",
+          "pdfPage": 26,
           "depth": 0
         }
       ],
       "chapter": 4,
-      "section": "4. Playing for the exit",
+      "section": "4. Back to the loading dock",
       "requiredRasterIllustration": {
         "paintCount": 1,
         "minimumEffectivePpi": 240,
@@ -848,8 +1051,50 @@
       }
     },
     {
-      "pdfPage": 24,
-      "page": 24,
+      "pdfPage": 27,
+      "page": 27,
+      "folio": "19",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 898,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "How old was the call?",
+          "pdfPage": 27,
+          "depth": 1
+        }
+      ],
+      "readerVisuals": [
+        {
+          "kind": "diagram",
+          "labels": [
+            "Stripe",
+            "Landing"
+          ],
+          "bounds": [
+            36,
+            307,
+            384,
+            514
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 28,
+      "page": 28,
       "folio": "20",
       "role": "body",
       "mediaBox": [
@@ -864,19 +1109,32 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1240,
+      "textCharacters": 1225,
       "rasterImagePaints": [],
-      "outlineDestinations": [
+      "outlineDestinations": [],
+      "readerVisuals": [
         {
-          "title": "12 \u00b7 Let a squad decline a gamble",
-          "pdfPage": 24,
-          "depth": 1
+          "kind": "table",
+          "headers": [
+            "Opening run",
+            "Seconds from"
+          ],
+          "row": [
+            "Last look",
+            "4.0"
+          ],
+          "bounds": [
+            36,
+            218,
+            384,
+            359
+          ]
         }
       ]
     },
     {
-      "pdfPage": 25,
-      "page": 25,
+      "pdfPage": 29,
+      "page": 29,
       "folio": "21",
       "role": "body",
       "mediaBox": [
@@ -891,19 +1149,19 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1265,
+      "textCharacters": 734,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "13 \u00b7 Decide why finalists must move",
-          "pdfPage": 25,
+          "title": "What I want to keep",
+          "pdfPage": 29,
           "depth": 1
         }
       ]
     },
     {
-      "pdfPage": 26,
-      "page": 26,
+      "pdfPage": 30,
+      "page": 30,
       "folio": "22",
       "role": "body",
       "mediaBox": [
@@ -918,19 +1176,34 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1265,
+      "textCharacters": 840,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "14 \u00b7 Make the reversal visible",
-          "pdfPage": 26,
+          "title": "Hanging the plywood",
+          "pdfPage": 30,
           "depth": 1
+        }
+      ],
+      "readerVisuals": [
+        {
+          "kind": "diagram",
+          "labels": [
+            "High screen",
+            "Window"
+          ],
+          "bounds": [
+            36,
+            254,
+            384,
+            407
+          ]
         }
       ]
     },
     {
-      "pdfPage": 27,
-      "page": 27,
+      "pdfPage": 31,
+      "page": 31,
       "folio": "23",
       "role": "body",
       "mediaBox": [
@@ -945,36 +1218,40 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1024,
+      "textCharacters": 1427,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "The last boat",
-          "pdfPage": 27,
+          "title": "Seven unanswered deaths down to two",
+          "pdfPage": 31,
           "depth": 1
         }
       ],
       "readerVisuals": [
         {
-          "kind": "diagram",
+          "kind": "table",
+          "headers": [
+            "First route",
+            "Full screen"
+          ],
+          "row": [
+            "Dock",
+            "2 in 3"
+          ],
           "bounds": [
             36,
-            126,
+            127,
             384,
-            258
-          ],
-          "labels": [
-            "Watch the pier",
-            "Draw a shot"
+            198
           ]
         }
       ]
     },
     {
-      "pdfPage": 28,
-      "page": 28,
+      "pdfPage": 32,
+      "page": 32,
       "folio": "24",
-      "role": "chapter-opener",
+      "role": "body",
       "mediaBox": [
         0.0,
         0.0,
@@ -987,46 +1264,38 @@
         420.0,
         594.96
       ],
-      "textCharacters": 152,
-      "rasterImagePaints": [
-        {
-          "page": 28,
-          "name": "/FormXob.8377e9106e974f67a1bae557b44a11cb",
-          "object": "59 0",
-          "bounds": [
-            62.59842,
-            223.65922,
-            357.40151999999995,
-            420.19462000000004
-          ],
-          "width": 1536,
-          "height": 1024,
-          "xPpi": 375.14,
-          "yPpi": 375.14,
-          "hasSMask": false,
-          "hasMask": false,
-          "isImageMask": false,
-          "opaque": true
-        }
-      ],
+      "textCharacters": 921,
+      "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "5. From a sketch to a decision",
-          "pdfPage": 28,
-          "depth": 0
+          "title": "Give West the landing",
+          "pdfPage": 32,
+          "depth": 1
         }
       ],
-      "chapter": 5,
-      "section": "5. From a sketch to a decision",
-      "requiredRasterIllustration": {
-        "paintCount": 1,
-        "minimumEffectivePpi": 240,
-        "requireOpaque": true
-      }
+      "readerVisuals": [
+        {
+          "kind": "table",
+          "headers": [
+            "First hit",
+            "Ready again"
+          ],
+          "row": [
+            "6.4",
+            "6.9"
+          ],
+          "bounds": [
+            36,
+            196,
+            384,
+            259
+          ]
+        }
+      ]
     },
     {
-      "pdfPage": 29,
-      "page": 29,
+      "pdfPage": 33,
+      "page": 33,
       "folio": "25",
       "role": "body",
       "mediaBox": [
@@ -1041,19 +1310,19 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1267,
+      "textCharacters": 1235,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "15 \u00b7 Draw in layers and walk the map",
-          "pdfPage": 29,
+          "title": "Which screen goes in the next build?",
+          "pdfPage": 33,
           "depth": 1
         }
       ]
     },
     {
-      "pdfPage": 30,
-      "page": 30,
+      "pdfPage": 34,
+      "page": 34,
       "folio": "26",
       "role": "body",
       "mediaBox": [
@@ -1068,19 +1337,38 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1311,
+      "textCharacters": 1409,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "16 \u00b7 Shorten the path to a playable test",
-          "pdfPage": 30,
+          "title": "The last tenth",
+          "pdfPage": 34,
           "depth": 1
+        }
+      ],
+      "readerVisuals": [
+        {
+          "kind": "table",
+          "headers": [
+            "Seconds",
+            "What happens"
+          ],
+          "row": [
+            "5.4",
+            "The runner crosses"
+          ],
+          "bounds": [
+            36,
+            142,
+            384,
+            317
+          ]
         }
       ]
     },
     {
-      "pdfPage": 31,
-      "page": 31,
+      "pdfPage": 35,
+      "page": 35,
       "folio": "27",
       "role": "body",
       "mediaBox": [
@@ -1095,19 +1383,29 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1377,
+      "textCharacters": 1515,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "17 \u00b7 Check what the replay added",
-          "pdfPage": 31,
+          "title": "Field tests 01 to 17",
+          "pdfPage": 35,
+          "depth": 0
+        },
+        {
+          "title": "01. Retest the map after a new move",
+          "pdfPage": 35,
+          "depth": 1
+        },
+        {
+          "title": "02. Time the exposed part of the trip",
+          "pdfPage": 35,
           "depth": 1
         }
       ]
     },
     {
-      "pdfPage": 32,
-      "page": 32,
+      "pdfPage": 36,
+      "page": 36,
       "folio": "28",
       "role": "body",
       "mediaBox": [
@@ -1122,34 +1420,24 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1188,
+      "textCharacters": 1385,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "The loading dock review",
-          "pdfPage": 32,
+          "title": "03. Separate fights that start together",
+          "pdfPage": 36,
           "depth": 1
-        }
-      ],
-      "readerVisuals": [
+        },
         {
-          "kind": "diagram",
-          "bounds": [
-            36,
-            210,
-            384,
-            342
-          ],
-          "labels": [
-            "Mark the first route",
-            "Classify the opening"
-          ]
+          "title": "04. Watch who turns to cover the flank",
+          "pdfPage": 36,
+          "depth": 1
         }
       ]
     },
     {
-      "pdfPage": 33,
-      "page": 33,
+      "pdfPage": 37,
+      "page": 37,
       "folio": "29",
       "role": "body",
       "mediaBox": [
@@ -1164,38 +1452,43 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1274,
+      "textCharacters": 1380,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "What changed behind the screen?",
-          "pdfPage": 33,
+          "title": "05. Protect the first choice after spawn",
+          "pdfPage": 37,
+          "depth": 1
+        },
+        {
+          "title": "06. Check the same play from both starts",
+          "pdfPage": 37,
           "depth": 1
         }
       ],
       "readerVisuals": [
         {
           "kind": "table",
-          "bounds": [
-            36,
-            155,
-            384,
-            263
-          ],
           "headers": [
-            "East openings",
-            "Original"
+            "Team",
+            "Start"
           ],
           "row": [
-            "Unanswered deaths",
-            "7"
+            "Blue",
+            "Arch"
+          ],
+          "bounds": [
+            36,
+            331,
+            384,
+            420
           ]
         }
       ]
     },
     {
-      "pdfPage": 34,
-      "page": 34,
+      "pdfPage": 38,
+      "page": 38,
       "folio": "30",
       "role": "body",
       "mediaBox": [
@@ -1210,38 +1503,24 @@
         420.0,
         594.96
       ],
-      "textCharacters": 1199,
+      "textCharacters": 1425,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "Test the screen against a stair guard",
-          "pdfPage": 34,
+          "title": "07. Change the risk along each route",
+          "pdfPage": 38,
           "depth": 1
-        }
-      ],
-      "readerVisuals": [
+        },
         {
-          "kind": "table",
-          "bounds": [
-            36,
-            125,
-            384,
-            251
-          ],
-          "headers": [
-            "What east does",
-            "Possible reason"
-          ],
-          "row": [
-            "Switches to dock",
-            "Spots the guard"
-          ]
+          "title": "08. Give each map a memorable problem",
+          "pdfPage": 38,
+          "depth": 1
         }
       ]
     },
     {
-      "pdfPage": 35,
-      "page": 35,
+      "pdfPage": 39,
+      "page": 39,
       "folio": "31",
       "role": "body",
       "mediaBox": [
@@ -1256,53 +1535,176 @@
         420.0,
         594.96
       ],
-      "textCharacters": 607,
+      "textCharacters": 1278,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "09. Make the event change a plan",
+          "pdfPage": 39,
+          "depth": 1
+        },
+        {
+          "title": "10. Find the cheapest useful effect",
+          "pdfPage": 39,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 40,
+      "page": 40,
+      "folio": "32",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1532,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "11. Separate aim time from survival time",
+          "pdfPage": 40,
+          "depth": 1
+        },
+        {
+          "title": "12. Let a squad decline a gamble",
+          "pdfPage": 40,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 41,
+      "page": 41,
+      "folio": "33",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1344,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "13. Decide why finalists must move",
+          "pdfPage": 41,
+          "depth": 1
+        },
+        {
+          "title": "14. Make the reversal visible",
+          "pdfPage": 41,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 42,
+      "page": 42,
+      "folio": "34",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1342,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "15. Draw in layers and walk the map",
+          "pdfPage": 42,
+          "depth": 1
+        },
+        {
+          "title": "16. Shorten the path to a playable test",
+          "pdfPage": 42,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 43,
+      "page": 43,
+      "folio": "35",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 975,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "17. Check what the replay added",
+          "pdfPage": 43,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pdfPage": 44,
+      "page": 44,
+      "folio": "36",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 635,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
           "title": "Playtest sheet",
-          "pdfPage": 35,
-          "depth": 0
-        },
-        {
-          "title": "A. Record one hypothesis",
-          "pdfPage": 35,
-          "depth": 1
-        }
-      ]
-    },
-    {
-      "pdfPage": 36,
-      "page": 36,
-      "folio": "32",
-      "role": "references",
-      "mediaBox": [
-        0.0,
-        0.0,
-        420.0,
-        594.96
-      ],
-      "cropBox": [
-        0.0,
-        0.0,
-        420.0,
-        594.96
-      ],
-      "textCharacters": 1306,
-      "rasterImagePaints": [],
-      "outlineDestinations": [
-        {
-          "title": "Notes and sources",
-          "pdfPage": 36,
+          "pdfPage": 44,
           "depth": 0
         }
       ]
     },
     {
-      "pdfPage": 37,
-      "page": 37,
-      "folio": "33",
-      "role": "references",
+      "pdfPage": 45,
+      "page": 45,
+      "folio": "37",
+      "role": "body",
       "mediaBox": [
         0.0,
         0.0,
@@ -1315,21 +1717,15 @@
         420.0,
         594.96
       ],
-      "textCharacters": 774,
+      "textCharacters": 744,
       "rasterImagePaints": [],
-      "outlineDestinations": [
-        {
-          "title": "Plans and prototypes",
-          "pdfPage": 37,
-          "depth": 1
-        }
-      ]
+      "outlineDestinations": []
     },
     {
-      "pdfPage": 38,
-      "page": 38,
-      "folio": "34",
-      "role": "references",
+      "pdfPage": 46,
+      "page": 46,
+      "folio": "38",
+      "role": "body",
       "mediaBox": [
         0.0,
         0.0,
@@ -1342,20 +1738,66 @@
         420.0,
         594.96
       ],
-      "textCharacters": 806,
+      "textCharacters": 955,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
-          "title": "Events, stakes and spectators",
-          "pdfPage": 38,
+          "title": "One change in the kitchen",
+          "pdfPage": 46,
           "depth": 1
+        }
+      ],
+      "readerVisuals": [
+        {
+          "kind": "table",
+          "headers": [
+            "Short sheet",
+            "Notes from"
+          ],
+          "row": [
+            "Intent",
+            "Both cooks"
+          ],
+          "bounds": [
+            36,
+            142,
+            384,
+            319
+          ]
         }
       ]
     },
     {
-      "pdfPage": 39,
-      "page": 39,
-      "folio": "35",
+      "pdfPage": 47,
+      "page": 47,
+      "folio": "39",
+      "role": "body",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 1102,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Companion and sources",
+          "pdfPage": 47,
+          "depth": 0
+        }
+      ]
+    },
+    {
+      "pdfPage": 48,
+      "page": 48,
+      "folio": "40",
       "role": "index",
       "mediaBox": [
         0.0,
@@ -1369,12 +1811,39 @@
         420.0,
         594.96
       ],
-      "textCharacters": 823,
+      "textCharacters": 674,
       "rasterImagePaints": [],
       "outlineDestinations": [
         {
           "title": "Index of terms",
-          "pdfPage": 39,
+          "pdfPage": 48,
+          "depth": 0
+        }
+      ]
+    },
+    {
+      "pdfPage": 49,
+      "page": 49,
+      "folio": "41",
+      "role": "changelog",
+      "mediaBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        420.0,
+        594.96
+      ],
+      "textCharacters": 954,
+      "rasterImagePaints": [],
+      "outlineDestinations": [
+        {
+          "title": "Changelog",
+          "pdfPage": 49,
           "depth": 0
         }
       ]

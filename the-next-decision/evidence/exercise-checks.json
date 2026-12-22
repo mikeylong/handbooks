@@ -1,0 +1,178 @@
+{
+  "scope": "Independent arithmetic and file checks on illustrative, computed and blank records. No human play sessions or reader study.",
+  "version": "2.0.0",
+  "inputs": {
+    "check.py": "18cd509f166fb5015e3a90a1e7861ba4a99751d06b4d5f76f507fe2a29159dd4",
+    "earlier-rounds/01-openings.csv": "50422aecf78b03ec700215ab94bf1030456b0e247f8bf0e9f164a1fae1d4b52b",
+    "earlier-rounds/02-guard-test.csv": "c18a2e1ac290c9a46f956e5f3ce0249df4fd2ad37add436bbe8aac2bbc241f6f",
+    "fixed-posts.csv": "89633d6ece4d3f871be42f98775b4a177d67cab270ec9c68e172df27f5589abe",
+    "free-play.csv": "b7ade9f9236c823f6f513bb89a74471e531127592372877298f67a372f6a6ce3",
+    "runners.csv": "dc7cce418fc579e5886a3a5a957383163ae55559537bf5f54f24a7f2cf51e57d",
+    "turns.csv": "82ca4da82fe50bdbdc3353493f5094c5a3625efed2466f0815b1859d014ec6b1"
+  },
+  "illustrativeOpenings": {
+    "Original": {
+      "n": 12,
+      "firstRoutes": {
+        "Dock": 10,
+        "Stair": 2
+      },
+      "medianFirstContactS": 5.2,
+      "medianDockContactS": 5.3,
+      "noDockContact": 1,
+      "unansweredByRoute": {
+        "Stair": 0,
+        "Dock": 7
+      },
+      "onTime": 4
+    },
+    "Full": {
+      "n": 12,
+      "firstRoutes": {
+        "Dock": 3,
+        "Stair": 9
+      },
+      "medianFirstContactS": 5.4,
+      "medianDockContactS": 5.6,
+      "noDockContact": 3,
+      "unansweredByRoute": {
+        "Stair": 0,
+        "Dock": 2
+      },
+      "onTime": 7
+    }
+  },
+  "illustrativeAssignments": {
+    "Original": {
+      "n": 16,
+      "firstRoutes": {
+        "Stair": 7,
+        "Dock": 9
+      },
+      "medianFirstContactS": 5.2,
+      "medianDockContactS": 5.3,
+      "noDockContact": 2,
+      "dockStartsOfEight": {
+        "Stair window": 5,
+        "Dock crates": 4
+      },
+      "firstRunnerOutcomes": {
+        "on_time": 7,
+        "late": 1,
+        "unanswered_death": 6,
+        "died_after_firing": 2
+      }
+    },
+    "Full": {
+      "n": 16,
+      "firstRoutes": {
+        "Stair": 14,
+        "Dock": 2
+      },
+      "medianFirstContactS": 5.4,
+      "medianDockContactS": 5.6,
+      "noDockContact": 5,
+      "dockStartsOfEight": {
+        "Stair window": 1,
+        "Dock crates": 1
+      },
+      "firstRunnerOutcomes": {
+        "on_time": 14,
+        "late": 1,
+        "unanswered_death": 1
+      }
+    },
+    "High": {
+      "n": 16,
+      "firstRoutes": {
+        "Stair": 9,
+        "Dock": 7
+      },
+      "medianFirstContactS": 5.3,
+      "medianDockContactS": 5.5,
+      "noDockContact": 3,
+      "dockStartsOfEight": {
+        "Stair window": 6,
+        "Dock crates": 1
+      },
+      "firstRunnerOutcomes": {
+        "died_after_firing": 1,
+        "on_time": 12,
+        "unanswered_death": 3
+      }
+    }
+  },
+  "prospectiveSession": {
+    "rounds": 24,
+    "blankRunnerRecords": 96,
+    "completedTrials": 0,
+    "byScreen": {
+      "Full": 12,
+      "High": 12
+    },
+    "eastStarts": {
+      "Blue": 12,
+      "Gold": 12
+    }
+  },
+  "fixedPosts": {
+    "method": "Regenerated both CSV files in an empty directory. Recalculated with an independent model that jumps to the next eligible shot or shelter event. Reconciled legal counts, wins, first scoring examples and sample turns.",
+    "byteIdentical": [
+      "fixed-posts.csv",
+      "turns.csv"
+    ],
+    "ruleSets": 720,
+    "openingAndDefenseCombinations": 36360,
+    "sampleTurns": 48,
+    "windowToLandingComparisons": 6060,
+    "changedWinners": 0,
+    "eastScores46StartsByAimSeconds": {
+      "Full Crates Landing": {
+        "0.0": 0,
+        "0.1": 1
+      },
+      "Full Roof Landing": {
+        "0.0": 0,
+        "0.1": 1
+      },
+      "Full Landing Landing": {
+        "0.0": 45,
+        "0.1": 45
+      },
+      "High Window Crates": {
+        "0.0": 0,
+        "0.1": 1
+      },
+      "High Window Roof": {
+        "0.0": 0,
+        "0.1": 1
+      },
+      "High Crates Landing": {
+        "0.0": 0,
+        "0.1": 1
+      },
+      "High Roof Landing": {
+        "0.0": 0,
+        "0.1": 1
+      },
+      "High Landing Landing": {
+        "0.0": 45,
+        "0.1": 45
+      }
+    },
+    "limit": "Each stair post gets the same four tenths of sight. The model fixes both guards in place and gives the runners no covering fire."
+  },
+  "fieldTest11": {
+    "assumption": "Every hit deals full damage.",
+    "hitsAt100Health": [
+      4,
+      4
+    ],
+    "hitsAt150Health": [
+      5,
+      6
+    ],
+    "healthAfterFiveAt27": 15
+  },
+  "status": "pass"
+}

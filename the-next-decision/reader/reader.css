@@ -78,8 +78,27 @@
   outline-offset: 3px;
 }
 @media print {
+  .reader-concept-diagram[data-chart-kind="schematic"] { break-inside: avoid; }
+  .reader-concept-diagram[data-chart-kind="schematic"] .chart-viewport svg { min-width: 0 !important; }
   .reader-debrief::details-content {
     display: block;
     content-visibility: visible;
   }
+}
+/* Keep the directory destinations visible beside each complaint. */
+#section-2 .table-scroll table{min-width:0;table-layout:fixed}
+#section-2 .table-scroll th:first-child{width:30.5%}
+#section-2 .table-scroll th:nth-child(2){width:26.5%}
+#section-2 .table-scroll td p{margin:0}
+#section-2 .table-scroll td:last-child a{display:block;text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px;text-decoration-color:var(--muted,currentColor)}
+#section-2 .table-scroll td:last-child br{display:none}
+#section-2 .table-scroll td:last-child a~a{margin-top:.6rem}
+#section-2 .table-scroll td:last-child a:hover{color:var(--ink);text-decoration-color:currentColor}
+@media screen and (max-width:680px){
+ #section-2 .table-scroll tr{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
+ #section-2 .table-scroll tr>*{width:auto!important;min-width:0;border:0;padding:.7rem .45rem;white-space:normal;overflow-wrap:break-word}
+ #section-2 .table-scroll th:last-child{position:absolute;clip-path:inset(50%);width:1px!important;height:1px;padding:0}
+ #section-2 .table-scroll td:last-child{grid-column:1/-1;padding-top:0}
+ #section-2 .table-scroll td:last-child a{width:fit-content;padding:.32rem 0}
+ #section-2 .table-scroll td:last-child a~a{margin-top:.22rem}
 }

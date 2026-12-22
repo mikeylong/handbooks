@@ -1,14 +1,80 @@
 {
-  "status": "not-applicable",
-  "comparisonBasis": {
-    "previousApprovedEdition": null
-  },
-  "readerFacingContentChanged": false,
-  "includeChangelog": false,
+  "schemaVersion": 1,
+  "status": "passed",
+  "includeChangelog": true,
+  "readerFacingContentChanged": true,
+  "summary": "Changes since version 1.0.0, December 19, 2026.",
+  "entryCount": 4,
+  "failures": [],
+  "placement": "final-page",
   "requiredPdfState": {
-    "changelogPages": 0
+    "changelogPages": 1,
+    "finalPage": true,
+    "navigationEntry": true,
+    "outlineEntry": true
   },
-  "expectedEntries": [],
-  "entryCount": 0,
-  "summary": "No previous approved edition exists; an edition changelog is not applicable."
+  "navigationLabels": [
+    "Changelog",
+    "Version history"
+  ],
+  "expectedEntries": [
+    {
+      "id": "paired-trial",
+      "category": "Addition",
+      "section": "Your first investigation and One change for the next build",
+      "text": "Race a friend to the battery, swap starts and use the short sheet to decide whether to move the pallets.",
+      "rationale": "A closer finish can hide a pickup through cover.",
+      "sources": [
+        "https://handbooks.surfaces.systems/the-next-decision/editions/v1.0.0/the-next-decision-v1.0.0.md"
+      ],
+      "labels": [
+        "First edition"
+      ]
+    },
+    {
+      "id": "second-plays",
+      "category": "Addition",
+      "section": "After both teams know the play and When to leave it alone",
+      "text": "Try the mill bluff on paper and trace who can still help after a rule changes.",
+      "rationale": "The same signal can give away a move or leave room for a bluff.",
+      "sources": [
+        "https://web.archive.org/web/20260606010802/http://www.spyparty.com/2011/02/12/action-test-seduce-target-and-new-maps-playtest-reports/",
+        "https://purplelanterngames.com/2023/12/16/the-path-of-development/",
+        "https://www.teamfortress.com/post.php?id=2754",
+        "https://www.teamfortress.com/post.php?id=3539"
+      ],
+      "labels": [
+        "SpyParty, January test",
+        "The Presence",
+        "Viaduct",
+        "Repair Node"
+      ]
+    },
+    {
+      "id": "lookup",
+      "category": "Deprecation or removal",
+      "section": "Field directory and field tests",
+      "text": "Four investigations replace the five subject chapters. Each numbered test introduces the game and the decision you can try with a friend.",
+      "rationale": "The directory links a complaint to a test you can use on its own.",
+      "sources": [
+        "https://handbooks.surfaces.systems/the-next-decision/editions/v1.0.0/the-next-decision-v1.0.0.md"
+      ],
+      "labels": [
+        "Original chapters"
+      ]
+    },
+    {
+      "id": "dock",
+      "category": "Correction or clarification",
+      "section": "Back to the loading dock",
+      "text": "The dock review now follows the second runner and gives the landing guard a turn.",
+      "rationale": "The original count followed only the first runner. It could miss a teammate who secured the relay.",
+      "sources": [
+        "https://handbooks.surfaces.systems/the-next-decision/editions/v1.0.0/the-next-decision-v1.0.0.md"
+      ],
+      "labels": [
+        "Original dock count"
+      ]
+    }
+  ]
 }

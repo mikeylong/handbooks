@@ -1,34 +1,52 @@
 {
-  "artifactSha256": "d5233c14f0e8f7535cf9b738574dbfa3aedb247a92248573ee4e5aa4d18b265c",
+  "artifactSha256": "c5b96109a22d7dfda8541ab432ab62fb9d15e3fedcf8e20b56e9b651d6e488bc",
   "changelogDecision": {
-    "changelogPages": [],
-    "decisionStatus": "not-applicable",
-    "directSourceLinks": [],
-    "expectedEntryCount": 0,
-    "firstEdition": true,
-    "includeChangelog": false,
-    "navigationEntries": [],
-    "outlineEntries": []
+    "changelogPages": [
+      49
+    ],
+    "decisionStatus": "passed",
+    "directSourceLinks": [
+      "https://handbooks.surfaces.systems/the-next-decision/editions/v1.0.0/the-next-decision-v1.0.0.md",
+      "https://purplelanterngames.com/2023/12/16/the-path-of-development/",
+      "https://web.archive.org/web/20260606010802/http://www.spyparty.com/2011/02/12/action-test-seduce-target-and-new-maps-playtest-reports/",
+      "https://www.teamfortress.com/post.php?id=2754",
+      "https://www.teamfortress.com/post.php?id=3539"
+    ],
+    "expectedEntryCount": 4,
+    "firstEdition": false,
+    "includeChangelog": true,
+    "navigationEntries": [
+      {
+        "lines": [
+          "changelog"
+        ],
+        "page": 3,
+        "role": "contents"
+      }
+    ],
+    "outlineEntries": [
+      "Changelog"
+    ]
   },
   "failures": [],
   "limitations": [
     "This structural validator does not establish visual quality.",
     "Apple PDFKit compatibility remains unverified unless an Apple-native render was inspected."
   ],
-  "pdf": "output/final/the-next-decision-v1.0.0-2026-12-19-late-night-r1.pdf",
+  "pdf": "the-next-decision-v2.0.0-2026-12-21-late-night-r1.pdf",
   "profile": "candidate",
   "readerVisuals": {
     "checked": [
       {
         "bounds": [
           36,
-          129,
+          130,
           384,
-          325
+          496
         ],
         "kind": "table",
         "labels": [
-          "symptom",
+          "what you heard",
           "check first"
         ],
         "pdfPage": 4
@@ -36,212 +54,294 @@
       {
         "bounds": [
           36,
-          140,
+          41,
           384,
-          196
+          301
+        ],
+        "kind": "table",
+        "labels": [
+          "what you heard",
+          "check first"
+        ],
+        "pdfPage": 5
+      },
+      {
+        "bounds": [
+          36,
+          364,
+          384,
+          419
+        ],
+        "kind": "table",
+        "labels": [
+          "first race",
+          "second race"
+        ],
+        "pdfPage": 6
+      },
+      {
+        "bounds": [
+          36,
+          385,
+          384,
+          503
+        ],
+        "kind": "table",
+        "labels": [
+          "a useful job",
+          "what to save"
+        ],
+        "pdfPage": 7
+      },
+      {
+        "bounds": [
+          36,
+          245,
+          384,
+          371
+        ],
+        "kind": "table",
+        "labels": [
+          "what you learn",
+          "what to try"
+        ],
+        "pdfPage": 10
+      },
+      {
+        "bounds": [
+          36,
+          181,
+          384,
+          305
+        ],
+        "kind": "table",
+        "labels": [
+          "question",
+          "at the truck"
+        ],
+        "pdfPage": 11
+      },
+      {
+        "bounds": [
+          36,
+          161,
+          384,
+          314
+        ],
+        "kind": "diagram",
+        "labels": [
+          "last start",
+          "lamp"
+        ],
+        "pdfPage": 12
+      },
+      {
+        "bounds": [
+          36,
+          160,
+          384,
+          334
+        ],
+        "kind": "diagram",
+        "labels": [
+          "sprint",
+          "wall"
+        ],
+        "pdfPage": 13
+      },
+      {
+        "bounds": [
+          36,
+          345,
+          384,
+          399
         ],
         "kind": "table",
         "labels": [
           "route",
           "trip"
         ],
-        "pdfPage": 10
+        "pdfPage": 13
       },
       {
         "bounds": [
           36,
-          252,
+          181,
           384,
-          380
-        ],
-        "kind": "diagram",
-        "labels": [
-          "guard holds",
-          "guard out of sight"
-        ],
-        "pdfPage": 10
-      },
-      {
-        "bounds": [
-          36,
-          125,
-          384,
-          216
+          280
         ],
         "kind": "table",
         "labels": [
-          "team",
-          "start"
+          "last round",
+          "a play to try"
         ],
-        "pdfPage": 16
+        "pdfPage": 17
       },
       {
         "bounds": [
           36,
-          123,
+          65,
           384,
-          293
-        ],
-        "kind": "diagram",
-        "labels": [
-          "motor starts",
-          "last safe start"
-        ],
-        "pdfPage": 21
-      },
-      {
-        "bounds": [
-          36,
-          178,
-          384,
-          251
+          173
         ],
         "kind": "table",
         "labels": [
-          "observation",
+          "what you wanted",
+          "where to look"
+        ],
+        "pdfPage": 20
+      },
+      {
+        "bounds": [
+          36,
+          181,
+          384,
+          271
+        ],
+        "kind": "table",
+        "labels": [
+          "what ran out",
           "change one rule"
         ],
-        "pdfPage": 22
+        "pdfPage": 23
       },
       {
         "bounds": [
           36,
-          126,
+          307,
           384,
-          258
+          514
         ],
         "kind": "diagram",
         "labels": [
-          "watch the pier",
-          "draw a shot"
+          "stripe",
+          "landing"
         ],
         "pdfPage": 27
       },
       {
         "bounds": [
           36,
-          210,
+          218,
           384,
-          342
+          359
+        ],
+        "kind": "table",
+        "labels": [
+          "opening run",
+          "seconds from"
+        ],
+        "pdfPage": 28
+      },
+      {
+        "bounds": [
+          36,
+          254,
+          384,
+          407
         ],
         "kind": "diagram",
         "labels": [
-          "mark the first route",
-          "classify the opening"
+          "high screen",
+          "window"
+        ],
+        "pdfPage": 30
+      },
+      {
+        "bounds": [
+          36,
+          127,
+          384,
+          198
+        ],
+        "kind": "table",
+        "labels": [
+          "first route",
+          "full screen"
+        ],
+        "pdfPage": 31
+      },
+      {
+        "bounds": [
+          36,
+          196,
+          384,
+          259
+        ],
+        "kind": "table",
+        "labels": [
+          "first hit",
+          "ready again"
         ],
         "pdfPage": 32
       },
       {
         "bounds": [
           36,
-          155,
+          142,
           384,
-          263
+          317
         ],
         "kind": "table",
         "labels": [
-          "east openings",
-          "original"
+          "seconds",
+          "what happens"
         ],
-        "pdfPage": 33
+        "pdfPage": 34
       },
       {
         "bounds": [
           36,
-          125,
+          331,
           384,
-          251
+          420
         ],
         "kind": "table",
         "labels": [
-          "what east does",
-          "possible reason"
+          "team",
+          "start"
         ],
-        "pdfPage": 34
+        "pdfPage": 37
+      },
+      {
+        "bounds": [
+          36,
+          142,
+          384,
+          319
+        ],
+        "kind": "table",
+        "labels": [
+          "short sheet",
+          "notes from"
+        ],
+        "pdfPage": 46
       }
     ],
-    "markdownSha256": "8b86e42b6687020d709abca942150fdacf6d4c585319c47327179417eafc80bb",
+    "markdownSha256": "9ef1af010eda412c930f19d428c0238f3b76dbc95aa51e2f17424787ff7c81f1",
     "status": "passed"
   },
   "requiredRasterIllustrations": [
     {
       "actualPaintCount": 1,
       "minimumEffectivePpi": 240,
-      "page": 5,
+      "page": 9,
       "paints": [
         {
           "bounds": [
             62.59842,
-            223.65922,
+            212.89422000000002,
             357.40151999999995,
-            420.19462000000004
-          ],
-          "hasMask": false,
-          "hasSMask": false,
-          "height": 1024,
-          "isImageMask": false,
-          "name": "/FormXob.23b51e9413303fd7728ea0a6c627f2a0",
-          "object": "64 0",
-          "opaque": true,
-          "page": 5,
-          "width": 1536,
-          "xPpi": 375.14,
-          "yPpi": 375.14
-        }
-      ],
-      "requireOpaque": true,
-      "requiredPaintCount": 1,
-      "status": "passed"
-    },
-    {
-      "actualPaintCount": 1,
-      "minimumEffectivePpi": 240,
-      "page": 11,
-      "paints": [
-        {
-          "bounds": [
-            62.59842,
-            223.65922,
-            357.40151999999995,
-            420.19462000000004
-          ],
-          "hasMask": false,
-          "hasSMask": false,
-          "height": 1024,
-          "isImageMask": false,
-          "name": "/FormXob.0d3500837c7fd3cdf4eb13372baa7fa4",
-          "object": "73 0",
-          "opaque": true,
-          "page": 11,
-          "width": 1536,
-          "xPpi": 375.14,
-          "yPpi": 375.14
-        }
-      ],
-      "requireOpaque": true,
-      "requiredPaintCount": 1,
-      "status": "passed"
-    },
-    {
-      "actualPaintCount": 1,
-      "minimumEffectivePpi": 240,
-      "page": 17,
-      "paints": [
-        {
-          "bounds": [
-            62.59842,
-            223.65922,
-            357.40151999999995,
-            420.19462000000004
+            409.42962
           ],
           "hasMask": false,
           "hasSMask": false,
           "height": 1024,
           "isImageMask": false,
           "name": "/FormXob.b19a818c016c75810cbd76f567847955",
-          "object": "95 0",
+          "object": "168 0",
           "opaque": true,
-          "page": 17,
+          "page": 9,
           "width": 1536,
           "xPpi": 375.14,
           "yPpi": 375.14
@@ -254,23 +354,52 @@
     {
       "actualPaintCount": 1,
       "minimumEffectivePpi": 240,
-      "page": 23,
+      "page": 15,
       "paints": [
         {
           "bounds": [
             62.59842,
-            196.21922000000006,
+            257.00922,
             357.40151999999995,
-            392.75462000000005
+            453.54462
+          ],
+          "hasMask": false,
+          "hasSMask": false,
+          "height": 1024,
+          "isImageMask": false,
+          "name": "/FormXob.0d3500837c7fd3cdf4eb13372baa7fa4",
+          "object": "120 0",
+          "opaque": true,
+          "page": 15,
+          "width": 1536,
+          "xPpi": 375.14,
+          "yPpi": 375.14
+        }
+      ],
+      "requireOpaque": true,
+      "requiredPaintCount": 1,
+      "status": "passed"
+    },
+    {
+      "actualPaintCount": 1,
+      "minimumEffectivePpi": 240,
+      "page": 19,
+      "paints": [
+        {
+          "bounds": [
+            62.59842,
+            212.89422000000002,
+            357.40151999999995,
+            409.42962
           ],
           "hasMask": false,
           "hasSMask": false,
           "height": 1024,
           "isImageMask": false,
           "name": "/FormXob.c2c033df3c1e8f231755e635697fab04",
-          "object": "50 0",
+          "object": "273 0",
           "opaque": true,
-          "page": 23,
+          "page": 19,
           "width": 1536,
           "xPpi": 375.14,
           "yPpi": 375.14
@@ -283,23 +412,23 @@
     {
       "actualPaintCount": 1,
       "minimumEffectivePpi": 240,
-      "page": 28,
+      "page": 26,
       "paints": [
         {
           "bounds": [
             62.59842,
-            223.65922,
+            212.89422000000002,
             357.40151999999995,
-            420.19462000000004
+            409.42962
           ],
           "hasMask": false,
           "hasSMask": false,
           "height": 1024,
           "isImageMask": false,
-          "name": "/FormXob.fc1b93fe20d79b147adec66607d6735c",
-          "object": "59 0",
+          "name": "/FormXob.23b51e9413303fd7728ea0a6c627f2a0",
+          "object": "53 0",
           "opaque": true,
-          "page": 28,
+          "page": 26,
           "width": 1536,
           "xPpi": 375.14,
           "yPpi": 375.14
@@ -313,17 +442,17 @@
   "schemaVersion": 1,
   "stats": {
     "blankPages": [],
-    "externalLinks": 44,
+    "externalLinks": 39,
     "fonts": 6,
     "imageMasks": 0,
-    "internalLinks": 141,
-    "outlineEntries": 38,
-    "pageMapEntries": 39,
-    "pages": 39,
+    "internalLinks": 145,
+    "outlineEntries": 56,
+    "pageMapEntries": 49,
+    "pages": 49,
     "pdfVersion": "1.4",
-    "rasterImagePaints": 5,
-    "rasterImages": 5,
-    "requiredRasterIllustrationPages": 5
+    "rasterImagePaints": 4,
+    "rasterImages": 4,
+    "requiredRasterIllustrationPages": 4
   },
   "status": "passed"
 }

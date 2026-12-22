@@ -1,591 +1,1517 @@
 {
   "title": "The Next Decision",
   "subtitle": "A practical field guide to multiplayer game design",
-  "introTitle": "When did the choice disappear?",
-  "intro": [
-    "A runner dies halfway across a loading dock. From the overhead camera you can see an empty stairway all the way to the far door.",
-    "Back up three seconds and switch to the runner’s view. The stair door looks like part of the wall. A teammate has just called the dock clear. Above the door, out of sight, an opponent has found a way onto the roof.",
-    "I’d pause here, while the runner can still turn. I want to know when the teammate last saw the roof. If the call was good a second ago, the new jump may have changed how long the team can rely on it.",
-    "The field directory lists complaints you can investigate in a playable build. Pick one that sounds familiar. For a full session, start with the loading dock review in Chapter 5. You’ll need two teams and a short wall you can move.",
-    "The worked examples, data and results are illustrative. The tests are my recommendations. Follow an S link for a studio or publisher record and a V link for a timestamped discussion."
-  ],
-  "chapters": [
+  "author": "Michael Long",
+  "sections": [
     {
-      "title": "Movement and first contact",
-      "deck": "The defender behind the depot wall used to have time to reload. An attacker can now climb over it.",
-      "sections": [
-        {
-          "key": "1.1",
-          "title": "01 · Retest the map after a new move",
-          "body": [
-            "Try the reload yourself. Begin as soon as you duck behind the wall. From the attacker’s side, run at the same spot and climb. Compare the first frame the attacker can land a shot with the frame the defender can fire again.",
-            "An early layout of Instinct was reportedly scrapped after the boost jump arrived. [V01] A separate retrospective on Advanced Warfare recalls going back through the geometry across the other maps as well. [V02]",
-            "### A test with the old movement settings",
-            "On a copy of the map, disable the climb. Check the setting in both builds. When Epic added mantling to Fortnite Creative, existing islands kept the old defaults while new ones enabled the move. [S03]",
-            "Run the same approach in each build. Give the attacker time to chain the climb from a sprint. Once the defender knows the route, see whether they can hear the takeoff or catch the attacker landing.",
-            "Halo’s Forge guidelines allow deliberate skill jumps. [S01] I’d keep the jump if the defender can cancel the reload in time to aim at the landing. When the attacker lands safely behind cover every time, try moving that cover a step away from the wall.",
-            "Run it once with the flag. A climb the carrier can’t make may still let an escort get ahead to clear the exit."
-          ]
-        },
-        {
-          "key": "1.2",
-          "title": "02 · Time the exposed part of the trip",
-          "body": [
-            "Mark the moment a runner leaves cover and the moment they reach the next wall. Within that interval, shade the frames where a particular defender can hit them. On a second line, mark when the runner can shoot back.",
-            "Sprinting in Fortnite Creative stows the held item. [S03] That costs the runner time on the second line. For the first line, look at how Riot moved brush away from mid lane in League of Legends. The extra distance was meant to give players more warning of an approach. [S08]",
-            "### After the first hit",
-            "Try the same gap with light and heavy gear. Let the defender land one hit as each runner comes into view. Compare the remaining time in sight with a run where the shot misses. In VALORANT patch 1.02 Riot changed both the movement penalty and the time it took to reach full strength. [S04]",
-            "A proposed district for agile players included extra ramps and buildings. [V04] Add a ramp to the crossing and use the space under it for cover. Can the slower runner reach it after taking a hit? Try shooting back toward the start from under the ramp before making it permanent.",
-            "On a bridge meant to require covering fire, leave the span exposed for a round without voice chat. Watch for the signal the runner uses to start across."
-          ]
-        },
-        {
-          "key": "1.3",
-          "title": "03 · Separate fights that start together",
-          "body": [
-            "Freeze the first hit on a player entering the warehouse. The opponent in the doorway missed. A second defender, fighting over a different lane, fired through an upstairs window and hit the entrant in the back.",
-            "The plan for The Arena left space between three short lanes to limit fire from neighboring fights. [V05] On an escort map, I might leave the window open so a teammate can cover a long stretch of road from upstairs.",
-            "### Block the upstairs shot",
-            "Cover the window with a temporary panel and leave the stairs open. Count how often a player entering the warehouse takes a hit from another lane. Divide by all entries, including clean crossings. Compare both builds and check the time to first contact in the doorway.",
-            "Now watch the entrant’s teammate. After a call for help, can that player land a shot before the entrant goes down? Both sides may have relied on the window. Try moving it closer to the doorway if the panel cuts off the only way to help.",
-            "In VALORANT patch 1.02, Riot simplified some angle checks while opening routes and sightlines in Haven’s A Lobby. [S04] Mark the views you plan to preserve on the floor plan before closing the next one."
-          ]
-        },
-        {
-          "key": "1.4",
-          "title": "04 · Watch who turns to cover the flank",
-          "body": [
-            "In eight rounds just one attacker takes the back stair. How often does the defender at the flag turn to check it? Count the attackers who slip through the main door during those turns.",
-            "A critique of a zipline map suggested that a quiet rear route could keep the fighting near the center. [V07] On Fracture, Riot describes neutral ground that defenders could use for an immediate flank or save for a retake. [S10]",
-            "Let both teams learn the stair, then alternate rounds with it open and visibly sealed. Keep the same players at the main entrance. Compare the defender’s first turn and the number of clean entries. Check the retake separately.",
-            "### A late flank",
-            "Send a fast attacker up the stair while the others push the main door. If the fight is over by the time the flanker reaches the landing, try an exit one room closer.",
-            "Follow a wounded player out through the same stair. In a mode with limited lives it may be the only way back to teammates without crossing the main door again."
-          ]
-        },
-        {
-          "key": "1.5",
-          "title": "Crossing the freight yard",
-          "body": [
-            "From the booth, a guard can shoot through a gap between wagons. Time two runners from the gate to the far door. One sprints straight across. The other follows a low wall and walks the last steps with a weapon raised.",
-            {
-              "widths": [
-                33,
-                21,
-                24,
-                22
-              ],
-              "table": [
-                [
-                  "Route",
-                  "Trip",
-                  "In view",
-                  "Ready at"
-                ],
-                [
-                  "Straight sprint",
-                  "4.0 s",
-                  "1.2–3.8 s",
-                  "3.6 s"
-                ],
-                [
-                  "Wall detour",
-                  "5.5 s",
-                  "4.0–5.2 s",
-                  "3.8 s"
-                ]
-              ]
-            },
-            "The guard can see the sprinter for 2.6 seconds. For the first 2.4 the sprinter can’t fire back. The wall costs 1.5 seconds of travel, but the runner can shoot throughout the 1.2 seconds in view.",
-            {
-              "diagram": "crossing"
-            },
-            "The far door closes ten seconds into the round. Release both runners at five seconds and the detour misses by half a second. Release them at four and either route can work. Try the earlier start before moving the wall."
-          ]
-        }
-      ]
+      "id": "when-did-the-choice-disappear",
+      "level": 1,
+      "title": "When did the choice disappear?",
+      "body": [
+        "Imagine you’re designing a four-on-four shooter set in a freight depot. You have one evening to try a change before the next playtest.",
+        "East has seven seconds to get one player to a sheltered fork at the far end of the yard. West has to keep all four out. The quickest route crosses an open loading dock. Going up the stairs takes half a second longer.",
+        "You’ve just added a boost jump. It lets a defender reach the roof above the dock much sooner than they could by climbing.",
+        "Watch the first round. An East player by a truck calls the dock clear. A teammate runs out. Halfway across, they get shot from the roof. The overhead replay shows an empty staircase.",
+        "I’d be tempted to paint the stair door yellow. Before I do, I want to know whether the runner saw it and what they thought would happen if they went that way.",
+        "Think of a play in your own game that you’d like to change. Find the last moment the player could still have done something else. What did they know then?"
+      ],
+      "key": "8.1"
     },
     {
-      "title": "Exits, routes and landmarks",
-      "deck": "From the water tower a defender can watch both exits. Try moving one door far enough that the defender has to choose.",
-      "sections": [
+      "id": "field-directory",
+      "level": 1,
+      "title": "Field directory",
+      "body": [
+        "Start with a complaint from your own playtest. Find the closest match below. The middle column gives you something to check before you change the game.",
         {
-          "key": "2.1",
-          "title": "05 · Protect the first choice after spawn",
-          "body": [
-            "Halo’s Forge requirements call for a safe spawn that helps players orient themselves. [S01] In one Forge session the builder considered how the height of a starting area might affect the center and which angles a player might have from the same pocket. [V08] [V09]",
-            "For the first test, give the winning team the perch they’re most likely to hold after a fight. Respawn a player on the losing side. Start recording as soon as they can move the camera.",
-            "### The view out of spawn",
-            "Ask the returning player to name the first landmark they recognize. Check the recording for a second way out before the first hit. Bring back several players at once to see who gets stuck in the doorway.",
-            "Extend the wall between exits until the opponent has to move to cover the other door. Walk back inside and aim at the objective. A player who can score from safety has little reason to leave.",
-            "Keep filming after the objective changes hands. On Fracture, early tests showed that attackers could trap defenders rotating through their own start. Riot made that trip safer. [S10] A test that ends at the first exit would miss it."
-          ]
-        },
-        {
-          "key": "2.2",
-          "title": "06 · Check the same play from both starts",
-          "body": [
-            "In a capture game I want to know whether both teams can stop a runner at the flag. One team might arrive first on an open road. The other can afford a longer approach if the last turn gives its marksman a covered shot.",
-            "A Forge sketch paired a partly symmetrical center with different spaces farther back. [V11] On another experimental map, switching starts between rounds came up as a way to give both teams a turn at each opening. [V12] Check access to weapons on each route too. Halo’s Forge guidance calls for fair access to items. [S01]",
-            "### The trip back to the flag",
-            "Mark when the defender gets within range, when they reach cover and how soon they can try again after a death. Let both teams learn the shortcuts. Swap starts and repeat in reverse order. If the ramp slows both teams, time each bend to find where the gap opens up.",
-            "A wall well outside the flag area can account for the gap. In the League of Legends 14.1 notes, Riot points to differences in travel around the Dragon pit even after bringing the bottom lane entrances and brush closer to symmetry. [S08]",
-            "In a siege, defenders may need a head start to set up. Give each team a turn attacking the prepared position and compare where the breach succeeds."
-          ]
-        },
-        {
-          "key": "2.3",
-          "title": "07 · Change the risk along each route",
-          "body": [
-            "The short tunnel opens into a room barely wide enough for one player. On the longer outside walk two teammates can fire together. Give the defender in the room a shotgun for one set of rounds and a rifle for the next.",
-            "Quarantine went through revisions after a pitch for a familiar layout adapted to advanced movement. [V13] [V14] The published guide favors short-range weapons indoors and longer shots around the perimeter. [S02] Try the tunnel defender outside, too, with each weapon in turn.",
-            "### What the attackers can hear",
-            "Tell the attackers which weapon is waiting for them. Repeat both conditions with the weapon unannounced and the order shuffled. Keep the attackers’ loadouts and the objective deadline fixed.",
-            "When a squad changes course, note the last cue before the turn. A shotgun blast might reach the leader while there’s still room to turn around. By then the rest of the squad may be blocking the way back.",
-            "For a route nobody chooses, have the whole squad try it once. Pause at the deadline. A team still in transit could use a shorter path. A team piled up at the exit needs room to spread out. Even two doors into the same room can help with that."
-          ]
-        },
-        {
-          "key": "2.4",
-          "title": "08 · Give each map a memorable problem",
-          "body": [
-            "On Ascent a domed basilica marks the high site. A drained canal and boathouse mark the low one. [S05] Either gives a player a way to direct a teammate who hasn’t learned the site names.",
-            "In a Forge sketch, a river marked the boundary. A nearby plant was one possible explanation for the color of the water. [V17] Build a version with the plant beside an upstream crossing. Put a second crossing farther down the river.",
-            "### Send a teammate to the crossing",
-            "Give a caller a sketch with the plant marked and hide the map name. Have the caller guide a new teammate to the upstream crossing by voice. Repeat with a fresh pair and a sketch without the plant. Record the first crossing each teammate reaches and where they stop for clarification.",
-            "In one discussion of launch maps, even the less popular ones stood out in memory. [V16] After a rotation, ask players to draw the spot where they had to abandon a familiar opening. See whether anyone draws the plant.",
-            "If the team remembers the plant but plays this map just like every other one, try a second approach to the upstream crossing. Fracture’s designers explored attacking from two sides. [S10] Watch whether anyone checks the far bank before the next push."
-          ]
-        },
-        {
-          "key": "2.5",
-          "title": "Reading a side swap",
-          "body": [
-            "At the water tower, Blue takes the arch and Gold takes the ramp. Then they switch. Either team can fire at the tower about six seconds into the round.",
-            {
-              "widths": [
-                20,
-                19,
-                28,
-                33
-              ],
-              "table": [
-                [
-                  "Team",
-                  "Start",
-                  "First shot",
-                  "Return to cover"
-                ],
-                [
-                  "Blue",
-                  "Arch",
-                  "6.0 s",
-                  "9.1 s"
-                ],
-                [
-                  "Gold",
-                  "Ramp",
-                  "5.9 s",
-                  "13.0 s"
-                ],
-                [
-                  "Blue",
-                  "Ramp",
-                  "5.8 s",
-                  "12.8 s"
-                ],
-                [
-                  "Gold",
-                  "Arch",
-                  "6.1 s",
-                  "9.3 s"
-                ]
-              ]
-            },
-            "Time the first shot from the instant the player can move. For the return trip, start when the defender can move after respawning. Stop at the first piece of cover with a view of the flag.",
-            "### Eleven seconds to stop a capture",
-            "The attacker completes the capture eleven seconds after the defender can move again. Both teams reach cover in time from the arch. Neither makes it from the ramp.",
-            "There’s a shot from the exposed slope. Let the attacker aim there and try the interruption from the defender’s view. If firing from the slope forces the attacker off the flag, keep that risky option. Otherwise cut a recess into the ramp and check the view from it into the other start."
+          "table": [
+            [
+              "What you heard",
+              "Check first",
+              "Where to start"
+            ],
+            [
+              "The other side always gets there first.",
+              "Who wins when you swap ends",
+              "[Your first investigation](#your-first-investigation)"
+            ],
+            [
+              "That door’s always been there?",
+              "What the player thought it was for",
+              "[Four runners at the same door](#four-runners-at-the-same-door)"
+            ],
+            [
+              "The escape was right there on the replay.",
+              "What the camera added",
+              "[17. Check what the replay added](#17-check-what-the-replay-added)"
+            ],
+            [
+              "We called it clear.",
+              "The last good look",
+              "[How old was the call?](#how-old-was-the-call)"
+            ],
+            [
+              "They get over the wall before I can reload.",
+              "The landing",
+              "[01. Retest the map after a new move](#01-retest-the-map-after-a-new-move)"
+            ],
+            [
+              "We almost made it across.",
+              "Time in view with the gun down",
+              "[02. Time the exposed part of the trip](#02-time-the-exposed-part-of-the-trip)"
+            ],
+            [
+              "I’m getting hit from another fight.",
+              "Who else uses the window",
+              "[03. Separate fights that start together](#03-separate-fights-that-start-together)"
+            ],
+            [
+              "Nobody takes the back way.",
+              "Where the guard aims",
+              "[04. Watch who turns to cover the flank](#04-watch-who-turns-to-cover-the-flank)"
+            ],
+            [
+              "We can’t get out of spawn.",
+              "Both exits after a loss",
+              "[05. Protect the first choice after spawn](#05-protect-the-first-choice-after-spawn)"
+            ],
+            [
+              "We get there together and still lose.",
+              "The trip back",
+              "[06. Check the same play from both starts](#06-check-the-same-play-from-both-starts)"
+            ],
+            [
+              "Everybody takes the tunnel.",
+              "The weapon at the far end",
+              "[07. Change the risk along each route](#07-change-the-risk-along-each-route)"
+            ],
+            [
+              "Every map plays the same.",
+              "The first plan a team gives up",
+              "[08. Give each map a memorable problem](#08-give-each-map-a-memorable-problem)"
+            ],
+            [
+              "We figured it out the first night.",
+              "An opponent who’s seen it twice",
+              "[After both teams know the play](#2-after-both-teams-know-the-play)"
+            ],
+            [
+              "I saw the light and still got caught.",
+              "The last safe start",
+              "[Work back from the shutter](#work-back-from-the-shutter)"
+            ],
+            [
+              "The crane stalls the match.",
+              "The warning and the frame when play resumes",
+              "[09. Make the event change a plan](#09-make-the-event-change-a-plan)\n[10. Find the cheapest useful effect](#10-find-the-cheapest-useful-effect)"
+            ],
+            [
+              "I’m dead before I can fire.",
+              "Aim time and the first hit",
+              "[11. Separate aim time from survival time](#11-separate-aim-time-from-survival-time)"
+            ],
+            [
+              "We always lose the last order.",
+              "How long the plate sat by the sink",
+              "[The last order in a shared kitchen](#the-last-order-in-a-shared-kitchen)"
+            ],
+            [
+              "I spent half the game waiting for them.",
+              "What the others needed you for",
+              "[The trip just to talk](#the-trip-just-to-talk)"
+            ],
+            [
+              "The best loot decides the round.",
+              "The squad that passed it up",
+              "[12. Let a squad decline a gamble](#12-let-a-squad-decline-a-gamble)"
+            ],
+            [
+              "Everyone camps the exit.",
+              "The first possible interruption",
+              "[13. Decide why finalists must move](#13-decide-why-finalists-must-move)"
+            ],
+            [
+              "I couldn’t tell why they stopped chasing.",
+              "The turn the broadcast missed",
+              "[14. Make the reversal visible](#14-make-the-reversal-visible)"
+            ],
+            [
+              "We keep rebuilding the room.",
+              "The disputed shot",
+              "[15. Draw in layers and walk the map](#15-draw-in-layers-and-walk-the-map)\n[16. Shorten the path to a playable test](#16-shorten-the-path-to-a-playable-test)"
+            ],
+            [
+              "We won more often. I liked it better before.",
+              "Which round they’d play again",
+              "[The round they’d play again](#the-round-theyd-play-again)"
+            ]
+          ],
+          "widths": [
+            30.5,
+            26.5,
+            43
           ]
         }
-      ]
+      ],
+      "key": "8.2"
     },
     {
-      "title": "Events and combat timing",
-      "deck": "With sound off, the carrier at the fork has to wait for the warning lamp. It lights up three tenths of a second too late to start across.",
-      "sections": [
-        {
-          "key": "3.1",
-          "title": "09 · Make the event change a plan",
-          "body": [
-            "Save two copies of a crossing. In one the crane holds a container above the road. In the other the container sits on the road, blocking a sniper’s view of the near lane. A runner can still pass along either side.",
-            "Have each squad defend both versions. Mark where the sniper sets up. If the sniper stays put, let the attackers rehearse a run behind the container. Watch whether the defender finally changes position once the runners know where they’re safe.",
-            "### Time the warning from the carrier’s position",
-            "An early elevator proposal included a siren before the lift rose into a long, open lane. The same retrospective suggests a shorter transition on Recovery to suit the speed of travel. [V18] [V19] [V20]",
-            "On Quarantine, retracting panels expose a drop near the Uplink drone. [S02] For a hazard like that, compare the last instant a slow carrier can turn away with the first instant the carrier can see or hear the warning. Run a second time with sound off.",
-            "Back at the crane, let the attackers lower the container with a switch, much as a player could operate a mechanical door in an early Ascent build. [S05] Compare that attack with a scheduled drop the sniper can plan around."
-          ]
-        },
-        {
-          "key": "3.2",
-          "title": "10 · Find the cheapest useful effect",
-          "body": [
-            "The proposed elevator would have let attackers cross exposed ground inside the raised structure. A retrospective attributes the cancellation to performance trouble. [V21] [V22] There’s no frame trace to tell us which part of the effect was expensive.",
-            "For a similar crossing I’d start with a plain moving panel. It needs to shield a runner through the middle of the lane while leaving the defender a view of both exits.",
-            "### The frame when a runner reappears",
-            "Record the busiest crossing you can stage. Replay those inputs on an empty lane, with the panel and with the full lift. Use the same camera. Start on the slowest supported machine and repeat on a second platform. Halo’s Forge guidance also calls for checks across platforms. [S01]",
-            "Step through the frames around the first sight of the runner. A long frame there can cost the defender a shot. Try disabling one effect, such as dust from the lift, and compare frame durations. If the panel hides both exits, narrow it before comparing hits in live rounds.",
-            "Play one round with the countdown hidden. Players watching a lift rise may know exactly how long they have left to cross. A panel that pops up instantly gives them no such cue."
-          ]
-        },
-        {
-          "key": "3.3",
-          "title": "11 · Separate aim time from survival time",
-          "body": [
-            "In November 2023 a Modern Warfare III update cut the Striker 9’s aim-down-sights time from 275 to 225 milliseconds. It also dropped maximum damage from 32 to 27. [S07]",
-            "A defender already looking down the sights has finished aiming before the duel starts. For an opponent who starts aiming at the corner, the new setting saves 50 milliseconds. The lower damage can affect both players once they start landing shots.",
-            "### Four versions of the same duel",
-            "Pair each aim time with each damage value. Keep the range, armor and fire rate the same. Swap roles after each set, then run all four settings with both players moving. Log the input device. Fortnite offered a touch control that waited for the player to finish aiming before firing. [S11]",
-            "Time first sight to first aimed shot. Record shots from the hip separately and check how long sprinting prevents any shot. For each elimination measure the interval from first hit to death.",
-            "Of everyone hit, how many landed a return hit? How many escaped? Count a player who did both in each tally. If players can aim in time but rarely get around the corner, check the movement penalty from the first hit. [S04]"
-          ]
-        },
-        {
-          "key": "3.4",
-          "title": "A shutter at the depot",
-          "body": [
-            "At the fork a carrier needs 2.2 seconds to get under the shutter. The motor starts at zero. Three seconds later the carrier can no longer clear the sill. A departure at 0.8 seconds leaves no margin for a late input.",
-            {
-              "diagram": "shutter"
-            },
-            "The motor is audible from the start. A carrier relying on the lamp has just 1.9 seconds to make a 2.2-second trip.",
-            "Set the lamp to flash when the motor starts. Film the carrier’s first turn with the sound off. A player who sprints toward the shutter may have read the flash as permission to cross. Try lighting the detour instead."
-          ]
-        },
-        {
-          "key": "3.5",
-          "title": "The last order in a shared kitchen",
-          "body": [
-            "The meal is ready. The clean plate is still by the sink, across the kitchen from the cook. The round ends before the two players get the food onto the counter.",
-            "In Overcooked! All You Can Eat, Assist Mode lets a group change order timers, the length of a level and the delay before a player returns. It also lets the group turn off order expiration. [S12]",
-            {
-              "widths": [
-                32,
-                30,
-                38
-              ],
-              "table": [
-                [
-                  "Observation",
-                  "Change one rule",
-                  "Look for"
-                ],
-                [
-                  "Order expires first",
-                  "Extend order timers",
-                  "Can the pair recover the dish?"
-                ],
-                [
-                  "Round ends first",
-                  "Extend the round",
-                  "Do they serve or start over?"
-                ],
-                [
-                  "Cook is respawning",
-                  "Shorten respawn",
-                  "Does the handoff resume?"
-                ]
-              ]
-            },
-            "### The trip from the sink",
-            "Watch a failed order with both timers visible. Mark when the plate was clean and when someone picked it up. Ask the cook when they noticed it. A plate that sits for six seconds suggests a different test from one that spends six seconds in transit.",
-            "For the long trip, put a pass-through shelf beside the sink and restore the original timers. If the plate sat unnoticed, try a sound when the washing finishes. Leave the walk intact for a team that likes coordinating the handoff."
-          ]
-        }
-      ]
+      "id": "reading-from-the-start",
+      "level": 2,
+      "title": "Reading from the start",
+      "body": [
+        "[Your first investigation](#your-first-investigation) · [One change for the next build](#one-change-for-the-next-build)",
+        "1. [The last chance to turn](#1-the-last-chance-to-turn)",
+        "2. [After both teams know the play](#2-after-both-teams-know-the-play)",
+        "3. [When to leave it alone](#3-when-to-leave-it-alone)",
+        "4. [Back to the loading dock](#4-back-to-the-loading-dock)",
+        "[Field tests 01 to 17](#field-tests-01-to-17) · [Playtest sheet](#playtest-sheet) · [Index](#index-of-terms)",
+        "We’ll return to the depot. The battery race, mill crossing and kitchen are separate games. The scenes and round records are examples I made up. Links to studio accounts show what those teams tried. The [companion](#companion-and-sources) includes the dock plan and worksheets."
+      ],
+      "key": "8.3"
     },
     {
-      "title": "Playing for the exit",
-      "deck": "The ramp team reaches the boat two seconds ahead of its rivals. From the pier, the other team can see them waiting to board.",
-      "sections": [
-        {
-          "key": "4.1",
-          "title": "12 · Let a squad decline a gamble",
-          "body": [
-            "I’d follow the first squad that steers away from the marked landing site. Check what they pick up on the outskirts and whether they can get a shot at the next objective before the squad from the hot spot takes it.",
-            "Fortnite v9.10 marked randomly chosen Hot Spots in gold. Players could shoot down carriers there for weapons and ammunition. [S06] A separate proposal put loadout pods at changing locations for squads willing to contest them on landing. [V24]",
-            "### Mark the pods during descent",
-            "Show the pods while players can still steer. For a second group, reveal them at touchdown. Save the random seeds that determine the placements so both groups can play the same layouts. Switch groups between conditions on fresh seeds to avoid giving anyone advance knowledge.",
-            "Look at the last point where a change of course was possible. How many rivals could the squad see? Compare squads of similar experience. Confident players may pick the crowded spot regardless of the prize.",
-            "In a scavenging mode the surprise may be worth keeping. Let players trade for a weapon on the outskirts before they meet the squad that took the pods. Follow both groups to the objective again."
-          ]
-        },
-        {
-          "key": "4.2",
-          "title": "13 · Decide why finalists must move",
-          "body": [
-            "The first player at the exit can aim straight down the only approach. Every late arrival has to cross that sightline.",
-            "That’s the first position I’d try in a proposed extraction tournament. An early version divided entrants among local survival contests. In a later version, five players from each of four maps would reach a final. A single exit would open after twenty minutes and the first player out might win. [V26] [V27]",
-            "### Test the last minute",
-            "Start with equally equipped players within reach of the exit. In one round the exit opens on a clock. In another, a player must reach a switch to start the same countdown. Alternate the rounds and rotate the starts. Log the first arrival, the winner and the time eliminated players spend waiting.",
-            "If the guard wins either way, try two approaches from different angles. Riot wanted several ways into monster fights in League of Legends so one choke point wouldn’t decide them. [S08] Check that a player using the switch can still get back into the race.",
-            "Where a shrinking boundary forces the approach, tune the trip in stages. Epic moved Fortnite storm circles 8 and 9 sooner and farther while allowing circle 12 more time to close. [S11]"
-          ]
-        },
-        {
-          "key": "4.3",
-          "title": "14 · Make the reversal visible",
-          "body": [
-            "On the broadcast, a squad boards the boat while two opponents hesitate on the pier. In this staged clip, the pair stop when a scout doubles back to cover the pier. The broadcast camera was still following a fight on the ramp.",
-            "One assessment of Apex Legends rated the competition highly and questioned how often careful ranked play produces a surprising highlight. It also suggested that regular ranked players might be especially inclined to watch. [V28] [V29] [V30] I’d start by finding out what a newcomer can follow in the boarding clip.",
-            "Show one group the ramp camera. Give a second group the same cut with a small overhead view. Both groups get the boarding rule and the same timer. Include regular players and newcomers in each group.",
-            "### Why did the pursuit stop?",
-            "Play the clip once. Ask each viewer why the opponents stopped. Hand out a blank plan of the pier and ask viewers to mark the position of any player they think could hit the pair. Check whether they identified the scout and placed the scout within sight of the pier.",
-            "For a game with hidden roles, try showing the overhead view only in the replay. A live view might give away the identity spectators are trying to work out."
-          ]
-        },
-        {
-          "key": "4.4",
-          "title": "The last boat",
-          "body": [
-            "Three piers lead to one boat. The ramp team gets there in four seconds, the pier team in six. Boarding opens at eight seconds. A player needs two uninterrupted seconds aboard to win. A hit resets that player’s progress.",
-            {
-              "diagram": "boat"
-            },
-            "Now open boarding at four seconds. The first player can finish at six, just as a rival gets a clear shot from the pier. If the hit and the end of boarding fall on the same simulation tick, which one counts first? Run that case with recorded inputs and check the order of events.",
-            "### The moment boarding starts",
-            "Show one group the view from the boat and another the view above the piers. Leave the clock visible. Ask viewers to mark the last instant a hit would have mattered. A camera that misses the first step aboard can make a legal departure look instant."
-          ]
-        }
-      ]
+      "id": "your-first-investigation",
+      "level": 1,
+      "title": "Your first investigation",
+      "body": [
+        "Here’s a game you can try with one friend. Red and Blue start at opposite ends of a yard. To score, take the battery in the middle and carry it home. You can race for it or hang back and shoot as your opponent reaches out.",
+        "Red gets there first every time. Before moving the battery, find out whether the lead goes with the player or the starting spot."
+      ],
+      "key": "8.4"
     },
     {
-      "title": "From a sketch to a decision",
-      "deck": "Two designers marked the first fight in different places on the same plan. Build the room and try both shots.",
-      "sections": [
+      "id": "swap-ends",
+      "level": 2,
+      "title": "Swap ends",
+      "body": [
+        "Red starts at a gate with the battery in plain sight. Blue starts under an arch, just as far away, with a stack of pallets in the way.",
+        "On your own map use any pickup both players want. A box you can touch will do for the race.",
+        "Walk both routes together so nobody loses time looking for the battery. Leave the guns alone. Race twice, swap ends and race twice more. Mark where the second player was at the first touch.",
         {
-          "key": "5.1",
-          "title": "15 · Draw in layers and walk the map",
-          "body": [
-            "One mark is at the dock door. The other is on the landing above it. Both designers timed the run correctly. Only one drew the window high enough to see the landing.",
-            "On paper, a designer sketched elevation, lanes and starting positions in separate passes. A printout of Solar served for notes during a review. [V31] [V32] In a Forge session, the builder wanted to settle the footprint and scale before adjusting individual sightlines. [V33] [V34]",
-            "For the depot, draw the paths on one copy of the plan. On another, shade the places where a guard at the window can see a standing runner. Use a second color where the runner is still visible crouching. Add the start positions and arrival times last.",
-            "### A blockout of the landing",
-            "A blockout is a playable model made from simple shapes. The Ascent team played its rough layouts several times a week. [S05] For this dispute, build just the door, stairs and window at full scale.",
-            "Run the actual characters from both starts. Save both camera views at the first glimpse of the opponent and at the first possible hit. For a dispute about footsteps, put a listener under the landing and repeat the run on the floor material you plan to ship."
+          "table": [
+            [
+              "Who started at the gate",
+              "First race",
+              "Second race"
+            ],
+            [
+              "Me",
+              "I win by a paving slab.",
+              "I win by a slab."
+            ],
+            [
+              "My friend",
+              "They win by a slab.",
+              "They win by two."
+            ]
+          ],
+          "widths": [
+            39,
+            31,
+            30
+          ]
+        },
+        "If your friend wins from both ends, follow them through the turn. In the four races above, the player at the gate always wins. I’d take a closer look at the run around the pallets."
+      ],
+      "key": "8.5"
+    },
+    {
+      "id": "move-one-thing",
+      "level": 2,
+      "title": "Move one thing",
+      "body": [
+        "On a copy of the yard, move the battery half a paving slab toward the arch. Race again. This time we each win from both ends.",
+        "Give your friend at the gate a rifle. Their job is to stop the pickup. Press against the pallets and reach for the battery.",
+        "You can pick it up through the corner. The player at the gate never gets a shot.",
+        "Put the battery back. Slide the stack along the wall just far enough to let the player from the arch cut the corner.",
+        "Try reaching through the pallets again. Run the race, then let one player hang back and fire as the other reaches out. Swap jobs and ends. Here either player can win the race and both have to step into the open for the pickup. I’d keep the new stack for the next game.",
+        "Blue used to slip behind those pallets on the way home. Take the first turn chasing Blue back to the arch."
+      ],
+      "key": "8.6"
+    },
+    {
+      "id": "how-much-can-you-find-out-tonight",
+      "level": 2,
+      "title": "How much can you find out tonight?",
+      "body": [
+        {
+          "table": [
+            [
+              "Who’s available",
+              "A useful job",
+              "What to save for later"
+            ],
+            [
+              "Just you",
+              "Find the quickest trip from each end. Try the grab through the corner.",
+              "Whether the other player can interrupt it."
+            ],
+            [
+              "You and a friend",
+              "Swap ends. Try taking the battery and letting the other player take it.",
+              "What happens when an escort gets there first."
+            ],
+            [
+              "Two teams",
+              "Play the battery game with teammates. Follow the carrier home.",
+              "Give the losing side time to practice a reply."
+            ]
+          ],
+          "widths": [
+            22,
+            38,
+            40
+          ]
+        },
+        "[Compare both starts in test 06](#06-check-the-same-play-from-both-starts) · [Build just the disputed sightline in test 15](#15-draw-in-layers-and-walk-the-map)"
+      ],
+      "key": "8.7"
+    },
+    {
+      "id": "one-change-for-the-next-build",
+      "level": 1,
+      "title": "One change for the next build",
+      "body": [
+        "Pick one moment you’d like to play differently. Write down what each side was trying to do. A line or two in each space will do. Leave the last one until you’ve played.",
+        {
+          "table": [
+            [
+              "Question",
+              "Your notes"
+            ],
+            [
+              "What did you want the players to experience?",
+              ""
+            ],
+            [
+              "What happened instead?",
+              ""
+            ],
+            [
+              "What could explain it? Give a second explanation.",
+              ""
+            ],
+            [
+              "What could the player reasonably have done?",
+              ""
+            ],
+            [
+              "What’s the smallest change worth trying?",
+              ""
+            ],
+            [
+              "What result would change your mind?",
+              ""
+            ],
+            [
+              "Who might lose something if it works?",
+              ""
+            ],
+            [
+              "What will you keep, change or undo?",
+              ""
+            ]
+          ],
+          "widths": [
+            51,
+            49
+          ]
+        },
+        "For a play you disagree about, use the [longer sheet](#playtest-sheet). Save the old build so you can try the same play again."
+      ],
+      "key": "8.8"
+    },
+    {
+      "id": "1-the-last-chance-to-turn",
+      "level": 1,
+      "title": "1. The last chance to turn",
+      "body": [
+        "Back at the depot, a runner has seven seconds to reach shelter. They take the open dock and die under fire from the roof. Did they miss the stair door?",
+        "Before showing the replay, give the player a pencil and a plan of the yard. Ask them to draw both ways across.",
+        "They put the door in exactly the right place. I was about to paint it yellow.",
+        "Now I want to know when they saw it."
+      ],
+      "key": "8.9",
+      "chapter": 1
+    },
+    {
+      "id": "four-runners-at-the-same-door",
+      "level": 2,
+      "title": "Four runners at the same door",
+      "body": [
+        "Four runners have seven seconds to reach shelter by the stairs or across the loading dock. All four pass the stair door and get shot on the dock. Ask each one to walk you through the turn.",
+        {
+          "table": [
+            [
+              "What you learn",
+              "What to try"
+            ],
+            [
+              "By the time they saw the door they’d passed the turn.",
+              "Move the sign back along the approach. Leave the door where it is."
+            ],
+            [
+              "They thought it was locked.",
+              "Give it the handle and light used on the first door they opened. Let a fresh player try it."
+            ],
+            [
+              "They knew the way. A teammate filled the doorway.",
+              "Send the pair through in the other order. Watch the second player."
+            ],
+            [
+              "They thought the stair would take too long.",
+              "Give them a second to spare. See which way they go."
+            ]
+          ],
+          "widths": [
+            43,
+            57
+          ]
+        },
+        "Save a newcomer for the sign test. A player who’s just drawn the door knows where to look. [Check what the replay added](#17-check-what-the-replay-added).",
+        "The runner from our first round draws a line from the roof across the first steps. They took the short way because they expected to come under fire either way.",
+        "Put somebody on the roof and try the shot."
+      ],
+      "key": "8.10"
+    },
+    {
+      "id": "whose-decision-was-it",
+      "level": 2,
+      "title": "Whose decision was it?",
+      "body": [
+        "The shooter can turn from the dock to the stairs without taking a step. The runner’s best chance may depend on the teammate by the truck who called the dock clear.",
+        "That player has three rounds left. They can fire at the roof while the runner crosses or duck to reload for the fight beyond the fork. Watch the same few seconds from the truck.",
+        {
+          "table": [
+            [
+              "Question",
+              "At the truck"
+            ],
+            [
+              "What did the player know?",
+              "The roof was empty at the last look. How long ago was that?"
+            ],
+            [
+              "What could they do?",
+              "Stay up, reload or call the runner back."
+            ],
+            [
+              "How long did they have?",
+              "Work back from the last start that gets the runner there in time. Fit the reload in if you can."
+            ],
+            [
+              "What would it cost?",
+              "Covering the crossing could use up the last three rounds."
+            ],
+            [
+              "What could they change?",
+              "Try the crossing with the rifle up and again with the partner reloading. Stay for the next fight."
+            ]
+          ],
+          "widths": [
+            36,
+            64
+          ]
+        },
+        "I stop backing up the recording when I find a play somebody could have made with what they knew then, at a price they might reasonably have paid. Let the other side try to beat it.",
+        "In a game of capture the flag, two defenders have to stop a theft. One watches the flag. The other covers a back door. An attacker slips in when the door guard turns to help at the flag.",
+        "Swap jobs and try the theft again. If both defenders have to turn away from the door to save the flag, move the flag into view of the doorway. Can the pair now cover both?"
+      ],
+      "key": "8.11"
+    },
+    {
+      "id": "work-back-from-the-shutter",
+      "level": 2,
+      "title": "Work back from the shutter",
+      "body": [
+        "Two players deliver crates to a warehouse. A motorized shutter closes across the shortcut. If you can’t get through, you have to haul your crate the long way around.",
+        "From the line it takes 2.2 seconds to cross. The shutter closes three seconds after the motor starts. The carrier wins a tie.",
+        {
+          "diagram": "shutter"
+        },
+        "The last safe start is 3.0 minus 2.2, or 0.8 seconds. With the sound off, your first warning is a lamp at 1.1. You’re already three tenths late.",
+        "Light it as soon as the motor starts. If players take the flash as permission to cross, try lighting the detour.",
+        "Send both carriers. The leader backs up and traps the second player. Shift the crates by the wall until the two can pass.",
+        "Check the time with the same load and approach speed. Start earlier each run until you make it. Let a newcomer try.",
+        "[Check a finish that comes down to a tie](#13-decide-why-finalists-must-move)."
+      ],
+      "key": "8.12"
+    },
+    {
+      "id": "the-cost-of-finding-out",
+      "level": 2,
+      "title": "The cost of finding out",
+      "body": [
+        "In a freight yard, a runner has ten seconds to get through a door before it shuts. A teammate scouts a guard booth overlooking the gap between two wagons. Can the scout get word back in time to change the route?",
+        "The runner can sprint straight across or follow a low wall and walk the last few steps with a weapon ready.",
+        {
+          "diagram": "freight"
+        },
+        {
+          "table": [
+            [
+              "Route",
+              "Trip",
+              "In view",
+              "Gun ready",
+              "Time to answer in the gap"
+            ],
+            [
+              "Sprint",
+              "4.0 s",
+              "1.2 to 3.8 s",
+              "3.6 s",
+              "0.2 s"
+            ],
+            [
+              "Wall",
+              "5.5 s",
+              "4.0 to 5.2 s",
+              "3.8 s",
+              "1.2 s"
+            ]
+          ],
+          "widths": [
+            18,
+            12,
+            22,
+            17,
+            31
+          ]
+        },
+        "Under fire I’d pay the extra second and a half for the wall. I can shoot back the whole time I’m in view.",
+        "The runner waits for the scout. At four seconds the scout goes to look. At five the runner hears the booth is occupied and sprints straight across.",
+        "Work back from the door. The wall takes 5.5 seconds. Even if the runner wins a tie at ten, the last start was 4.5. The report came half a second too late.",
+        "Before moving the scout, give the runner the answer for free at the start. Try the booth empty and occupied. If the runner sprints both times, play the guard. See how soon you can get a shot past the end of the wall.",
+        "If the answer changes the route, send the scout earlier. Let the guard see the scout coming.",
+        "Try the same timing problem in a racing game. A driver can take the fast line through a bend or turn in early to block a pass. The car behind has one burst of speed left.",
+        "Tell the driver about the boost before the bend. If they protect the inside, put a light on the pursuing car. Watch the driver’s mirror on the way in. When does the light come into view, and when do they have to start the turn?",
+        "[Time the exposed part of a trip](#02-time-the-exposed-part-of-the-trip) · [Try the tunnel with two weapons](#07-change-the-risk-along-each-route)"
+      ],
+      "key": "8.13"
+    },
+    {
+      "id": "2-after-both-teams-know-the-play",
+      "level": 1,
+      "title": "2. After both teams know the play",
+      "body": [
+        "In this team shooter the attackers win by crossing a river under fire. Two guards hold the bridge. Upstream, the attackers can pull a handle at a mill to shut off the water. Both teams can see the waterwheel stop.",
+        "As the river drops, a shallow crossing opens between the mill and the bridge. Two players can get across this ford before the water comes back.",
+        "The first night somebody finds the handle. The next night both guards run to the ford as soon as the wheel stops. By Friday the attackers are pulling the handle to clear the bridge.",
+        "I’d keep the handle even if nobody set foot in the river that night."
+      ],
+      "key": "8.14",
+      "chapter": 2
+    },
+    {
+      "id": "what-the-wheel-gives-away",
+      "level": 2,
+      "title": "What the wheel gives away",
+      "body": [
+        "At the mill, attackers must cross a river. Guards hold the bridge. Pulling a handle lowers the water enough to wade across at a ford. The mill wheel is visible from both crossings.",
+        "In one build the wheel stops when someone steps into the ford. In another it stops when the handle moves. Give the guards time to reach the ford in either build.",
+        "Try the second rule with a friend and a coin. Draw both crossings. Secretly write down which one you’ll take and whether you pull the handle. Announce whether the wheel’s turning. Your friend puts the coin on the crossing they’ll defend. Show them your choice.",
+        "Once they’ve seen you take the bridge with the wheel stopped, stop it again. Watch the coin.",
+        "Time the run back up the bank. A guard who can still catch you at the bridge can afford to fall for the bluff every round."
+      ],
+      "key": "8.15"
+    },
+    {
+      "id": "a-good-play-can-lose",
+      "level": 2,
+      "title": "The fifth trip to the ford",
+      "body": [
+        "Four rounds in a row, the mill wheel stops and both guards leave the bridge in time to catch the attackers crossing the ford. On the fifth, the wheel stops again. The guards leave. The attackers walk across the bridge.",
+        "Show another defender the first four rounds. Have them pick a post for the fifth before you play it. Ask which crossing they’re willing to lose.",
+        {
+          "table": [
+            [
+              "Last round",
+              "A play to try",
+              "Watch the other end"
+            ],
+            [
+              "Both guards left the bridge.",
+              "Stop the wheel. Send the pair over the bridge.",
+              "How far does the second guard get before turning back?"
+            ],
+            [
+              "One stayed behind.",
+              "Send two across the riverbed against one.",
+              "Can the bridge guard help without giving up the bridge?"
+            ],
+            [
+              "The guards covered one another from the bank.",
+              "Leave the water running. Go after the bank first.",
+              "Who can still see the handle?"
+            ]
+          ],
+          "widths": [
+            30,
+            35,
+            35
+          ]
+        },
+        "If one player on the bank can stop every crossing and watch the handle too, mark that spot. The first week of clever play may be the time it took everybody to find it.",
+        "Give the attackers the recording and a night to work on a reply. If their best plan depends on the guard missing, try a stack of timber across the view of the ford. Leave the long shot downriver.",
+        "[Watch a quiet back stair](#04-watch-who-turns-to-cover-the-flank) · [Try a bluff with a crane](#09-make-the-event-change-a-plan) · [Compare two maps](#08-give-each-map-a-memorable-problem)"
+      ],
+      "key": "8.16"
+    },
+    {
+      "id": "the-guest-who-knows-where-to-go",
+      "level": 2,
+      "title": "The guest who knows where to go",
+      "body": [
+        "In the [January 2011 SpyParty playtest](https://web.archive.org/web/20260606010802/http://www.spyparty.com/2011/02/12/action-test-seduce-target-and-new-maps-playtest-reports/), one player had to complete missions while passing for a party guest. The Sniper had to pick the Spy out of the crowd. The designer had worried that timing a button press would distract the Spy from acting the part.",
+        "A well-timed press could hide a movement that gave the Spy away. The designer noticed the Sniper watching for guests who seemed unusually sure of where to go.",
+        "Back at the mill, hide the wheel from the guards. If they start following the player who heads for the handle, put spare ammunition beside it. Now there’s a second reason to go."
+      ],
+      "key": "8.17"
+    },
+    {
+      "id": "what-a-call-is-worth-next-round",
+      "level": 2,
+      "title": "What a call is worth next round",
+      "body": [
+        "At the freight depot, East has seven seconds to get one runner to shelter. A partner by the truck calls the loading dock clear. A shot from the roof kills the runner halfway across.",
+        "Ask when the partner last looked. On the next accurate call, mark how far the runner goes before checking the roof. Ask each player separately what they expected the other to do.",
+        "Suppose the runner stops at the truck three times running. On the fourth trip the caller offers to cover the roof and keeps the rifle up. The runner goes straight across.",
+        "Try a pair without microphones. The runner can see the rifle until the caller ducks to reload. If the runner goes by that signal, mark the view to keep before you move the truck.",
+        "[Check both players’ views](#17-check-what-the-replay-added)."
+      ],
+      "key": "8.18"
+    },
+    {
+      "id": "3-when-to-leave-it-alone",
+      "level": 1,
+      "title": "3. When to leave it alone",
+      "body": [
+        "Put the same bridge in four different games. In each one, half the players who try to cross die. Somebody wants a low wall along the side.",
+        "Pick a job for the bridge and try each crossing with and without the wall.",
+        {
+          "table": [
+            [
+              "What you wanted",
+              "Where to look"
+            ],
+            [
+              "Get back to the fight after a death.",
+              "Give the winners the best view of the bridge. Walk back from [spawn](#05-protect-the-first-choice-after-spawn)."
+            ],
+            [
+              "Cross with help from a partner.",
+              "Stand where the partner would be. Try the [covering shot](#03-separate-fights-that-start-together)."
+            ],
+            [
+              "Risk a shortcut to catch the leader.",
+              "Take the long way. Check whether you still have a race."
+            ],
+            [
+              "Have one last chance to interrupt a capture.",
+              "Mark the first place you can [fire on the flag](#06-check-the-same-play-from-both-starts)."
+            ]
+          ],
+          "widths": [
+            40,
+            60
+          ]
+        },
+        "A wall that gets a returning player back in the fight might block a partner’s covering shot. Try that shot yourself."
+      ],
+      "key": "8.19",
+      "chapter": 3
+    },
+    {
+      "id": "the-last-player-around-the-corner",
+      "level": 2,
+      "title": "The last player around the corner",
+      "body": [
+        "In capture the flag, three escorts lead the carrier home. A guard around the corner lets all three pass, then shoots the carrier in the back.",
+        "Send the second escort through facing back. Watch how much ground the team gives up in front.",
+        "Let the guard fire early. If they can kill the first escort and still get the same shot at the carrier, move the hiding place farther from cover."
+      ],
+      "key": "8.20"
+    },
+    {
+      "id": "a-jump-you-cant-take-back",
+      "level": 2,
+      "title": "Jumping off the ledge",
+      "body": [
+        "A team of smugglers has to get a package aboard a boat before it sails. The carrier can take the ramp or jump off a ledge. A guard under the pier can shoot them in midair.",
+        "Can a partner on the ramp draw the guard out? Check whether the carrier can make the deadline on foot.",
+        "On a copy, let the carrier steer back onto the ledge. Count the deaths you save. If they can jump until the guard runs out of ammunition and still catch the boat, take the extra control out."
+      ],
+      "key": "8.21"
+    },
+    {
+      "id": "the-trip-just-to-talk",
+      "level": 2,
+      "title": "The trip just to talk",
+      "body": [
+        "In an early version of [The Presence](https://purplelanterngames.com/2023/12/16/the-path-of-development/), players controlling visitors could speak to each other only while their characters shared a room. Players walked over to speak to one another and walked back again. Some who spent time alone felt left out. The designer eventually let them talk through one doorway.",
+        "Draw a floor plan for a game of your own. Three players have to leave a house together. Two are in the hall choosing an exit. The third watches the stairs in the next room. Only the lookout has seen which way the guard went.",
+        "Give each player one move per turn. Under the original rule, the lookout has to leave the stairs to report, or somebody has to go and ask. Watch who spends a turn getting within earshot.",
+        "Ask the lookout what they were doing while the others talked. They may enjoy deciding how long to watch the stairs before going next door. If the pair in the hall settle everything and come back to collect them, try the doorway rule. Give the lookout a chance to change the route."
+      ],
+      "key": "8.22"
+    },
+    {
+      "id": "the-last-order-in-a-shared-kitchen",
+      "level": 2,
+      "title": "The last order in a shared kitchen",
+      "body": [
+        "In a two-player kitchen game, the cook needs a clean plate from the washer to serve a meal. Each order has a deadline and the round has its own clock. The bell goes while the washer is bringing the last plate.",
+        "Which clock ran out? In Assist Mode, [Overcooked! All You Can Eat](https://www.team17.com/news/overcooked-all-you-can-eat-updated-faqs) lets a group adjust the order timer, round length and wait to return after a fall separately.",
+        {
+          "table": [
+            [
+              "What ran out",
+              "Change one rule",
+              "Follow the handoff"
+            ],
+            [
+              "Time on the ticket",
+              "Extend the order timer.",
+              "Do they finish the dish or start another?"
+            ],
+            [
+              "Time in the round",
+              "Extend the round.",
+              "Who leaves their station for the plate?"
+            ],
+            [
+              "Time to get back after a fall",
+              "Shorten the return.",
+              "Who carries the plate now?"
+            ]
+          ],
+          "widths": [
+            27,
+            33,
+            40
+          ]
+        },
+        "Time the plate from the moment it’s clean. If it sits for six seconds, try a sound when it’s ready. If the washer spends those seconds walking, cut a shelf through the wall.",
+        "The walk takes all six seconds. Try the shelf with the original timers. The cook can reach the plates and the dish goes out. The washer spends the round at the sink. Before the change they took a plate over, read the tickets and called the next order on the way back.",
+        "Let the pair choose a kitchen. Swap jobs and ask again. Who liked carrying the plate?",
+        "Try a second set of tickets over the sink. Give the washer a turn calling the orders. [See the notes from this game](#one-change-in-the-kitchen)"
+      ],
+      "key": "8.23"
+    },
+    {
+      "id": "how-soon-to-send-help",
+      "level": 2,
+      "title": "How soon to send help",
+      "body": [
+        "On [Viaduct in Team Fortress 2](https://www.teamfortress.com/post.php?id=2754), two teams fight to take and hold a control point. In early tests, players who died got back so quickly that the team taking the point could hardly set up a defense. Valve added space outside the rooms where players returned to play and moved the starts farther away.",
+        "In a separate Team Fortress 2 prototype, the Engineer could give up a building to put down a [Repair Node](https://www.teamfortress.com/post.php?id=3539). It repaired nearby structures. Bases became hard to break. Valve tried reducing the benefit of several nodes working together.",
+        "One building the Engineer could give up was the Teleporter, a shortcut to the fight. Without it, fighting shifted back toward the players’ starting positions. Attackers had trouble holding the ground they’d gained. Matches ran long. Valve dropped the idea.",
+        "On your map, start a clock when the first teammate dies in a fight for ground. Stop it when they’re back where they can help. On defense, note what the winners had time to set up. On the attack, count who’s still alive when help arrives."
+      ],
+      "key": "8.24"
+    },
+    {
+      "id": "the-round-theyd-play-again",
+      "level": 2,
+      "title": "The round they’d play again",
+      "body": [
+        "A team wins more often after a map change and wants the old map back. Before showing the scores, ask each player to pick a round to replay and the instant to hand them the controls. Save a loss they want back and a win they’d skip.",
+        "Take the mill crossing. The attackers need to reach the far bank. They can take the bridge or pull a handle to drain a ford. The waterwheel stops when the handle moves.",
+        "A guard who blamed a missed shot asks to start just before the wheel stops. Play from there. Watch which crossing they head for before they can see anyone to shoot at.",
+        "On the other bank two attackers wait in the reeds for the guard to leave, then wait for the water to drop. Before cutting the second wait, give the teammate at the handle a turn to show you what they do with it.",
+        "If they use those seconds to get into position to cover the crossing, I’d leave the mill alone.",
+        "[See who benefits from a wait at the escape boat](#13-decide-why-finalists-must-move)."
+      ],
+      "key": "8.25"
+    },
+    {
+      "id": "4-back-to-the-loading-dock",
+      "level": 1,
+      "title": "4. Back to the loading dock",
+      "body": [
+        "In our four-on-four shooter, East needs one player across the depot in seven seconds. A teammate by the truck calls the dock clear. A runner heads for shelter and gets shot from the roof.",
+        "Give the runner and the caller separate plans of the yard. Ask them to shade the ground the caller checked.",
+        "Both mark the dock, the roof and a white stripe that anyone jumping onto the roof has to cross. Now ask how far they’d run on that call.",
+        "The runner draws all the way to the sheltered fork. The caller stops at the edge of the truck."
+      ],
+      "key": "8.26",
+      "chapter": 4
+    },
+    {
+      "id": "how-old-was-the-call",
+      "level": 2,
+      "title": "How old was the call?",
+      "body": [
+        "East takes the opening relay if one runner reaches the sheltered fork by 7.0 seconds. West must stop all four. Play continues beyond the fork. Watch the teammate at the truck who calls the dock clear.",
+        "The runner chooses a route at a seam in the concrete. From there the dock takes 1.4 seconds and the stairs take 1.9. They reach the seam at 4.9. Both routes still work on the clock.",
+        {
+          "diagram": "dock"
+        },
+        "West can use a boost jump to reach the roof. The caller can see the roof and a stripe that every jumper must cross. Leave the plywood screen marked X out of the yard for this run.",
+        "At 4.0 seconds the roof and the ground beyond the stripe are empty. The caller ducks to reload. A West player crosses the stripe just as the truck cuts off the view.",
+        "Put a target on the dock a step short of shelter. Cross the stripe at full speed at 4.0. Try the old climb and the new jump. Include any shot on the way up. Move the target back along the dock and try again. Here the whole line comes into view together.",
+        {
+          "table": [
+            [
+              "Opening run",
+              "Seconds from the start"
+            ],
+            [
+              "Last look from the truck",
+              "4.0"
+            ],
+            [
+              "Runner hears the end of the call",
+              "4.4"
+            ],
+            [
+              "Runner takes the dock",
+              "4.9"
+            ],
+            [
+              "First roof shot available with the boost",
+              "5.2"
+            ],
+            [
+              "Runner dies",
+              "5.6"
+            ],
+            [
+              "Runner would have reached shelter",
+              "6.3"
+            ],
+            [
+              "First roof shot available with the old climb",
+              "6.6"
+            ]
+          ],
+          "widths": [
+            64,
+            36
+          ]
+        },
+        "On the old climb the runner gets clear with three tenths to spare. The boost brings the shot forward by 1.4 seconds.",
+        "Suppose the runner heard the call instantly. From the last look at 4.0 to the first possible hit at 5.2, the roof is safe for 1.2 seconds. Even a runner already at the seam needs 1.4."
+      ],
+      "key": "8.27"
+    },
+    {
+      "id": "what-i-want-to-keep",
+      "level": 2,
+      "title": "What I want to keep",
+      "body": [
+        "I’d keep the jump. West gives up a defender on the ground to take the roof. I want East to be able to cross the dock with covering fire from the truck. A lone runner should be able to spend an extra half second on the stairs to escape the roof and take their chances with a guard on the ground.",
+        "Try the stair at 4.9. At 5.3 the roof shooter can hit the runner through the open side. At 5.7 the runner rounds the bend. Put the runner on the dock at 5.3. The same shooter can hit them without taking a step.",
+        "That’s the shot I’d work on first. Painting the door and shortening the call both leave it in place.",
+        "[Retest the jump](#01-retest-the-map-after-a-new-move) · [Check the shot from a neighboring fight](#03-separate-fights-that-start-together)"
+      ],
+      "key": "8.28"
+    },
+    {
+      "id": "a-sheet-of-plywood",
+      "level": 2,
+      "title": "Hanging the plywood",
+      "body": [
+        "Make two copies of the depot. On the first, hang a sheet of plywood between the roof and the first steps, at X on the plan. Run it down to the floor. Call this one Full.",
+        "Check the stairs from both ends of the roof and try the shot on the way up. The plywood stops it. The shooter can still see the dock.",
+        "Now stand at the ticket window below the roof. All you can see is plywood.",
+        "On the second copy cut away the bottom of the sheet. Call this one High. Try the shot from the window standing and crouching. Check that the roof shooter still hits plywood.",
+        {
+          "diagram": "screen"
+        },
+        "Two of us can work out which shots get through. To find out where West posts the guards, we need the rest of the team."
+      ],
+      "key": "8.29"
+    },
+    {
+      "id": "seven-deaths-down-to-two",
+      "level": 2,
+      "title": "Seven unanswered deaths down to two",
+      "body": [
+        "Compare twelve openings on the original map with twelve on Full. Follow the first East runner. Count a death as unanswered if the runner dies before firing or reaching shelter.",
+        {
+          "table": [
+            [
+              "First route",
+              "Bare stair",
+              "Full screen"
+            ],
+            [
+              "Stair",
+              "0 unanswered deaths in 2 starts",
+              "0 in 9"
+            ],
+            [
+              "Dock",
+              "7 in 10",
+              "2 in 3"
+            ],
+            [
+              "Both routes",
+              "7 in 12",
+              "2 in 12"
+            ]
+          ],
+          "widths": [
+            25,
+            41,
+            34
+          ]
+        },
+        "On Full the first runner took the dock in only three of twelve starts. Two died without firing. The third fired into empty space and died three tenths later.",
+        "Stair starts rose from two to nine. The roof still commanded the dock. East had mostly stopped going there.",
+        "In the next test everyone knows where the stair door is. Keep a shooter on the roof. Send a second guard to the ticket window overlooking the stairs or to the crates beside the dock. The runners can see a guard pass a gap in the railing on the way to the window.",
+        "On High, East took the dock six times in eight against the window and once in eight against the crates. On Full they took the dock once in eight against either assignment.",
+        "I picked High. Moving the guard seemed to change East’s mind.",
+        "Then I found a death I’d missed in the first test. A runner fired back on the stairs before dying, so the death never figured in our count. The shot came from the landing.",
+        "On Full we’d sent a guard to a boarded window eight times. We’d never sent that guard to the landing."
+      ],
+      "key": "8.30"
+    },
+    {
+      "id": "give-west-the-landing",
+      "level": 2,
+      "title": "Give West the landing",
+      "body": [
+        "A guard on the landing can see the last few steps on either map. Can one guard stop two runners? East needs just one of them to reach the fork by 7.0.",
+        "Put one guard on the landing. Send two runners up the stair at 4.9 and 5.1. The first comes into view at 6.4, the second at 6.6. The guard’s weapon takes half a second to fire again. One hit takes a runner out. The runner wins a tie at shelter.",
+        {
+          "table": [
+            [
+              "First hit",
+              "Ready again",
+              "Second runner due",
+              "Relay"
+            ],
+            [
+              "6.4",
+              "6.9",
+              "7.0",
+              "West stops both if the second shot hits."
+            ],
+            [
+              "6.5",
+              "7.0",
+              "7.0",
+              "East gets one through."
+            ]
+          ],
+          "widths": [
+            16,
+            20,
+            24,
+            40
+          ]
+        },
+        "Get two people on those steps. Can they run that close together? A handrail that puts the second runner a step behind may settle it.",
+        "West can put two guards on the landing and still cover the roof and crates. Let East try a reply. Follow the extra guard into the fight beyond the fork. Who took over the post they left?"
+      ],
+      "key": "8.31"
+    },
+    {
+      "id": "which-screen-goes-in-the-next-build",
+      "level": 2,
+      "title": "Which screen goes in the next build?",
+      "body": [
+        "For the next playtest I’d use the full sheet of plywood. It gets a lone runner up the stairs past the roof and leaves a fight on the landing. Let West choose where to post the guard.",
+        "Keep High on a second copy so a guard at the ticket window can still shoot under the sheet. Let both teams move freely. Save a crossing the pair arranged, one West broke up and what East tried next. Mark any play you couldn’t find.",
+        "Show the runner a guard passing the railing at 4.7. Both routes are still open. A shot from the window at 5.3 tells a second runner where the guard went. It’s too late to take the stairs, but they can still cover their partner or run the dock by 5.6. A shot from the landing at 6.4 comes too late for either route.",
+        "Put the second runner at the seam. Let the guard fire or hold the shot without warning. If the runner can use those three tenths to rescue the relay, I’d take High. If the window simply kills the first runner sooner and the pair can already arrange the crossing on Full, leave the sheet whole.",
+        "The [longer exercise](#companion-and-sources) lets you try the second shot on paper. You’ll need players to find out whether anyone would wait for it."
+      ],
+      "key": "8.32"
+    },
+    {
+      "id": "the-last-tenth",
+      "level": 2,
+      "title": "The last tenth",
+      "body": [
+        "Try one last relay with High, the sheet that leaves the ticket window open. The runner needs to reach the fork by 7.0. The teammate by the truck has three rounds in an automatic rifle. West takes the boost jump again.",
+        {
+          "table": [
+            [
+              "Seconds",
+              "What happens"
+            ],
+            [
+              "4.4",
+              "The runner hears that the roof is clear."
+            ],
+            [
+              "4.7",
+              "The runner sees a guard pass the railing."
+            ],
+            [
+              "4.8",
+              "The partner offers to cover the roof."
+            ],
+            [
+              "4.9",
+              "The runner hears the offer and slows short of the seam."
+            ],
+            [
+              "5.0",
+              "The runner lines up for the dock. A turn onto the stair still works."
+            ],
+            [
+              "5.1",
+              "The partner fires at the lip of the roof. Last possible stair start."
+            ],
+            [
+              "5.2",
+              "West comes up into the second shot and ducks."
+            ],
+            [
+              "5.4",
+              "The runner crosses the seam."
+            ],
+            [
+              "6.8",
+              "East takes the relay."
+            ]
+          ],
+          "widths": [
+            17,
+            83
+          ]
+        },
+        "At 5.4 the stair would get the runner there at 7.3. By the time they stepped over the seam there was only one way to go.",
+        "Stop at 5.0. Try the stair turn at the runner’s actual speed. Then start again at 4.4, before the offer. This time the partner calls the reload. The runner takes the stair at 5.0 and makes the fork at 6.9.",
+        "Afterward the partner marks the first shot as the signal to cross. The runner puts a finger on 4.9, when they heard the promise. The recording puts the turn before the shot. It can’t tell us when the runner trusted the call.",
+        "Leave the recording on. The teammate has one round left in the rifle and somebody’s coming up the stairs."
+      ],
+      "key": "8.33"
+    },
+    {
+      "id": "field-tests-01-to-17",
+      "level": 1,
+      "title": "Field tests 01 to 17",
+      "body": [
+        "Choose a test that fits your game. Try it on a copy of your map and save the view of the player who stands to lose something if the change works."
+      ],
+      "key": "8.34"
+    },
+    {
+      "id": "01-retest-the-map-after-a-new-move",
+      "level": 2,
+      "title": "01. Retest the map after a new move",
+      "body": [
+        "In a game of capture the flag, a guard ducks behind a wall to reload. You’ve just given attackers the ability to climb straight over it.",
+        "Have a friend run at the wall as you duck. Try canceling the reload when you hear the takeoff. Can you shoot the climber on landing? Swap jobs.",
+        "If the attacker always lands behind a crate, move it a step back. Play a round with the flag. Even if the carrier can’t climb, an escort might get over and clear the exit.",
+        "Check which maps allow the move. [Epic enabled mantling on new Fortnite Creative islands in v20.00](https://www.fortnite.com/news/fortnite-creative-v20-00-update) while existing islands kept the old default.",
+        "[Field directory](#field-directory)"
+      ],
+      "key": "8.35"
+    },
+    {
+      "id": "02-time-the-exposed-part-of-the-trip",
+      "level": 2,
+      "title": "02. Time the exposed part of the trip",
+      "body": [
+        "The exit from a [freight yard](#the-cost-of-finding-out) shuts ten seconds after the round starts. A runner has to cross a gap between wagons under fire from a guard in a booth. Walk the gap. Mark the first and last spots where each can hit the other.",
+        "At full speed you may lose most of your chance to fire back. Sprinting in [Fortnite Creative v20.00](https://www.fortnite.com/news/fortnite-creative-v20-00-update) put away the item in hand. Start the clock with the round. Mark when the guard can hit you and when you can fire back.",
+        "Release the sprint a few steps early. If you get a shot and still make the door, I’d leave the gap wide. Otherwise try a nearer refuge. Check who can camp there.",
+        "[Field directory](#field-directory)"
+      ],
+      "key": "8.36"
+    },
+    {
+      "id": "03-separate-fights-that-start-together",
+      "level": 2,
+      "title": "03. Separate fights that start together",
+      "body": [
+        "Your team has to take a warehouse. You slip past the guard in the doorway and die anyway. Across the street, a player fighting for an upstairs room can fire into the warehouse through a window.",
+        "Put a friend at the upstairs window with a rifle. Hug each wall on the way in. If one side gets you past the window, how early can you see which side to pick?",
+        "Board up the window for a round. Compare hits from upstairs per entry with the window open and shut. Count clean entries too.",
+        "Now put a teammate upstairs. If the boards cut off the only shot that can save you, try covering half the window. [Mark the view to keep](#15-draw-in-layers-and-walk-the-map).",
+        "[Field directory](#field-directory)"
+      ],
+      "key": "8.37"
+    },
+    {
+      "id": "04-watch-who-turns-to-cover-the-flank",
+      "level": 2,
+      "title": "04. Watch who turns to cover the flank",
+      "body": [
+        "Attackers can steal a flag through the main door or sneak in behind the guard. In eight rounds just one attacker takes the back stair.",
+        "Watch the other seven from the flag. Count how often the guard turns to check the stair and how many attackers get in through the door during those turns.",
+        "Once both teams know the stair, play with it open and visibly boarded up. Keep the same guard. Reverse the order for the rematch.",
+        "I’d keep the stair if boarding it up lets one guard hold the front. Before you cut it, try carrying the flag out with the main door blocked. [Watch the guard leave the bridge when the wheel stops](#what-the-wheel-gives-away).",
+        "[Field directory](#field-directory)"
+      ],
+      "key": "8.38"
+    },
+    {
+      "id": "05-protect-the-first-choice-after-spawn",
+      "level": 2,
+      "title": "05. Protect the first choice after spawn",
+      "body": [
+        "Your team scores by shooting opponents. After a death you respawn in a room with two exits. One enemy on a balcony can see both.",
+        "Put a friend on the balcony. From the moment you regain control, can you find both exits before the first hit? Extend the wall between them until the shooter has to move to cover the second one. Try firing out. If you can score from safety, block that shot too.",
+        "[Halo’s Forge requirements](https://support.halowaypoint.com/hc/en-us/articles/14796740242708-Community-Forge-Map-Requirements) call for safe spawns. Two players can find a bad angle. When four teammates respawn together, watch the last one out. The others may block the safer exit.",
+        "[Field directory](#field-directory)"
+      ],
+      "key": "8.39"
+    },
+    {
+      "id": "06-check-the-same-play-from-both-starts",
+      "level": 2,
+      "title": "06. Check the same play from both starts",
+      "body": [
+        "Two teams race to hold a flag under a water tower. Drive the enemy off the flag to stop a capture. Time the first shot from the start of the round. After a death, time the trip from regaining control to cover overlooking the flag. Swap ends.",
+        {
+          "table": [
+            [
+              "Team",
+              "Start",
+              "First shot",
+              "Return to cover"
+            ],
+            [
+              "Blue",
+              "Arch",
+              "6.0 s",
+              "9.1 s"
+            ],
+            [
+              "Gold",
+              "Ramp",
+              "5.9 s",
+              "13.0 s"
+            ],
+            [
+              "Blue",
+              "Ramp",
+              "5.8 s",
+              "12.8 s"
+            ],
+            [
+              "Gold",
+              "Arch",
+              "6.1 s",
+              "9.3 s"
+            ]
+          ],
+          "widths": [
+            20,
+            23,
+            23,
+            34
+          ]
+        },
+        "A defender regains control with eleven seconds left to stop the capture. Either team can reach cover from the arch in time. Neither can do it from the ramp.",
+        "Try firing from the exposed slope. If a wall along the ramp blocks the shot, cut a firing gap. [Check the opening race again](#your-first-investigation).",
+        "[Field directory](#field-directory)"
+      ],
+      "key": "8.40"
+    },
+    {
+      "id": "07-change-the-risk-along-each-route",
+      "level": 2,
+      "title": "07. Change the risk along each route",
+      "body": [
+        "Two attackers need to reach a gate held by one guard. They can save time by taking a tunnel that forces them to emerge single file. On the longer walk outside they can shoot side by side.",
+        "Let the pair try both routes against a shotgun and a rifle. Then show them which gun the guard has and let them choose their route. If they take the tunnel against the rifle and go outside against the shotgun, I’d leave the distances alone.",
+        "Now let the guard change weapons out of sight. If the pair always take the tunnel, let them hear a shot before the junction. Watch where they turn. If the leader backs up, does the second player have room to get out of the way?",
+        "[Field directory](#field-directory)"
+      ],
+      "key": "8.41"
+    },
+    {
+      "id": "08-give-each-map-a-memorable-problem",
+      "level": 2,
+      "title": "08. Give each map a memorable problem",
+      "body": [
+        "On VALORANT’s [Ascent](https://playvalorant.com/en-us/news/dev/the-birth-of-ascent/), a domed basilica marks the higher of two sites players fight over. A drained canal and boathouse mark the lower one. Guide a newcomer to a target on your map by voice. If they miss a turn, check whether they could see the landmark you named before they had to turn.",
+        "A team can remember every building and still use the same opening on every map. Ask regulars to mark the first place they abandon their usual plan.",
+        "On two maps where a flag carrier always charges through a narrow door, give an escort a balcony over just one doorway. Watch whether the carrier waits for the escort to get upstairs.",
+        "[Field directory](#field-directory)"
+      ],
+      "key": "8.42"
+    },
+    {
+      "id": "09-make-the-event-change-a-plan",
+      "level": 2,
+      "title": "09. Make the event change a plan",
+      "body": [
+        "A sniper at a window pins your team on one side of a road. A balcony switch lowers a shipping container from a crane to block the shot while you cross.",
+        "Leave room to pass on either side. Once the runners know the crossing, watch where the sniper moves. Let the sniper see the balcony door swing open. Can you draw them away from the window just by opening the door?",
+        "Try lowering the container on a timer. That may suit a race where you want both teams moving at once. For the bluff I’d keep the switch. [Try both signals at the mill](#what-the-wheel-gives-away).",
+        "[Field directory](#field-directory)"
+      ],
+      "key": "8.43"
+    },
+    {
+      "id": "10-find-the-cheapest-useful-effect",
+      "level": 2,
+      "title": "10. Find the cheapest useful effect",
+      "body": [
+        "A runner has to cross a street under sniper fire. A crane lowers a container for cover. Just as the runner emerges, the game stutters. Which parts of the crane help the sniper time the shot?",
+        "On the slowest machine you support, repeat the crossing from the sniper’s view with a plain moving panel, then the full crane. Switch off the dust. Compare the time to draw each frame as the runner reappears.",
+        "A recording can cause its own hitch. Try the shot with recording off. Hide the timer that counts down to the drop. If the sniper uses the cable paying out to time the shot, keep that much of the crane.",
+        "[Field directory](#field-directory)"
+      ],
+      "key": "8.44"
+    },
+    {
+      "id": "11-separate-aim-time-from-survival-time",
+      "level": 2,
+      "title": "11. Separate aim time from survival time",
+      "body": [
+        "Two players meet at a blind corner. One dies before firing. A [Modern Warfare III update](https://www.callofduty.com/patchnotes/2023/11/call-of-duty--modern-warfare-iii-launch-patch-notes) cut the Striker 9’s time to aim down sights from 275 to 225 milliseconds and lowered maximum damage from 32 to 27.",
+        "At full damage, a player with 100 health dies in four hits either way. With 150 health the old gun takes five hits. The new one leaves 15 health after five. Can the player reach cover before the sixth?",
+        "Try both aim times with both damage values. Hold range and fire rate steady. Start with one player aiming, then with both moving. Swap jobs. Time first sight to first aimed shot. Count shots from the hip separately.",
+        "If players fire back but can’t escape, check the slowdown. [VALORANT patch 1.02](https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-1-02/) changed how much a hit slowed a player and how long it took to reach that speed.",
+        "[Field directory](#field-directory)"
+      ],
+      "key": "8.45"
+    },
+    {
+      "id": "12-let-a-squad-decline-a-gamble",
+      "level": 2,
+      "title": "12. Let a squad decline a gamble",
+      "body": [
+        "In a battle royale, squads choose where to land and scramble for weapons. [Fortnite v9.10](https://www.fortnite.com/news/patch-notes-v9-10) marked Hot Spots in gold. Players could shoot down airborne carriers for weapons and ammunition.",
+        "On your map, give a friend the prized landing. Drop on the outskirts. Gather equipment, then race to take the next hill. Swap starts. Can the player who passed up the prize get a shot at the hill before the other takes it?",
+        "If the outskirts lose both races, try a shortcut back. Keep the poorer equipment for now.",
+        "Mark the prize while squads can still steer. Ask the first squad to turn away how many rivals they saw.",
+        "[Field directory](#field-directory)"
+      ],
+      "key": "8.46"
+    },
+    {
+      "id": "13-decide-why-finalists-must-move",
+      "level": 2,
+      "title": "13. Decide why finalists must move",
+      "body": [
+        "The last two teams want the only escape boat. A team wins when one player stays aboard for two uninterrupted seconds. A hit resets the clock.",
+        "One team reaches the boat by the ramp at four seconds. The first hit from the opposing team on the pier can land at six. If boarding opens at eight, the runners have to wait under fire.",
+        "Open boarding at four. Have a friend land a hit at six. Try boarding times of 1.9, 2.0 and 2.1 seconds. Record whether the boat leaves or the clock resets. Which happens on a tie?",
+        "For a fight aboard, leave time for the shot. To reward the sprint, let a clean run beat it.",
+        "[Field directory](#field-directory)"
+      ],
+      "key": "8.47"
+    },
+    {
+      "id": "14-make-the-reversal-visible",
+      "level": 2,
+      "title": "14. Make the reversal visible",
+      "body": [
+        "You’re broadcasting a race to escape by boat. A team wins if one player [stays aboard for two uninterrupted seconds](#13-decide-why-finalists-must-move). A hit resets the clock.",
+        "One player boards. Their scout turns back and aims down the pier at two pursuers. Both stop. The broadcast stays with a fight up the ramp.",
+        "Explain the rule and play the clip once for somebody who missed the match. Have them mark the threat on a blank plan and explain why the pursuit ended.",
+        "If they miss the scout, cut back to the pier earlier. If they mark the scout but think the boat had already left, show the boarding clock. Give the new cut to somebody else.",
+        "[Field directory](#field-directory)"
+      ],
+      "key": "8.48"
+    },
+    {
+      "id": "15-draw-in-layers-and-walk-the-map",
+      "level": 2,
+      "title": "15. Draw in layers and walk the map",
+      "body": [
+        "A runner has to reach a stair landing alive. A guard races to a window to stop them. Two designers agree on the travel times. Only one thinks the guard can shoot across the landing.",
+        "Trace both routes on a floor plan. On another sheet shade the guard’s sightlines, the unobstructed views from the window. Lay the sheets together and mark when each player arrives.",
+        "[The Ascent team](https://playvalorant.com/en-us/news/dev/the-birth-of-ascent/) at Riot played rough versions several times a week. Build just the steps and window at full scale. Save both views at the first glimpse of a head and the first possible hit. Try crouching.",
+        "Keep the miss that catches the sill. You may want a lookout who can call the crossing without firing.",
+        "[Field directory](#field-directory)"
+      ],
+      "key": "8.49"
+    },
+    {
+      "id": "16-shorten-the-path-to-a-playable-test",
+      "level": 2,
+      "title": "16. Shorten the path to a playable test",
+      "body": [
+        "A flag carrier can vault a rail to get home. Can a pursuing guard hit the carrier in midair? You have one afternoon to find out.",
+        "Time the work from the first sketch to the first shot. If rebuilding the approach took most of the time, save a room with the current character, a ramp and movable cover. Put the build number on the wall. If the team spent an hour arguing about rail height, put three rails in the room.",
+        "Repeat the jump in the level. A downhill run can change takeoff speed. Give the test room the same slope.",
+        "[Field directory](#field-directory)"
+      ],
+      "key": "8.50"
+    },
+    {
+      "id": "17-check-what-the-replay-added",
+      "level": 2,
+      "title": "17. Check what the replay added",
+      "body": [
+        "In a team shooter, one player has to reach shelter in seven seconds. A runner dies crossing an open dock. The overhead replay shows an empty stairway to the same shelter. Before showing it, ask the runner to walk back to the last place they could have turned. What could they see?",
+        "With permission, line up the runner’s screen, team audio and observer view on the same shot. Did a teammate spot the stairs? Mark when the runner heard about them. If the call came after the last turn, try it a second earlier.",
+        "At launch, [VALORANT replays](https://playvalorant.com/en-us/news/dev/replays-everything-you-need-to-know/) could show an unseen opponent on the minimap even with enemy outlines off. [Try the door again](#four-runners-at-the-same-door).",
+        "In a deduction game, players need to work out who’s wearing a disguise. The [Among Us Shapeshifter preview](https://www.innersloth.com/role-peek-the-shapeshifter/) describes a visible change and an option to leave evidence. Ask a witness and a late arrival separately what they saw before they compare accounts.",
+        "[Field directory](#field-directory)"
+      ],
+      "key": "8.51"
+    },
+    {
+      "id": "playtest-sheet",
+      "level": 1,
+      "title": "Playtest sheet",
+      "body": [
+        "Pick one disputed play. Start with the player’s goal and what would have counted as a win. Record their account before showing the other side. Use the same clock for both views. A dash means it never happened. A question mark means you couldn’t tell.",
+        {
+          "table": [
+            [
+              "Before play",
+              "Notes"
+            ],
+            [
+              "Game, goal, build, map, mode, date, players and controls",
+              ""
+            ],
+            [
+              "Complaint in the player’s words",
+              ""
+            ],
+            [
+              "Whose decision are you following? What do you hope to keep?",
+              ""
+            ],
+            [
+              "Two explanations and the test that would tell them apart",
+              ""
+            ],
+            [
+              "One change, what stays fixed and the result that would change your mind",
+              ""
+            ],
+            [
+              "Attempts, order, side swaps and ties",
+              ""
+            ]
+          ],
+          "widths": [
+            52,
+            48
           ]
         },
         {
-          "key": "5.2",
-          "title": "16 · Shorten the path to a playable test",
-          "body": [
-            "Ask a teammate to build a chase in which a carrier vaults a rail. Start timing when the teammate gets the sketch. Stop when a second person can run the chase and show whether the pursuer can fire before the carrier lands.",
-            "A retrospective describes sketches piling up and a preference for trying ideas in three dimensions while they were fresh. [V35] [V36] In Forge the concern was fluency with the controls. [V37] In your own test, separate the time spent waiting for approval from the time spent setting up the chase.",
-            "If setup took most of the session, save a test room with the current controller, a target, a ramp and pieces of cover you can move. Put the build number on the wall. Check a familiar jump against the production map. Fortnite Creative v20.00 gave new and existing islands different movement defaults. [S03]",
-            "Time another chase with the room ready. Give a second pair of designers the two tasks in the opposite order. Include time spent fixing differences between the room and the real level.",
-            "The carrier may reach the rail at full speed after running downhill. Starting from rest beside it could give the pursuer a shot that never exists in a match. In that case, bring the whole slope into the test."
+          "table": [
+            [
+              "One attempt",
+              "Notes"
+            ],
+            [
+              "Round, player, side and recording",
+              ""
+            ],
+            [
+              "What did the player know? Last clue available and when they noticed it",
+              ""
+            ],
+            [
+              "What could they do? Two plays they could try",
+              ""
+            ],
+            [
+              "How long did they have? Last possible start for each play",
+              ""
+            ],
+            [
+              "What would it cost? Who else would have to help?",
+              ""
+            ],
+            [
+              "What could they change? Try the other play and record the reply",
+              ""
+            ],
+            [
+              "When they say they decided, first visible move and actual departure",
+              ""
+            ],
+            [
+              "Player result, team result and what happened next",
+              ""
+            ]
+          ],
+          "widths": [
+            52,
+            48
           ]
         },
         {
-          "key": "5.3",
-          "title": "17 · Check what the replay added",
-          "body": [
-            "Riot’s guide to VALORANT replays described a limit to hiding enemy outlines. Even with the outlines off, the minimap could show an opponent hidden from the player. [S09] A reviewer looking at that map might wonder why the player walked straight into an ambush.",
-            "With permission, capture one participant’s screen as well as the observer view. Align the two recordings on the same event. Before showing either one back, ask the participant which cue they acted on. A recording without team chat leaves a gap in what you can reconstruct.",
-            "### A second reviewer",
-            "Give a colleague only the participant’s recording. Ask where they would have turned back, then play the observer view. If the answer changes, have them point out the new information and check whether the participant could have had it in time.",
-            "In a game of deduction, that difference may be the whole reason to question a witness. The Among Us Shapeshifter preview describes a transformation visible to anyone with a clear view and a setting that can leave evidence behind. [S13] A late arrival could find evidence without knowing who changed.",
-            "For a suspected collision fault, I’d open the observer view first to locate the contact, then check the simulation log. I’d go back to the player’s screen to judge whether there was time to dodge."
-          ]
-        },
-        {
-          "key": "5.4",
-          "title": "The loading dock review",
-          "body": [
-            "Back at the depot, four players start on each side. Someone on the east team calls the dock clear. A moment later a west runner boosts onto the roof and can fire at both the dock and the stair entrance.",
-            "### A screen above the stair",
-            "A short screen should block the shot from the roof into the stair without delaying contact on the dock. Keep the weapons, boost and starts fixed. Leave the stair door as hard to spot as before. If east runners are dying to shots at ground level, the screen may do very little.",
-            {
-              "diagram": "dock"
-            },
-            "Mark a line across each entrance before the exposed stretch. Track the first east player across either line. Log a tie if two cross together. Beyond the entrances the routes meet at a sheltered fork. Count an unanswered death when that runner dies before firing or reaching the fork. Log simultaneous outcomes separately and mark the shooter’s position."
-          ]
-        },
-        {
-          "key": "5.5",
-          "title": "What changed behind the screen?",
-          "body": [
-            "Play four rounds in this order. Start with the original, then add the screen. Swap sides, play with the screen again and finish on the original. Repeat for six blocks in all, alternating which team starts east. Allow up to half a second of extra time to first contact, both overall and on the dock. Compare medians.",
-            {
-              "widths": [
-                56,
-                22,
-                22
-              ],
-              "table": [
-                [
-                  "East openings",
-                  "Original",
-                  "Screened"
-                ],
-                [
-                  "Observed runs",
-                  "12",
-                  "12"
-                ],
-                [
-                  "Median time to contact",
-                  "5.2 s",
-                  "5.4 s"
-                ],
-                [
-                  "Unanswered deaths",
-                  "7",
-                  "2"
-                ],
-                [
-                  "Stair first",
-                  "2",
-                  "9"
-                ],
-                [
-                  "Dock first",
-                  "10",
-                  "3"
-                ]
-              ]
-            },
-            "Start when players can move. The table gives the time until anyone can hit an opponent. The median rose by 0.2 seconds. Time the first possible hit on the dock separately. For each measure, report the median for rounds with contact and list how many rounds had none.",
-            "### Nine openings on the stair",
-            "The screen may have made the stair so safe that the dock is hardly worth trying. We can’t calculate the risk of taking the stair from this table. It gives the number of unanswered deaths across both routes without saying where either one happened.",
-            "Check the route and firing position for each death. Ask the runners when they noticed the stair door. Have the teammate who called the dock clear mark the last frame they could see the roof."
-          ]
-        },
-        {
-          "key": "5.6",
-          "title": "Test the screen against a stair guard",
-          "body": [
-            "Teach west how the screen works. In some rounds send a defender to hold the stair. In others leave it empty. Keep the screen in place and let east work out where the defender went. Swap teams halfway through.",
-            {
-              "widths": [
-                33,
-                33,
-                34
-              ],
-              "table": [
-                [
-                  "What east does",
-                  "Possible reason",
-                  "Next check"
-                ],
-                [
-                  "Switches to dock",
-                  "Spots the guard",
-                  "Ask what the runner saw before turning."
-                ],
-                [
-                  "Forces the stair",
-                  "Expects dock fire",
-                  "Have a teammate cover the dock."
-                ],
-                [
-                  "Waits in spawn",
-                  "Can’t see the guard",
-                  "Show the guard’s approach a little earlier."
-                ],
-                [
-                  "Fires into empty air",
-                  "A stray shot counts",
-                  "Code aimed replies and retreats separately."
-                ]
-              ]
-            },
-            "### Whether to keep the screen",
-            "Keep the screen if east can cross the dock against a stair guard and neither median rises by more than half a second. Review every round without contact before deciding. Move the screen if it blocks ground fire too. Take it out if west can’t contest either route.",
-            "Save two clips from the same position on the roof. Find a run where the shooter covers both entrances, then one where the screen lets a runner escape the same shot. Without that pair, report that unanswered deaths fell from seven to two and leave the cause open."
+          "table": [
+            [
+              "After play",
+              "Notes"
+            ],
+            [
+              "Results out of all attempts, missing cases and side differences",
+              ""
+            ],
+            [
+              "The round that most troubled the prediction",
+              ""
+            ],
+            [
+              "Who gained a useful play and who gave one up?",
+              ""
+            ],
+            [
+              "Keep, revise or undo, and why",
+              ""
+            ],
+            [
+              "What remains untested, who will check it and when",
+              ""
+            ]
+          ],
+          "widths": [
+            52,
+            48
           ]
         }
-      ]
+      ],
+      "key": "8.52"
+    },
+    {
+      "id": "one-change-in-the-kitchen",
+      "level": 2,
+      "title": "One change in the kitchen",
+      "body": [
+        "In this two-player kitchen game, a wall separates the sink from the serving counter. Orders expire while one player carries a plate around to the cook. A shelf through the wall lets the washer pass clean plates straight across.",
+        {
+          "table": [
+            [
+              "Short sheet",
+              "Notes from the last round"
+            ],
+            [
+              "Intent",
+              "Both cooks should have a say in what goes out next."
+            ],
+            [
+              "Complaint",
+              "We always lose the last order."
+            ],
+            [
+              "Explanations",
+              "The plate sat unnoticed or the walk took too long."
+            ],
+            [
+              "Available play",
+              "The washer took the plate as soon as it was clean. Six seconds went on the walk."
+            ],
+            [
+              "Change",
+              "Cut a shelf through the wall. Leave both timers alone."
+            ],
+            [
+              "Reconsider if",
+              "The plate gets there sooner and the dish still misses the bell."
+            ],
+            [
+              "Cost",
+              "The dish went out. The washer could no longer see the tickets."
+            ],
+            [
+              "Decision",
+              "Keep the shelf for one game with a second set of tickets over the sink. Swap jobs. If only the cook gets to choose the next order, put the wall back."
+            ]
+          ],
+          "widths": [
+            23,
+            77
+          ]
+        }
+      ],
+      "key": "8.53"
+    },
+    {
+      "id": "companion-and-sources",
+      "level": 1,
+      "title": "Companion and sources",
+      "body": [
+        "The [loading dock notebook and worksheets](https://handbooks.surfaces.systems/the-next-decision/editions/v2.0.0/the-next-decision-v2.0.0-field-kit.zip) include a plan of the depot, two logs from the relay and a four-coin exercise. Try getting two runners past a guard before you bring in eight players. The four-on-four session sheets are blank.",
+        "The [first edition](https://handbooks.surfaces.systems/the-next-decision/editions/v1.0.0/the-next-decision-v1.0.0.md) supplied the original dock totals. I assigned routes and guard positions for this exercise. The linked studio accounts describe particular games and builds. The tests and design judgments here are mine."
+      ],
+      "key": "8.54"
+    },
+    {
+      "id": "index-of-terms",
+      "level": 1,
+      "title": "Index of terms",
+      "body": [
+        "Each number links to the section on that printed page."
+      ],
+      "key": "8.55"
+    },
+    {
+      "id": "changelog",
+      "title": "Changelog",
+      "level": 1,
+      "key": "8.56",
+      "body": []
     }
   ],
-  "directory": {
-    "widths": [
-      39,
-      45,
-      16
-    ],
-    "table": [
-      [
-        "Symptom",
-        "Check first",
-        "Principles"
-      ],
-      [
-        "One opening wins every race",
-        "New jumps and time in view",
-        "01, 02"
-      ],
-      [
-        "Deaths come from another fight",
-        "Shots from another lane",
-        "03, 04"
-      ],
-      [
-        "One start feels trapped",
-        "Exits and return times",
-        "05, 06"
-      ],
-      [
-        "The rotation feels repetitive",
-        "Detours and landmarks",
-        "07, 08"
-      ],
-      [
-        "The event stalls the match",
-        "Cue timing and frame time",
-        "09, 10"
-      ],
-      [
-        "Players die before firing",
-        "Time to fire back",
-        "11"
-      ],
-      [
-        "Everyone chases the same loot",
-        "Gear at the next fight",
-        "12"
-      ],
-      [
-        "Finalists camp the door",
-        "When the exit opens",
-        "13"
-      ],
-      [
-        "The replay makes no sense",
-        "What each camera shows",
-        "14, 17"
-      ],
-      [
-        "The team keeps rebuilding",
-        "Movement in the prototype",
-        "15, 16"
-      ]
-    ]
-  },
-  "fieldIntro": "Find the closest symptom, then look up the numbered principle. A lane is a route through the fight. A sightline is an unobstructed view between two positions. A spawn is where a player enters or reenters play.",
-  "fieldEnd": "Before moving any cover on the dock, watch the runner’s partner. If they wait for a signal and pin down the guard while the runner crosses, decide how much of that coordination you want to keep.",
-  "worksheet": [
-    "Build, mode, team sizes, roles and test owner",
-    "Decision, last cue and position where the player commits",
-    "Two available actions and the cost of each",
-    "Prediction, one change and what stays fixed",
-    "What counts, total attempts and acceptable delay or cost",
-    "Round, side, clip time, first action and outcome",
-    "Strongest contrary observation and alternative explanation",
-    "Keep, revise or revert. Next test, owner and date"
-  ],
-  "notes": [
-    "Sources checked December 19, 2026. Patch notes describe a particular build. Some studios explain why they made a change without reporting what players did afterward.",
-    "The 31 passages come from six recordings by the same speaker. I checked the English automatic captions, which can misread names and numbers. Several passages describe proposals with no reported test results. I had no access to private match data."
+  "sources": [
+    {
+      "id": "S17",
+      "label": "SpyParty · January timing test, reported February 2011",
+      "url": "https://web.archive.org/web/20260606010802/http://www.spyparty.com/2011/02/12/action-test-seduce-target-and-new-maps-playtest-reports/"
+    },
+    {
+      "id": "S18",
+      "label": "The Presence · Talking through a doorway, 2023",
+      "url": "https://purplelanterngames.com/2023/12/16/the-path-of-development/"
+    },
+    {
+      "id": "S12",
+      "label": "Overcooked! All You Can Eat · Assist settings, 2023",
+      "url": "https://www.team17.com/news/overcooked-all-you-can-eat-updated-faqs"
+    },
+    {
+      "id": "S16",
+      "label": "Team Fortress 2 · Viaduct spawns, 2009",
+      "url": "https://www.teamfortress.com/post.php?id=2754"
+    },
+    {
+      "id": "S15",
+      "label": "Team Fortress 2 · Repair Node prototype, 2010",
+      "url": "https://www.teamfortress.com/post.php?id=3539"
+    },
+    {
+      "id": "S03",
+      "label": "Fortnite Creative · Sprint and mantling, v20.00",
+      "url": "https://www.fortnite.com/news/fortnite-creative-v20-00-update"
+    },
+    {
+      "id": "S01",
+      "label": "Halo Infinite · Forge spawn requirements",
+      "url": "https://support.halowaypoint.com/hc/en-us/articles/14796740242708-Community-Forge-Map-Requirements"
+    },
+    {
+      "id": "S05",
+      "label": "VALORANT · Ascent landmarks and early builds, 2020",
+      "url": "https://playvalorant.com/en-us/news/dev/the-birth-of-ascent/"
+    },
+    {
+      "id": "S07",
+      "label": "Modern Warfare III · Striker 9, November 21, 2023",
+      "url": "https://www.callofduty.com/patchnotes/2023/11/call-of-duty--modern-warfare-iii-launch-patch-notes"
+    },
+    {
+      "id": "S04",
+      "label": "VALORANT · Slowdown after a hit, patch 1.02",
+      "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-1-02/"
+    },
+    {
+      "id": "S06",
+      "label": "Fortnite · Hot Spots, v9.10",
+      "url": "https://www.fortnite.com/news/patch-notes-v9-10"
+    },
+    {
+      "id": "S09",
+      "label": "VALORANT · Replay minimap at launch, 2025",
+      "url": "https://playvalorant.com/en-us/news/dev/replays-everything-you-need-to-know/"
+    },
+    {
+      "id": "S13",
+      "label": "Among Us · Shapeshifter preview, 2021",
+      "url": "https://www.innersloth.com/role-peek-the-shapeshifter/"
+    }
   ]
 }

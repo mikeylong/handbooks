@@ -1,1259 +1,455 @@
 {
   "title": "The Next Decision",
-  "version": "1.0.0",
+  "version": "2.0.0",
+  "status": "approved",
+  "handoff": "4.0.0",
   "cutoff": "2026-12-19",
   "zone": "America/Los_Angeles",
-  "reviewStatus": "unapproved",
+  "reviewStatus": "approved",
+  "baseline": {
+    "version": "1.0.0",
+    "repositoryCommit": "bc93452bc833b8946c9957b215cac19ac4d6a0ed",
+    "register": "the-next-decision/evidence/sources.json",
+    "registerSha256": "a416c97203f974fc8ec6753378d8d9892a746acdba87f6546a2346fd9f60c2a9",
+    "url": "https://handbooks.surfaces.systems/the-next-decision/editions/v1.0.0/the-next-decision-v1.0.0.md",
+    "mdSha256": "aff6c04d8827e29e2d5a27ef08ab77fce88df9682ee6d24dcbaf282547c1c3bd",
+    "checked": "2026-12-19",
+    "access": "complete",
+    "publisher": "Surfaces",
+    "locator": "What changed behind the screen? East openings table, followed by Nine openings on the stair.",
+    "observation": "The two sets of 12 openings had seven and two unanswered deaths, two and nine stair starts and ten and three dock starts. Median contact times were 5.2 and 5.4 seconds.",
+    "limitation": "The first edition supplied totals only. The handoff supplies illustrative event logs, including the distribution of deaths by route. No play sessions were observed.",
+    "citations": [
+      {
+        "section": "companion-and-sources",
+        "heading": "Companion and sources",
+        "paragraph": 2
+      }
+    ]
+  },
+  "sourceMapSha256": "9b55fedbc4682152b3b06e8c8b56a8fcc7a3df03375d18b52851eda664706574",
   "sources": [
     {
       "id": "S01",
+      "readerLabel": "Halo Infinite · Forge spawn requirements",
       "original_id": "10",
-      "principles": "01 05 06 10",
+      "v1SourceId": "S01",
+      "change": "retained",
+      "principles": "05",
       "title": "Community Forge Map Requirements",
+      "publishedTitle": "Community Forge Map Requirements",
       "publisher": "Halo Support",
       "published": "undated",
       "url": "https://support.halowaypoint.com/hc/en-us/articles/14796740242708-Community-Forge-Map-Requirements",
+      "originalUrl": "https://support.halowaypoint.com/hc/en-us/articles/14796740242708-Community-Forge-Map-Requirements",
       "checked": "2026-12-19",
       "authority": "Official map requirements",
       "access": "complete",
-      "locator": "Halo Infinite matchmaking, sections 4, 5, 10 and 13. See Spawn Point (Respawn) and Map Checks.",
-      "observation": "01 • Forge calls for intentional skill jumps and clear boundaries for traversal equipment. 05 • Respawns should place players in safety and orient them toward play. 06 • QA covers fair access to items across both symmetric and asymmetric layouts. 10 • The team recommends checking frame rate on different platforms.",
-      "limitation": "Requirements apply to Halo Infinite community maps. The two-exit stress test and any particular performance threshold are designer choices.",
+      "accessNote": "Full passage read on the publisher page via the web reader. The separate command-line request returned HTTP 403.",
+      "locator": "Halo Infinite Forge. Spawn Point (Respawn), opening paragraph.",
+      "observation": "The map checklist asks for a safe place to respawn and a clear direction back into play.",
+      "limitation": "The checklist gives a design goal for Halo Infinite. The two-exit trial and the four-player crowding check are proposed tests.",
       "disposition": "accepted",
       "citations": [
         {
-          "section": "1.1",
-          "heading": "01 · Retest the map after a new move",
-          "paragraph": 6
-        },
-        {
-          "section": "2.1",
-          "heading": "05 · Protect the first choice after spawn",
-          "paragraph": 1
-        },
-        {
-          "section": "2.2",
-          "heading": "06 · Check the same play from both starts",
-          "paragraph": 2
-        },
-        {
-          "section": "3.2",
-          "heading": "10 · Find the cheapest useful effect",
-          "paragraph": 4
-        }
-      ]
-    },
-    {
-      "id": "S02",
-      "original_id": "15",
-      "principles": "07 09",
-      "title": "Pro Tips – Quarantine",
-      "publisher": "Activision",
-      "published": "2015-08-26",
-      "url": "https://www.callofduty.com/uk/en/blog/archives/pro-tips--quarantine",
-      "checked": "2026-12-19",
-      "authority": "Official map guide",
-      "access": "complete",
-      "locator": "Advanced Warfare, Quarantine. See Middle Mayhem and Pick Your Poison.",
-      "observation": "07 • The guide favors short-range weapons indoors and longer-range weapons along the open perimeter. 09 • Blast doors retract during play around the center pillar where the Uplink drone spawns, exposing a fatal drop.",
-      "limitation": "The guide gives tactical advice and describes the released map. It supplies no weapon win rates or measured effect of the hazard.",
-      "disposition": "accepted",
-      "citations": [
-        {
-          "section": "2.3",
-          "heading": "07 · Change the risk along each route",
-          "paragraph": 2
-        },
-        {
-          "section": "3.1",
-          "heading": "09 · Make the event change a plan",
-          "paragraph": 5
-        }
-      ]
-    },
-    {
-      "id": "S03",
-      "original_id": "",
-      "principles": "01 02 16",
-      "title": "The Fortnite Creative v20.00 Update",
-      "publisher": "Epic Games",
-      "published": "2022-03-20",
-      "url": "https://www.fortnite.com/news/fortnite-creative-v20-00-update",
-      "checked": "2026-12-19",
-      "authority": "Official update",
-      "access": "complete",
-      "locator": "Chapter 3, Season 2. See Mantling, Sprinting and the island defaults after Shoulder Bashing.",
-      "observation": "01 • Mantling can make a ledge reachable when a jump falls short. 02 • The faster sprint stows the held item and has a limited duration. 16 • The update left these features off by default on existing islands and enabled them on new ones, with manual overrides.",
-      "limitation": "Version-specific defaults. No elapsed time, lost route, weapon recovery cost or map balance effect is measured here.",
-      "disposition": "accepted",
-      "citations": [
-        {
-          "section": "1.1",
-          "heading": "01 · Retest the map after a new move",
-          "paragraph": 4
-        },
-        {
-          "section": "1.2",
-          "heading": "02 · Time the exposed part of the trip",
-          "paragraph": 2
-        },
-        {
-          "section": "5.2",
-          "heading": "16 · Shorten the path to a playable test",
+          "section": "05-protect-the-first-choice-after-spawn",
+          "heading": "05. Protect the first choice after spawn",
           "paragraph": 3
         }
       ]
     },
     {
-      "id": "S04",
+      "id": "S03",
+      "readerLabel": "Fortnite Creative · Sprint and mantling, v20.00",
       "original_id": "",
-      "principles": "02 03 11",
-      "title": "VALORANT Patch Notes 1.02",
-      "publisher": "Riot Games",
-      "published": "2020-06-23",
-      "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-1-02/",
+      "v1SourceId": "S03",
+      "change": "retained",
+      "principles": "01 02",
+      "title": "The Fortnite Creative v20.00 Update",
+      "publishedTitle": "The Fortnite Creative v20.00 Update",
+      "publisher": "Epic Games",
+      "published": "2022-03-20",
+      "url": "https://www.fortnite.com/news/fortnite-creative-v20-00-update",
+      "originalUrl": "https://www.fortnite.com/news/fortnite-creative-v20-00-update",
       "checked": "2026-12-19",
-      "authority": "Official patch notes",
+      "authority": "Release notes",
       "access": "complete",
-      "locator": "Map Updates, Haven and the discussion after Split. Quality of Life, Update to Tagging.",
-      "observation": "03 • Riot sought to simplify some angle checks while opening additional routes and sightlines in Haven’s A Lobby. 02 and 11 • After a standard hit, the movement speed penalty fell from 80% to 70% and took longer to reach full strength. Riot wanted players close to cover to have more chance of escaping.",
-      "limitation": "The numbers specify the slowdown. No escape rate, crossfire frequency or isolated effect of the combined changes is reported.",
+      "accessNote": "Full passage read on the publisher page via the web reader. The separate command-line request returned HTTP 403.",
+      "locator": "Fortnite Creative v20.00. Mantling, Sprinting and the defaults following Shoulder Bashing.",
+      "observation": "New islands enabled mantling by default. Existing islands left it off. Sprinting put away the item in hand.",
+      "limitation": "Creators could change the defaults. Check the weapon’s return time on the build in front of you.",
       "disposition": "accepted",
       "citations": [
         {
-          "section": "1.2",
-          "heading": "02 · Time the exposed part of the trip",
+          "section": "01-retest-the-map-after-a-new-move",
+          "heading": "01. Retest the map after a new move",
           "paragraph": 4
         },
         {
-          "section": "1.3",
-          "heading": "03 · Separate fights that start together",
-          "paragraph": 6
-        },
-        {
-          "section": "3.3",
-          "heading": "11 · Separate aim time from survival time",
-          "paragraph": 6
+          "section": "02-time-the-exposed-part-of-the-trip",
+          "heading": "02. Time the exposed part of the trip",
+          "paragraph": 2
         }
       ]
+    },
+    {
+      "id": "S04",
+      "readerLabel": "VALORANT · Slowdown after a hit, patch 1.02",
+      "original_id": "",
+      "v1SourceId": "S04",
+      "change": "retained",
+      "principles": "11",
+      "title": "VALORANT Patch Notes 1.02",
+      "publishedTitle": "VALORANT Patch Notes 1.02",
+      "publisher": "Riot Games",
+      "published": "2020-06-23",
+      "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-1-02/",
+      "originalUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-1-02/",
+      "checked": "2026-12-19",
+      "authority": "Patch notes",
+      "access": "complete",
+      "accessNote": "Read the publisher page and checked its direct HTTP 200 response.",
+      "locator": "VALORANT 1.02. Quality of Life, Update to Tagging, both bullets and the following explanation.",
+      "observation": "Standard hits reduced speed by 70% in place of 80%. The reduction through walls fell from 35% to 25%. Players took longer to reach the reduced speed.",
+      "limitation": "The change concerns the transition to the slower speed. The notes give no escape rates or measured delay before the first effect.",
+      "disposition": "accepted",
+      "citations": [
+        {
+          "section": "11-separate-aim-time-from-survival-time",
+          "heading": "11. Separate aim time from survival time",
+          "paragraph": 4
+        }
+      ],
+      "responseSha256": "a9628102eb35dbbd396cf502147e95f5c3add7e3d60adacf3340f8acde209fce",
+      "responseBytes": 228246
     },
     {
       "id": "S05",
+      "readerLabel": "VALORANT · Ascent landmarks and early builds, 2020",
       "original_id": "",
-      "principles": "08 09 15",
+      "v1SourceId": "S05",
+      "change": "retained",
+      "principles": "08 15",
       "title": "The Birth of Ascent",
+      "publishedTitle": "The Birth of Ascent",
       "publisher": "Riot Games",
       "published": "2020-07-20",
       "url": "https://playvalorant.com/en-us/news/dev/the-birth-of-ascent/",
+      "originalUrl": "https://playvalorant.com/en-us/news/dev/the-birth-of-ascent/",
       "checked": "2026-12-19",
-      "authority": "Studio development account",
+      "authority": "Studio design account",
       "access": "complete",
-      "locator": "VALORANT. Incubation, Greybox, Block-in and Art Production.",
-      "observation": "15 • The team describes overhead plans, rough in-engine models and repeated play several times per week. 09 • A prototype mechanical door could change how the three lanes connected. 08 • A domed basilica marked the high site and a drained canal and boathouse marked the low site.",
-      "limitation": "The account explains design intent and process. It reports neither recall accuracy nor a transferable schedule. A player-operated door differs from a scheduled map event.",
+      "accessNote": "Read the publisher page and checked its direct HTTP 200 response.",
+      "locator": "VALORANT, Ascent. Greybox for testing frequency and Block-in for the two sites.",
+      "observation": "A domed basilica marks the higher A site. The drained canal and boathouse mark the lower B site. The team played rough versions several times a week.",
+      "limitation": "The account describes a production practice. Whether players remember a turn from these landmarks requires a separate test.",
       "disposition": "accepted",
       "citations": [
         {
-          "section": "2.4",
-          "heading": "08 · Give each map a memorable problem",
+          "section": "08-give-each-map-a-memorable-problem",
+          "heading": "08. Give each map a memorable problem",
           "paragraph": 1
         },
         {
-          "section": "3.1",
-          "heading": "09 · Make the event change a plan",
-          "paragraph": 6
-        },
-        {
-          "section": "5.1",
-          "heading": "15 · Draw in layers and walk the map",
-          "paragraph": 5
+          "section": "15-draw-in-layers-and-walk-the-map",
+          "heading": "15. Draw in layers and walk the map",
+          "paragraph": 3
         }
-      ]
+      ],
+      "responseSha256": "7b7c4866568d5ae8f26a4cffbb09bf5fc0a2b6e46612cdfdd4a0ddf081b1c324",
+      "responseBytes": 193981
     },
     {
       "id": "S06",
+      "readerLabel": "Fortnite · Hot Spots, v9.10",
       "original_id": "",
+      "v1SourceId": "S06",
+      "change": "retained",
       "principles": "12",
       "title": "Fortnite v9.10 Patch Notes",
+      "publishedTitle": "Fortnite v9.10 Patch Notes",
       "publisher": "Epic Games",
       "published": "2019-05-22",
       "url": "https://www.fortnite.com/news/patch-notes-v9-10",
+      "originalUrl": "https://www.fortnite.com/news/patch-notes-v9-10",
       "checked": "2026-12-19",
-      "authority": "Official patch notes",
+      "authority": "Patch notes",
       "access": "complete",
-      "locator": "Battle Royale, What’s New and Gameplay, Hot Spots and Loot Carriers.",
-      "observation": "12 • The game marked randomly selected locations in gold on the map. Shooting down carriers there yielded a weapon of at least Rare quality plus ammunition.",
-      "limitation": "The notes do not say exactly when the marker appeared relative to descent, whether avoiding the drop remained competitive, or how often players contested it.",
+      "accessNote": "Full passage read on the publisher page via the web reader. The separate command-line request returned HTTP 403.",
+      "locator": "Fortnite v9.10. Battle Royale, Gameplay, Hot Spots and Loot Carriers.",
+      "observation": "Gold map labels identified locations with airborne carriers. Shooting one down yielded a weapon and ammunition.",
+      "limitation": "The notes leave open when a player could steer away and whether a quieter landing offered a competitive alternative.",
       "disposition": "accepted",
       "citations": [
         {
-          "section": "4.1",
-          "heading": "12 · Let a squad decline a gamble",
-          "paragraph": 2
+          "section": "12-let-a-squad-decline-a-gamble",
+          "heading": "12. Let a squad decline a gamble",
+          "paragraph": 1
         }
       ]
     },
     {
       "id": "S07",
+      "readerLabel": "Modern Warfare III · Striker 9, November 21, 2023",
       "original_id": "",
+      "v1SourceId": "S07",
+      "change": "retained",
       "principles": "11",
       "title": "Call of Duty – Modern Warfare III Preseason Patch Notes",
+      "publishedTitle": "Call of Duty – Modern Warfare III Preseason Patch Notes",
       "publisher": "Activision",
       "published": "2023-11-30",
       "url": "https://www.callofduty.com/patchnotes/2023/11/call-of-duty--modern-warfare-iii-launch-patch-notes",
+      "originalUrl": "https://www.callofduty.com/patchnotes/2023/11/call-of-duty--modern-warfare-iii-launch-patch-notes",
       "checked": "2026-12-19",
-      "authority": "Official patch notes",
+      "authority": "Patch notes",
       "access": "complete",
-      "locator": "November 21, 2023 entry, Multiplayer, Weapons, Striker 9. The page header carries the later update date.",
-      "observation": "11 • The same update lowered the Striker 9’s maximum damage from 32 to 27 and shortened the time to aim down sights from 275 ms to 225 ms.",
-      "limitation": "The Striker and Striker 9 have separate entries. These are tuning values. Actual survival and return fire depend on range, hit location, weapon state and other conditions.",
+      "accessNote": "Full passage read on the publisher page via the web reader. The separate command-line request timed out.",
+      "locator": "Modern Warfare III. November 21, 2023 entry, Multiplayer, Weapons, Striker 9. The page header is dated November 30.",
+      "observation": "The time to aim down sights fell from 275 to 225 milliseconds. Maximum damage fell from 32 to 27.",
+      "limitation": "The Striker has a separate entry. The handbook assumes constant full damage and chosen health values for its arithmetic. It makes no measured survival claim.",
       "disposition": "accepted",
       "citations": [
         {
-          "section": "3.3",
-          "heading": "11 · Separate aim time from survival time",
+          "section": "11-separate-aim-time-from-survival-time",
+          "heading": "11. Separate aim time from survival time",
           "paragraph": 1
-        }
-      ]
-    },
-    {
-      "id": "S08",
-      "original_id": "",
-      "principles": "02 06 13",
-      "title": "League of Legends Patch 14.1 Notes",
-      "publisher": "Riot Games",
-      "published": "2024-01-09",
-      "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-14-1-notes/",
-      "checked": "2026-12-19",
-      "authority": "Official patch notes",
-      "access": "complete",
-      "locator": "Terrain Changes, Top Side, Mid, Bot Side and Jungle.",
-      "observation": "02 • Moving mid brush outward was intended to give about 20% more time from spotting an opponent to that opponent reaching effective range. 06 • Bottom lane entrances and brush were matched more closely, but the red side lacked the extra travel distance imposed by the Dragon pit walls. 13 • The team wanted multiple approaches to monster fights in place of a dominant choke point.",
-      "limitation": "The timing estimate is a design expectation specific to mid lane. The bottom lane discussion flags an asymmetry, without measuring its effect on win rates. The objectives are repeatable fights, distinct from extraction.",
-      "disposition": "accepted",
-      "citations": [
-        {
-          "section": "1.2",
-          "heading": "02 · Time the exposed part of the trip",
-          "paragraph": 2
-        },
-        {
-          "section": "2.2",
-          "heading": "06 · Check the same play from both starts",
-          "paragraph": 5
-        },
-        {
-          "section": "4.2",
-          "heading": "13 · Decide why finalists must move",
-          "paragraph": 5
         }
       ]
     },
     {
       "id": "S09",
+      "readerLabel": "VALORANT · Replay minimap at launch, 2025",
       "original_id": "",
+      "v1SourceId": "S09",
+      "change": "retained",
       "principles": "17",
       "title": "VALORANT Replays – Everything You Need to Know",
+      "publishedTitle": "VALORANT Replays – Everything You Need to Know",
       "publisher": "Riot Games",
       "published": "2025-09-16",
       "url": "https://playvalorant.com/en-us/news/dev/replays-everything-you-need-to-know/",
+      "originalUrl": "https://playvalorant.com/en-us/news/dev/replays-everything-you-need-to-know/",
       "checked": "2026-12-19",
-      "authority": "Official feature guide",
+      "authority": "Launch documentation",
       "access": "complete",
-      "locator": "Replay launch, patch 11.06. Replay System Info and Known Issues, Mini/Mega Map Fog of War.",
-      "observation": "17 • The replay allowed viewers to hide the minimap and adjust enemy outlines. With outlines disabled, a visible replay minimap could still reveal opponents behind walls.",
-      "limitation": "Launch behavior only. A replay may give the analyst extra information. A player’s actual attention and what newcomers understand require separate checks.",
+      "accessNote": "Read the publisher page and checked its direct HTTP 200 response.",
+      "locator": "VALORANT replay launch, patch 11.06. Known Issues, Mini/Mega Map Fog of War.",
+      "observation": "An opponent hidden in the player’s view could remain visible on the replay minimap even with enemy outlines disabled.",
+      "limitation": "This describes launch behavior. A replay alone cannot tell whether a player noticed an opponent.",
       "disposition": "accepted",
       "citations": [
         {
-          "section": "5.3",
-          "heading": "17 · Check what the replay added",
-          "paragraph": 1
+          "section": "17-check-what-the-replay-added",
+          "heading": "17. Check what the replay added",
+          "paragraph": 3
         }
-      ]
-    },
-    {
-      "id": "S10",
-      "original_id": "",
-      "principles": "04 05 08",
-      "title": "Controlled Ruptures – Making VALORANT’s Fracture",
-      "publisher": "Riot Games",
-      "published": "2021-10-07",
-      "url": "https://playvalorant.com/en-us/news/dev/controlled-ruptures-making-valorant-s-fracture/",
-      "checked": "2026-12-19",
-      "authority": "Studio development account",
-      "access": "complete",
-      "locator": "Early Fissures, the design question. Early layout, defender rotation and neutral spaces.",
-      "observation": "08 • Fracture explored attacking from two sides. 05 • Attackers could trap defenders in their spawn area after planting the objective in an early layout. The team made rotation through spawn safer. 04 • It then refined neutral areas so defenders could flank or hold space for a retake.",
-      "limitation": "The account concerns movement through the spawn area during a round. It does not describe a death on respawn, quantify flank use or establish the balance of later versions.",
-      "disposition": "accepted",
-      "citations": [
-        {
-          "section": "1.4",
-          "heading": "04 · Watch who turns to cover the flank",
-          "paragraph": 2
-        },
-        {
-          "section": "2.1",
-          "heading": "05 · Protect the first choice after spawn",
-          "paragraph": 6
-        },
-        {
-          "section": "2.4",
-          "heading": "08 · Give each map a memorable problem",
-          "paragraph": 6
-        }
-      ]
-    },
-    {
-      "id": "S11",
-      "original_id": "",
-      "principles": "11 13",
-      "title": "Fortnite Battle Royale v24.30 Update",
-      "publisher": "Epic Games",
-      "published": "2023-05-02",
-      "url": "https://www.fortnite.com/news/fortnite-battle-royale-v24-30-update-find-the-force-and-begin-your-training",
-      "checked": "2026-12-19",
-      "authority": "Official update",
-      "access": "complete",
-      "locator": "Balance Changes, Storm Circles. Mobile Improvements, Combined ADS + Fire.",
-      "observation": "13 • Epic reported that circles 8 and 9 began moving sooner and covered more ground, while circle 12 took longer to close. 11 • With the combined touch control, the main fire button waited for aiming to finish before the shot.",
-      "limitation": "The circle changes were described retrospectively. The note gives no exact rollout date or evidence of less stalling. The firing constraint applies to one touch option.",
-      "disposition": "accepted",
-      "citations": [
-        {
-          "section": "3.3",
-          "heading": "11 · Separate aim time from survival time",
-          "paragraph": 4
-        },
-        {
-          "section": "4.2",
-          "heading": "13 · Decide why finalists must move",
-          "paragraph": 6
-        }
-      ]
+      ],
+      "responseSha256": "628de8abd04b7ac77f4769a027af433f64d997458943354cb1aec34cff7e68c7",
+      "responseBytes": 228215
     },
     {
       "id": "S12",
-      "principles": "11",
+      "readerLabel": "Overcooked! All You Can Eat · Assist settings, 2023",
+      "original_id": "",
+      "v1SourceId": "S12",
+      "change": "retained",
+      "principles": "",
       "title": "Overcooked! All You Can Eat · Updated FAQs",
+      "publishedTitle": "Overcooked! All You Can Eat · Updated FAQs",
       "publisher": "Team17",
       "published": "2023-04-22",
       "url": "https://www.team17.com/news/overcooked-all-you-can-eat-updated-faqs",
+      "originalUrl": "https://www.team17.com/news/overcooked-all-you-can-eat-updated-faqs",
       "checked": "2026-12-19",
-      "authority": "Publisher documentation",
+      "authority": "Publisher FAQ",
       "access": "complete",
-      "locator": "Accessibility options, Assist Mode",
-      "observation": "Assist Mode offers separate order and level timers. It can disable order expiration or shorten respawn time.",
-      "limitation": "Available settings provide no evidence about teams’ preferred difficulty.",
+      "accessNote": "Read the publisher page and checked its direct HTTP 200 response.",
+      "locator": "Overcooked! All You Can Eat. Accessibility settings, Assist Mode Menu, timers and respawn.",
+      "observation": "Assist Mode gives separate controls for order and level timers and a shorter wait to respawn.",
+      "limitation": "The kitchen order, the washer’s role and the effect on the group are worked examples. The FAQ lists available options.",
       "disposition": "accepted",
       "citations": [
         {
-          "section": "3.5",
+          "section": "the-last-order-in-a-shared-kitchen",
           "heading": "The last order in a shared kitchen",
           "paragraph": 2
         }
-      ]
+      ],
+      "responseSha256": "fe62983fe9dd411c5b8d5ee2a3fa8f36d6c3d5a5d68bbcb6464bbe5ca4c54704",
+      "responseBytes": 192116
     },
     {
       "id": "S13",
+      "readerLabel": "Among Us · Shapeshifter preview, 2021",
+      "original_id": "",
+      "v1SourceId": "S13",
+      "change": "retained",
       "principles": "17",
       "title": "Among Us · Shapeshifter role preview",
+      "publishedTitle": "Among Us · Shapeshifter role preview",
       "publisher": "Innersloth",
       "published": "2021-10-27",
       "url": "https://www.innersloth.com/role-peek-the-shapeshifter/",
+      "originalUrl": "https://www.innersloth.com/role-peek-the-shapeshifter/",
       "checked": "2026-12-19",
-      "authority": "Developer preview",
+      "authority": "Studio preview",
       "access": "complete",
-      "locator": "Ability and adjustable gameplay options",
-      "observation": "The role preview describes a visible transformation within sight and an option to leave physical evidence in the room.",
-      "limitation": "Prelaunch account only. Neither later defaults nor player conclusions follow from this description.",
+      "accessNote": "Read the publisher page and checked its direct HTTP 200 response.",
+      "locator": "Among Us. Shapeshifter, Ability and Leave Shapeshifting Evidence.",
+      "observation": "A crewmate with a clear view could see the disguise change in progress. A setting controlled whether evidence remained in the room.",
+      "limitation": "The preview predates release. Later defaults and the witness’s account both need separate checks.",
       "disposition": "accepted",
       "citations": [
         {
-          "section": "5.3",
-          "heading": "17 · Check what the replay added",
-          "paragraph": 5
+          "section": "17-check-what-the-replay-added",
+          "heading": "17. Check what the replay added",
+          "paragraph": 4
         }
-      ]
+      ],
+      "responseSha256": "b31776e342a765f99b6c061b7245c7a840e037ac280cc515299de9b4b46478ef",
+      "responseBytes": 49321
     },
     {
-      "id": "H66mEqt0z_E",
-      "title": "Map design and discarded layouts",
-      "publisher": "Independent recording on YouTube",
-      "published": "2020-04-10",
-      "url": "https://www.youtube.com/watch?v=H66mEqt0z_E",
-      "access": "partial · English automatic caption track",
+      "id": "S15",
+      "readerLabel": "Team Fortress 2 · Repair Node prototype, 2010",
+      "original_id": "",
+      "v1SourceId": null,
+      "change": "addition",
+      "principles": "",
+      "title": "Team Fortress 2 · The Repair Node prototype",
+      "publishedTitle": "Dammit dammit dammit dammit!",
+      "publisher": "Valve",
+      "published": "2010-03-02",
+      "url": "https://www.teamfortress.com/post.php?id=3539",
+      "originalUrl": "https://www.teamfortress.com/post.php?id=3539",
       "checked": "2026-12-19",
-      "authority": "First-person discussion",
-      "disposition": "contextual",
-      "limitation": "Caption content only. No independent verification of recollections, media frames, internal data or effectiveness.",
-      "passages": [
+      "authority": "Studio prototype retrospective",
+      "access": "complete",
+      "accessNote": "Read the publisher page and checked its direct HTTP 200 response.",
+      "locator": "Team Fortress 2. Opening description of the Repair Node, diminishing returns, first unexpected outcome and closing decision.",
+      "observation": "Engineers could replace a building with a Repair Node. Bases were harder to destroy even as the team tried reducing the benefit of stacking nodes. Losing the Teleporter pushed fighting closer to spawn, made advances harder to hold and lengthened matches. Valve cut the prototype.",
+      "limitation": "The team gives no counts or numerical effect. The loss of the Teleporter was one of several problems with the prototype.",
+      "disposition": "accepted",
+      "citations": [
         {
-          "id": "V01",
-          "principle": "01",
-          "description": "Map design and discarded layouts",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2020-04-10",
-          "source_url": "https://www.youtube.com/watch?v=H66mEqt0z_E&t=369s",
-          "start": "6:09",
-          "end": "6:35",
-          "record_type": "recollection",
-          "supported_observation": "The early Instinct layout is remembered as well received before boost jump. The account also recalls discarding that layout.",
-          "limits": "No internal ratings or route measurements survive in this evidence. V02 supplies broader movement context.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Instinct before boost",
-          "citations": [
-            {
-              "section": "1.1",
-              "heading": "01 · Retest the map after a new move",
-              "paragraph": 2
-            }
-          ]
-        },
-        {
-          "id": "V07",
-          "principle": "04",
-          "description": "Map design and discarded layouts",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2020-04-10",
-          "source_url": "https://www.youtube.com/watch?v=H66mEqt0z_E&t=37s",
-          "start": "0:37",
-          "end": "0:55",
-          "record_type": "interpretation",
-          "supported_observation": "A critique suggests that an uneventful rear path on a zipline map could keep fighting near the center.",
-          "limits": "The link between route interest and defender positioning needs a test. The map is unnamed in the passage.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "A quiet rear path",
-          "citations": [
-            {
-              "section": "1.4",
-              "heading": "04 · Watch who turns to cover the flank",
-              "paragraph": 2
-            }
-          ]
-        },
-        {
-          "id": "V12",
-          "principle": "06",
-          "description": "Map design and discarded layouts",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2020-04-10",
-          "source_url": "https://www.youtube.com/watch?v=H66mEqt0z_E&t=582s",
-          "start": "9:42",
-          "end": "10:30",
-          "record_type": "recollection",
-          "supported_observation": "In a discussion of an experimental layout, switching starts between rounds would give each team the other opening.",
-          "limits": "The swap is conditional. The account gives neither a paired trial nor a balance result.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Alternating starts",
-          "citations": [
-            {
-              "section": "2.2",
-              "heading": "06 · Check the same play from both starts",
-              "paragraph": 2
-            }
-          ]
-        },
-        {
-          "id": "V13",
-          "principle": "07",
-          "description": "Map design and discarded layouts",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2020-04-10",
-          "source_url": "https://www.youtube.com/watch?v=H66mEqt0z_E&t=226s",
-          "start": "3:46",
-          "end": "4:11",
-          "record_type": "design intent",
-          "supported_observation": "The Quarantine brief sought a familiar layout that would accommodate Advanced Warfare movement.",
-          "limits": "The stated goal alone cannot establish how the released map played.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "The Quarantine brief",
-          "citations": [
-            {
-              "section": "2.3",
-              "heading": "07 · Change the risk along each route",
-              "paragraph": 2
-            }
-          ]
-        },
-        {
-          "id": "V14",
-          "principle": "07",
-          "description": "Map design and discarded layouts",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2020-04-10",
-          "source_url": "https://www.youtube.com/watch?v=H66mEqt0z_E&t=676s",
-          "start": "11:16",
-          "end": "11:30",
-          "record_type": "recollection",
-          "supported_observation": "The retrospective identifies revisions between the early Quarantine pitch and a later design.",
-          "limits": "The captions are ambiguous about exact geometry. No visual comparison or reason for each change was verified.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Revisions to the layout",
-          "citations": [
-            {
-              "section": "2.3",
-              "heading": "07 · Change the risk along each route",
-              "paragraph": 2
-            }
-          ]
-        },
-        {
-          "id": "V16",
-          "principle": "08",
-          "description": "Map design and discarded layouts",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2020-04-10",
-          "source_url": "https://www.youtube.com/watch?v=H66mEqt0z_E&t=109s",
-          "start": "1:49",
-          "end": "2:46",
-          "record_type": "opinion",
-          "supported_observation": "A discussion of launch map selection praises the individual character of even less favored maps in a remembered lineup.",
-          "limits": "An individual recollection cannot establish player recall. The game title is ambiguous in the automatic transcript.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Remembering a map lineup",
-          "citations": [
-            {
-              "section": "2.4",
-              "heading": "08 · Give each map a memorable problem",
-              "paragraph": 5
-            }
-          ]
-        },
-        {
-          "id": "V31",
-          "principle": "15",
-          "description": "Map design and discarded layouts",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2020-04-10",
-          "source_url": "https://www.youtube.com/watch?v=H66mEqt0z_E&t=187s",
-          "start": "3:07",
-          "end": "3:40",
-          "record_type": "recollection",
-          "supported_observation": "A paper layout received separate elevation, lane and spawn passes before approval and a playable 3D blockout.",
-          "limits": "One described workflow gives no comparative development times.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Elevation, routes and spawns",
-          "citations": [
-            {
-              "section": "5.1",
-              "heading": "15 · Draw in layers and walk the map",
-              "paragraph": 2
-            }
-          ]
-        },
-        {
-          "id": "V32",
-          "principle": "15",
-          "description": "Map design and discarded layouts",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2020-04-10",
-          "source_url": "https://www.youtube.com/watch?v=H66mEqt0z_E&t=336s",
-          "start": "5:36",
-          "end": "6:06",
-          "record_type": "recollection",
-          "supported_observation": "The account describes taking playtest feedback notes at a design meeting using a printout of Solar from above.",
-          "limits": "The number of problems resolved and the contents of the printout were not verified.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Notes on an overhead plan",
-          "citations": [
-            {
-              "section": "5.1",
-              "heading": "15 · Draw in layers and walk the map",
-              "paragraph": 2
-            }
-          ]
-        },
-        {
-          "id": "V35",
-          "principle": "16",
-          "description": "Map design and discarded layouts",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2020-04-10",
-          "source_url": "https://www.youtube.com/watch?v=H66mEqt0z_E&t=654s",
-          "start": "10:54",
-          "end": "11:16",
-          "record_type": "working preference",
-          "supported_observation": "The retrospective favors moving a fresh idea into 3D while the designer still has it in mind.",
-          "limits": "The speaker describes a preference. Time saved and design quality were not measured.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Trying ideas in three dimensions",
-          "citations": [
-            {
-              "section": "5.2",
-              "heading": "16 · Shorten the path to a playable test",
-              "paragraph": 2
-            }
-          ]
-        },
-        {
-          "id": "V36",
-          "principle": "16",
-          "description": "Map design and discarded layouts",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2020-04-10",
-          "source_url": "https://www.youtube.com/watch?v=H66mEqt0z_E&t=708s",
-          "start": "11:48",
-          "end": "12:08",
-          "record_type": "recollection",
-          "supported_observation": "The account mentions a growing pile of sketches and an approval process.",
-          "limits": "Approval throughput is unknown. The passage does not establish that approvals caused a backlog.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Sketches and approvals",
-          "citations": [
-            {
-              "section": "5.2",
-              "heading": "16 · Shorten the path to a playable test",
-              "paragraph": 2
-            }
-          ]
+          "section": "how-soon-to-send-help",
+          "heading": "How soon to send help",
+          "paragraph": 2
         }
-      ]
+      ],
+      "responseSha256": "e4af2e48e6f591d2ae3e642f2a1fe029be2a56747f1625a919741025d1cd7c9a",
+      "responseBytes": 25064
     },
     {
-      "id": "Gnyq2kb39V0",
-      "title": "Advanced Warfare map retrospective",
-      "publisher": "Independent recording on YouTube",
-      "published": "2022-10-06",
-      "url": "https://www.youtube.com/watch?v=Gnyq2kb39V0",
-      "access": "partial · English automatic caption track",
+      "id": "S16",
+      "readerLabel": "Team Fortress 2 · Viaduct spawns, 2009",
+      "original_id": "",
+      "v1SourceId": null,
+      "change": "addition",
+      "principles": "",
+      "title": "Team Fortress 2 · Viaduct and the return to the point",
+      "publishedTitle": "This point ain’t gonna cap itself!",
+      "publisher": "Valve",
+      "published": "2009-08-21",
+      "url": "https://www.teamfortress.com/post.php?id=2754",
+      "originalUrl": "https://www.teamfortress.com/post.php?id=2754",
       "checked": "2026-12-19",
-      "authority": "First-person discussion",
-      "disposition": "contextual",
-      "limitation": "Caption content only. No independent verification of recollections, media frames, internal data or effectiveness.",
-      "passages": [
+      "authority": "Studio map retrospective",
+      "access": "complete",
+      "accessNote": "Read the publisher page and checked its direct HTTP 200 response.",
+      "locator": "Team Fortress 2. Viaduct, paragraphs between the development video and the art pass.",
+      "observation": "Players returning to the point left the capturing team little room to consolidate. Valve added space outside the respawn rooms and set the starts farther from the point.",
+      "limitation": "The account gives no before-and-after times. It leaves the useful length of a return trip on other maps open.",
+      "disposition": "accepted",
+      "citations": [
         {
-          "id": "V02",
-          "principle": "01",
-          "description": "Advanced Warfare map retrospective",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2022-10-06",
-          "source_url": "https://www.youtube.com/watch?v=Gnyq2kb39V0&t=2928s",
-          "start": "48:48",
-          "end": "49:22",
-          "record_type": "recollection",
-          "supported_observation": "The Advanced Warfare team reportedly revisited geometry across its maps when boost jump arrived.",
-          "limits": "No count of rebuilds or estimate of how much work each map needed.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Revisiting geometry",
-          "citations": [
-            {
-              "section": "1.1",
-              "heading": "01 · Retest the map after a new move",
-              "paragraph": 2
-            }
-          ]
-        },
-        {
-          "id": "V04",
-          "principle": "02",
-          "description": "Advanced Warfare map retrospective",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2022-10-06",
-          "source_url": "https://www.youtube.com/watch?v=Gnyq2kb39V0&t=1909s",
-          "start": "31:49",
-          "end": "32:34",
-          "record_type": "proposal",
-          "supported_observation": "A speculative battle royale district pairs agile movement with denser buildings, ramps and vertical travel.",
-          "limits": "The speaker introduces the mode at 31:38. Threat duration and choice frequency remain unmeasured.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "A district for fast movement",
-          "citations": [
-            {
-              "section": "1.2",
-              "heading": "02 · Time the exposed part of the trip",
-              "paragraph": 5
-            }
-          ]
-        },
-        {
-          "id": "V18",
-          "principle": "09",
-          "description": "Advanced Warfare map retrospective",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2022-10-06",
-          "source_url": "https://www.youtube.com/watch?v=Gnyq2kb39V0&t=2124s",
-          "start": "35:24",
-          "end": "36:06",
-          "record_type": "cut proposal",
-          "supported_observation": "The proposed first state leaves an open lane with a long sightline before the elevator arrives.",
-          "limits": "The space elevator is introduced at 35:16. V19, V21 and V22 discuss the same abandoned event.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "The open lane",
-          "citations": [
-            {
-              "section": "3.1",
-              "heading": "09 · Make the event change a plan",
-              "paragraph": 4
-            }
-          ]
-        },
-        {
-          "id": "V19",
-          "principle": "09",
-          "description": "Advanced Warfare map retrospective",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2022-10-06",
-          "source_url": "https://www.youtube.com/watch?v=Gnyq2kb39V0&t=2171s",
-          "start": "36:11",
-          "end": "36:27",
-          "record_type": "cut proposal",
-          "supported_observation": "The proposed event uses sirens before the elevator rises and locks into place.",
-          "limits": "V21 gives the reported reason for cancellation. No warning interval is specified.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "A warning before the lift",
-          "citations": [
-            {
-              "section": "3.1",
-              "heading": "09 · Make the event change a plan",
-              "paragraph": 4
-            }
-          ]
-        },
-        {
-          "id": "V20",
-          "principle": "09",
-          "description": "Advanced Warfare map retrospective",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2022-10-06",
-          "source_url": "https://www.youtube.com/watch?v=Gnyq2kb39V0&t=3252s",
-          "start": "54:12",
-          "end": "55:04",
-          "record_type": "retrospective opinion",
-          "supported_observation": "The Recovery discussion suggests shortening the transition to suit movement speed and contrasts sheltered interiors with longer exposed sightlines.",
-          "limits": "The timing critique starts at 54:12. The spatial comparison starts at 54:40. No duration was tested here.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Recovery and travel time",
-          "citations": [
-            {
-              "section": "3.1",
-              "heading": "09 · Make the event change a plan",
-              "paragraph": 4
-            }
-          ]
-        },
-        {
-          "id": "V21",
-          "principle": "10",
-          "description": "Advanced Warfare map retrospective",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2022-10-06",
-          "source_url": "https://www.youtube.com/watch?v=Gnyq2kb39V0&t=2192s",
-          "start": "36:32",
-          "end": "36:42",
-          "record_type": "recollection",
-          "supported_observation": "The retrospective attributes cancellation of the elevator event to difficulty meeting a performance target.",
-          "limits": "The target, measurements and technical cause are unspecified. V18 and V19 describe the design.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Why the lift was cut",
-          "citations": [
-            {
-              "section": "3.2",
-              "heading": "10 · Find the cheapest useful effect",
-              "paragraph": 1
-            }
-          ]
-        },
-        {
-          "id": "V22",
-          "principle": "10",
-          "description": "Advanced Warfare map retrospective",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2022-10-06",
-          "source_url": "https://www.youtube.com/watch?v=Gnyq2kb39V0&t=2207s",
-          "start": "36:47",
-          "end": "37:08",
-          "record_type": "cut proposal",
-          "supported_observation": "The elevator was intended to turn exposed ground into a route through the structure.",
-          "limits": "The traffic pattern is an expectation. A cheaper moving screen would be a separate experiment.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Crossing inside the lift",
-          "citations": [
-            {
-              "section": "3.2",
-              "heading": "10 · Find the cheapest useful effect",
-              "paragraph": 1
-            }
-          ]
+          "section": "how-soon-to-send-help",
+          "heading": "How soon to send help",
+          "paragraph": 1
         }
-      ]
+      ],
+      "responseSha256": "238b92029ef2752645c1ebb1074d533936d68105a34d14b1f8c998adce587b96",
+      "responseBytes": 22355
     },
     {
-      "id": "uwSNHiQ5Q28",
-      "title": "The Arena plan and a loadout proposal",
-      "publisher": "Independent recording on YouTube",
-      "published": "2020-08-18",
-      "url": "https://www.youtube.com/watch?v=uwSNHiQ5Q28",
-      "access": "partial · English automatic caption track",
+      "id": "S17",
+      "readerLabel": "SpyParty · January timing test, reported February 2011",
+      "original_id": "",
+      "v1SourceId": null,
+      "change": "addition",
+      "principles": "",
+      "title": "SpyParty · January Action Test report",
+      "publishedTitle": "Action Test, Seduce Target, and New Maps Playtest Reports",
+      "publisher": "SpyParty",
+      "published": "2011-02-12",
+      "url": "https://web.archive.org/web/20260606010802/http://www.spyparty.com/2011/02/12/action-test-seduce-target-and-new-maps-playtest-reports/",
+      "originalUrl": "https://www.spyparty.com/2011/02/12/action-test-seduce-target-and-new-maps-playtest-reports/",
       "checked": "2026-12-19",
-      "authority": "First-person discussion",
-      "disposition": "contextual",
-      "limitation": "Caption content only. No independent verification of recollections, media frames, internal data or effectiveness.",
-      "passages": [
+      "authority": "Studio playtest report",
+      "access": "complete",
+      "accessNote": "The publisher page returned a maintenance notice. Read the complete report in the Internet Archive capture of June 6, 2026 at 01:08:02 UTC.",
+      "locator": "SpyParty. The Action Test Mechanic, opening and first playtest paragraphs, before The New Maps. January 2011 test described on February 12.",
+      "observation": "The team feared the timing task would distract from acting like a guest. A good result could conceal a mission’s obvious giveaway. The report describes a Sniper paying closer attention to guests who moved with unusual purpose.",
+      "limitation": "The account concerns the January timing trial. The February map and mission tests are separate. The report gives no detection rate, and some missions still left clues.",
+      "disposition": "accepted",
+      "citations": [
         {
-          "id": "V05",
-          "principle": "03",
-          "description": "The Arena plan and a loadout proposal",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2020-08-18",
-          "source_url": "https://www.youtube.com/watch?v=uwSNHiQ5Q28&t=3014s",
-          "start": "50:14",
-          "end": "50:59",
-          "record_type": "design intent",
-          "supported_observation": "The small three-lane plan aims for fast contact. Unused space between fights is meant to limit fire from other lanes.",
-          "limits": "The Arena proposal offers no counts of crossfire or time to contact.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "The Arena and lane spacing",
-          "citations": [
-            {
-              "section": "1.3",
-              "heading": "03 · Separate fights that start together",
-              "paragraph": 2
-            }
-          ]
-        },
-        {
-          "id": "V24",
-          "principle": "12",
-          "description": "The Arena plan and a loadout proposal",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2020-08-18",
-          "source_url": "https://www.youtube.com/watch?v=uwSNHiQ5Q28&t=8504s",
-          "start": "2:21:44",
-          "end": "2:22:26",
-          "record_type": "proposal",
-          "supported_observation": "Randomly located pods could offer equipment on landing at the risk of immediate competition.",
-          "limits": "Pre-descent disclosure is a proposed test condition. The recording supplies no landing or survival rates.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Contested equipment pods",
-          "citations": [
-            {
-              "section": "4.1",
-              "heading": "12 · Let a squad decline a gamble",
-              "paragraph": 2
-            }
-          ]
+          "section": "the-guest-who-knows-where-to-go",
+          "heading": "The guest who knows where to go",
+          "paragraph": 1
         }
-      ]
+      ],
+      "responseSha256": "1f3d3a66192e5eb3cce8e070cdfa06f13af24f8324dd0962b44f3b9cc4224ab0",
+      "responseBytes": 65834,
+      "captureUtc": "2026-06-06T01:08:02Z",
+      "linkedDesignNote": {
+        "publisher": "SpyParty",
+        "published": "2011-01-04",
+        "title": "How I Celebrated the IGF Nomination",
+        "url": "https://web.archive.org/web/20260606021358/http://www.spyparty.com/2011/01/04/how-i-celebrated-the-igf-nomination/",
+        "originalUrl": "https://www.spyparty.com/2011/01/04/how-i-celebrated-the-igf-nomination/",
+        "authority": "Studio design note linked from the test report",
+        "checked": "2026-12-19",
+        "captureUtc": "2026-06-06T02:13:58Z",
+        "responseSha256": "b4ef87e56bd780ab5a1368a24650df45144ce3042e2ea317c021de59a3bcad59",
+        "access": "complete",
+        "locator": "Action Testing, paragraph on cursor travel immediately before the microfilm example.",
+        "observation": "The Spy could time a button press as the indicator crossed the bar.",
+        "limitation": "This description predates the playtest. It documents the control only.",
+        "disposition": "contextual"
+      }
     },
     {
-      "id": "6QcHKiasE-I",
-      "title": "Halo Forge prototype session",
-      "publisher": "Independent recording on YouTube",
-      "published": "2022-12-08",
-      "url": "https://www.youtube.com/watch?v=6QcHKiasE-I",
-      "access": "partial · English automatic caption track",
+      "id": "S18",
+      "readerLabel": "The Presence · Talking through a doorway, 2023",
+      "original_id": "",
+      "v1SourceId": null,
+      "change": "addition",
+      "principles": "",
+      "title": "The Presence · Communication rules",
+      "publishedTitle": "The Path of Development",
+      "publisher": "Purple Lantern Games",
+      "published": "2023-12-16",
+      "url": "https://purplelanterngames.com/2023/12/16/the-path-of-development/",
+      "originalUrl": "https://purplelanterngames.com/2023/12/16/the-path-of-development/",
       "checked": "2026-12-19",
-      "authority": "First-person discussion",
-      "disposition": "contextual",
-      "limitation": "Caption content only. No independent verification of recollections, media frames, internal data or effectiveness.",
-      "passages": [
+      "authority": "Studio rules retrospective",
+      "access": "complete",
+      "accessNote": "Read the publisher page and checked its direct HTTP 200 response.",
+      "locator": "The Presence. Communication Rules, final three paragraphs.",
+      "observation": "When visitors could speak only in the same room, some walked over to talk and then walked back. Some isolated players felt left out. The designer later allowed conversation through one doorway.",
+      "limitation": "The account gives no measured effect of the one-doorway rule on isolation or team decisions.",
+      "disposition": "accepted",
+      "citations": [
         {
-          "id": "V08",
-          "principle": "05",
-          "description": "Halo Forge prototype session",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2022-12-08",
-          "source_url": "https://www.youtube.com/watch?v=6QcHKiasE-I&t=24483s",
-          "start": "6:48:03",
-          "end": "6:48:35",
-          "record_type": "work in progress",
-          "supported_observation": "The planned height and structure of one spawn may affect the center and the route from the other spawn.",
-          "limits": "The far spawn is still undecided. Side advantage remains unknown.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Elevation at spawn",
-          "citations": [
-            {
-              "section": "2.1",
-              "heading": "05 · Protect the first choice after spawn",
-              "paragraph": 1
-            }
-          ]
-        },
-        {
-          "id": "V09",
-          "principle": "05",
-          "description": "Halo Forge prototype session",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2022-12-08",
-          "source_url": "https://www.youtube.com/watch?v=6QcHKiasE-I&t=27390s",
-          "start": "7:36:30",
-          "end": "7:36:58",
-          "record_type": "work in progress",
-          "supported_observation": "The builder considers several starting angles in one spawn pocket and how to control sightlines.",
-          "limits": "The description leaves safety after departure untested. Several angles may share one exposed exit.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Departure angles",
-          "citations": [
-            {
-              "section": "2.1",
-              "heading": "05 · Protect the first choice after spawn",
-              "paragraph": 1
-            }
-          ]
-        },
-        {
-          "id": "V11",
-          "principle": "06",
-          "description": "Halo Forge prototype session",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2022-12-08",
-          "source_url": "https://www.youtube.com/watch?v=6QcHKiasE-I&t=28272s",
-          "start": "7:51:12",
-          "end": "7:51:36",
-          "record_type": "work in progress",
-          "supported_observation": "A partly symmetrical center could connect to different spaces farther back.",
-          "limits": "The recording establishes intent only. Arrival times and access to cover remain open.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Partial symmetry",
-          "citations": [
-            {
-              "section": "2.2",
-              "heading": "06 · Check the same play from both starts",
-              "paragraph": 2
-            }
-          ]
-        },
-        {
-          "id": "V17",
-          "principle": "08",
-          "description": "Halo Forge prototype session",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2022-12-08",
-          "source_url": "https://www.youtube.com/watch?v=6QcHKiasE-I&t=22879s",
-          "start": "6:21:19",
-          "end": "6:22:21",
-          "record_type": "work in progress",
-          "supported_observation": "The sketch uses a river as a boundary. A nearby plant might explain the color of the red liquid.",
-          "limits": "Both the setting and its explanation are provisional. Testing navigation by the river is an editorial suggestion.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "A river as a boundary",
-          "citations": [
-            {
-              "section": "2.4",
-              "heading": "08 · Give each map a memorable problem",
-              "paragraph": 2
-            }
-          ]
-        },
-        {
-          "id": "V33",
-          "principle": "15",
-          "description": "Halo Forge prototype session",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2022-12-08",
-          "source_url": "https://www.youtube.com/watch?v=6QcHKiasE-I&t=22450s",
-          "start": "6:14:10",
-          "end": "6:14:23",
-          "record_type": "work in progress",
-          "supported_observation": "A Forge build prioritizes the overall footprint before detailed sightline adjustments.",
-          "limits": "This sequence describes one work session. The best order depends on the test.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "The footprint first",
-          "citations": [
-            {
-              "section": "5.1",
-              "heading": "15 · Draw in layers and walk the map",
-              "paragraph": 2
-            }
-          ]
-        },
-        {
-          "id": "V34",
-          "principle": "15",
-          "description": "Halo Forge prototype session",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2022-12-08",
-          "source_url": "https://www.youtube.com/watch?v=6QcHKiasE-I&t=23160s",
-          "start": "6:26:00",
-          "end": "6:26:38",
-          "record_type": "work in progress",
-          "supported_observation": "The builder comments on height and overall map scale while reviewing the prototype.",
-          "limits": "A first impression leaves fight distances and traversal times untested.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Judging scale",
-          "citations": [
-            {
-              "section": "5.1",
-              "heading": "15 · Draw in layers and walk the map",
-              "paragraph": 2
-            }
-          ]
-        },
-        {
-          "id": "V37",
-          "principle": "16",
-          "description": "Halo Forge prototype session",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2022-12-08",
-          "source_url": "https://www.youtube.com/watch?v=6QcHKiasE-I&t=21492s",
-          "start": "5:58:12",
-          "end": "5:58:39",
-          "record_type": "working preference",
-          "supported_observation": "The Forge discussion connects familiarity with the controls to maintaining a creative rhythm.",
-          "limits": "The speaker describes a desired working state. No interruption count or learning time is available.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Familiarity with building tools",
-          "citations": [
-            {
-              "section": "5.2",
-              "heading": "16 · Shorten the path to a playable test",
-              "paragraph": 2
-            }
-          ]
+          "section": "the-trip-just-to-talk",
+          "heading": "The trip just to talk",
+          "paragraph": 1
         }
-      ]
-    },
-    {
-      "id": "QzSU65yK8P0",
-      "title": "ARC Raiders tournament brainstorm",
-      "publisher": "Independent recording on YouTube",
-      "published": "2026-01-24",
-      "url": "https://www.youtube.com/watch?v=QzSU65yK8P0",
-      "access": "partial · English automatic caption track",
-      "checked": "2026-12-19",
-      "authority": "First-person discussion",
-      "disposition": "contextual",
-      "limitation": "Caption content only. No independent verification of recollections, media frames, internal data or effectiveness.",
-      "passages": [
-        {
-          "id": "V26",
-          "principle": "13",
-          "description": "ARC Raiders tournament brainstorm",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2026-01-24",
-          "source_url": "https://www.youtube.com/watch?v=QzSU65yK8P0&t=3898s",
-          "start": "1:04:58",
-          "end": "1:06:30",
-          "record_type": "proposal",
-          "supported_observation": "One version divides entrants among cities and asks them to survive a local contest.",
-          "limits": "The pitch changes during discussion. V27 describes a different qualification rule.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Local survival contests",
-          "citations": [
-            {
-              "section": "4.2",
-              "heading": "13 · Decide why finalists must move",
-              "paragraph": 2
-            }
-          ]
-        },
-        {
-          "id": "V27",
-          "principle": "13",
-          "description": "ARC Raiders tournament brainstorm",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2026-01-24",
-          "source_url": "https://www.youtube.com/watch?v=QzSU65yK8P0&t=4020s",
-          "start": "1:07:00",
-          "end": "1:07:54",
-          "record_type": "proposal",
-          "supported_observation": "A later variant sends five players from each of four maps to a Stella Montis final. A single exit opens after twenty minutes. First extraction might win.",
-          "limits": "These parameters are tentative. No production plan, wait-time study or balance result is established.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "A shared final and one exit",
-          "citations": [
-            {
-              "section": "4.2",
-              "heading": "13 · Decide why finalists must move",
-              "paragraph": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7JVru3lb7-0",
-      "title": "Apex Legends ranked and spectator discussion",
-      "publisher": "Independent recording on YouTube",
-      "published": "2022-08-11",
-      "url": "https://www.youtube.com/watch?v=7JVru3lb7-0",
-      "access": "partial · English automatic caption track",
-      "checked": "2026-12-19",
-      "authority": "First-person discussion",
-      "disposition": "contextual",
-      "limitation": "Caption content only. No independent verification of recollections, media frames, internal data or effectiveness.",
-      "passages": [
-        {
-          "id": "V28",
-          "principle": "14",
-          "description": "Apex Legends ranked and spectator discussion",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2022-08-11",
-          "source_url": "https://www.youtube.com/watch?v=7JVru3lb7-0&t=1853s",
-          "start": "30:53",
-          "end": "31:27",
-          "record_type": "opinion",
-          "supported_observation": "The discussion rates Apex Legends highly as a competitive battle royale.",
-          "limits": "This is an individual judgment. There is no comparative performance measure.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Competitive play",
-          "citations": [
-            {
-              "section": "4.3",
-              "heading": "14 · Make the reversal visible",
-              "paragraph": 2
-            }
-          ]
-        },
-        {
-          "id": "V29",
-          "principle": "14",
-          "description": "Apex Legends ranked and spectator discussion",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2022-08-11",
-          "source_url": "https://www.youtube.com/watch?v=7JVru3lb7-0&t=1888s",
-          "start": "31:28",
-          "end": "32:04",
-          "record_type": "audience hypothesis",
-          "supported_observation": "The discussion speculates that people who regularly play ranked matches may watch more of the game.",
-          "limits": "Watching more and understanding a turning point are different outcomes. No audience data is offered.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "Who might watch",
-          "citations": [
-            {
-              "section": "4.3",
-              "heading": "14 · Make the reversal visible",
-              "paragraph": 2
-            }
-          ]
-        },
-        {
-          "id": "V30",
-          "principle": "14",
-          "description": "Apex Legends ranked and spectator discussion",
-          "publisher_type": "Independent recording on YouTube",
-          "upload_date": "2022-08-11",
-          "source_url": "https://www.youtube.com/watch?v=7JVru3lb7-0&t=1935s",
-          "start": "32:15",
-          "end": "32:47",
-          "record_type": "opinion",
-          "supported_observation": "The discussion questions how often disciplined ranked play produces surprising, clip-worthy encounters.",
-          "limits": "A concern about highlight opportunities cannot establish how a newcomer reads a match.",
-          "access_date": "2026-12-19",
-          "access": "partial · English automatic caption track",
-          "disposition": "contextual",
-          "review_status": "unapproved",
-          "topic": "A concern about ranked highlights",
-          "citations": [
-            {
-              "section": "4.3",
-              "heading": "14 · Make the reversal visible",
-              "paragraph": 2
-            }
-          ]
-        }
-      ]
+      ],
+      "responseSha256": "3cc5b258c350b4e1fcf495e2170e3b95db6eb94f1da991e0ad14bec5e8806709",
+      "responseBytes": 388494
     }
-  ],
-  "excluded": [
-    {
-      "originalRow": 3,
-      "reason": "Secondary reporting with identifying links. See public.md. No claim depends on it."
-    },
-    {
-      "originalRow": 6,
-      "reason": "Secondary reporting with identifying links. See public.md. No claim depends on it."
-    },
-    {
-      "originalRow": 23,
-      "reason": "Secondary reporting with identifying links. See public.md. No claim depends on it."
-    },
-    {
-      "originalRow": 25,
-      "reason": "Secondary reporting with identifying links. See public.md. No claim depends on it."
-    }
-  ],
-  "scope": "S markers document individual mechanics, guidance and development accounts. V markers document what was discussed. Principles, diagnostics, counterexamples, fictional trials and playtest recommendations are the author’s synthesis."
+  ]
 }

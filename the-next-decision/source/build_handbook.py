@@ -1,90 +1,98 @@
-"""The Next Decision. Page order and content for the shared story renderer."""
+"""Handbook-specific sequence, measured spreads and destinations for The Next Decision."""
+import os,json,re
 from pathlib import Path
 from html import escape
-import json, os, re
 from datetime import date
-
-ROOT = Path(__file__).resolve().parents[1]
-def load(path):
-    return json.loads((ROOT / path).read_text())
-
-cfg = load('pdf-config.json')
-os.environ.setdefault('HANDBOOK_BOOK_ROOT', str(ROOT))
-os.environ.setdefault('HANDBOOK_PDF_CONFIG', json.dumps(cfg))
-from reportlab_layout import (P, H1, SMALL, SERIF, COVER_TITLE, COVER_DECK, COVER_CREDIT,
-    DECK, BODY_TIGHT, GuideDocTemplate, TwoColumnTOC, TOC_TITLE, ChapterIllustration,
-    SetNextRunningHead, PageBreak, Spacer, heading, mm, data_table, module_start,
-    worksheet, numbered_steps, pdf_source_note)
+ROOT=Path(__file__).resolve().parents[1]
+def load(rel):
+    return json.loads((ROOT/rel).read_text())
+cfg=json.loads(os.environ['HANDBOOK_PDF_CONFIG']) if 'HANDBOOK_PDF_CONFIG' in os.environ else load('pdf-config.json')
+os.environ.setdefault('HANDBOOK_BOOK_ROOT',str(ROOT))
+os.environ.setdefault('HANDBOOK_PDF_CONFIG',json.dumps(cfg))
+from reportlab_layout import (P,H1,H2,H3,DECK,BODY,BODY_TIGHT,SMALL,SERIF,
+    COVER_TITLE,COVER_DECK,COVER_CREDIT,GuideDocTemplate,TOC_TITLE,TwoColumnTOC,
+    ChapterIllustration,SetNextRunningHead,PageBreak,Spacer,mm,module_start,
+    NextPageTemplate,StartLogicalNumbering,data_table)
+from reportlab.platypus import TableStyle
+from term_index import TermIndex
 from concept_diagrams import ConceptDiagram
-from term_index import TermIndex, bind_index_targets
-
-def block(item):
-    if isinstance(item, str):
-        if item.startswith('### '):
-            return heading(escape(item[4:]), 3)
-        return P(re.sub(r' (?=\[[SV]\d+\])','&#160;',escape(item, quote=False)))
-    if 'diagram' in item:
-        return ConceptDiagram(ROOT, item['diagram'])
-    return data_table([[escape(c) for c in row] for row in item['table']],item['widths'])
-
-def notes(sources, reader):
-    def cite(key, url, title):
-        if reader:
-            return P(f'<b>[{key}]</b> <link href="{escape(url)}">{escape(title)}</link>',BODY_TIGHT)
-        return pdf_source_note(key,url,title)
-    yield heading('Studio and publisher records',3)
-    for src in sources:
-        if 'passages' in src:
-            continue
-        yield cite(src['id'],src['url'],f"{src['publisher']} · {src['title']} ({src['published'].split('-')[0]})")
-        yield Spacer(1,3)
-    for group, ids in enumerate([['H66mEqt0z_E','6QcHKiasE-I'],['Gnyq2kb39V0','uwSNHiQ5Q28','QzSU65yK8P0','7JVru3lb7-0']]):
-        yield PageBreak()
-        yield heading(['Plans and prototypes','Events, stakes and spectators'][group])
-        for code in ids:
-            s=next(x for x in sources if x['id']==code)
-            yield heading(escape(s['title'])+' · '+s['published'],3)
-            for clip in s['passages']:
-                yield cite(clip['id'],clip['source_url'],clip['start']+' · '+clip['topic'])
-                yield Spacer(1,1.5)
 
 def build_story(reader=False):
     m=load('source/manuscript.json')
+    sections=m['sections']
+    def target(s):
+        return 'index-section-'+s['key'].replace('.','-')
+    ids={s['id']:('section-'+str(i) if reader else target(s)) for i,s in enumerate(sections,1)}
+    def fmt(s):
+        def link(hit):
+            label,url=hit.groups()
+            if url.startswith('#'):url='#'+ids[url[1:]]
+            if not reader:label='<u>'+label+'</u>'
+            return f'<link href="{url}">{label}</link>'
+        return re.sub(r'\[([^\]]+)\]\(([^)]+)\)',link,escape(s,quote=False)).replace('\n','<br/>')
+    def title(s,flow=None):
+        flow=flow or P(escape(s['title'],quote=False),H1 if s['level']==1 else H2)
+        flow._index_section_key=s['key']
+        flow._index_section_title=getattr(flow,'_toc_title',flow.getPlainText())
+        flow._index_section_anchor=target(s)
+        return flow
+    def block(b,style=BODY):
+        if isinstance(b,str):return P(fmt(b),style)
+        if 'diagram' in b:return ConceptDiagram(ROOT,b['diagram'])
+        cells=b['table']
+        t=data_table([[fmt(c) for c in row] for row in cells],b['widths'])
+        if reader and len(cells[0])==2 and cells[0][0] not in ('Seconds','Opening run'):
+            t.reader_compact=True
+        if not reader and cells[0][1] in ('Notes','Your notes'):
+            pad=15 if cells[0][1]=='Your notes' else (21 if cells[0][0]=="Before play" else 9)
+            t.setStyle(TableStyle([('TOPPADDING',(0,1),(-1,-1),pad),('BOTTOMPADDING',(0,1),(-1,-1),pad)]))
+        return t
     label=date.fromisoformat(cfg['date']).strftime('%B %d, %Y')
-    story=[Spacer(1,17*mm),P('The Next<br/>Decision',COVER_TITLE),
-           P(m['subtitle'],COVER_DECK.clone('CoverDeck',handbookHeading=True)),
-           Spacer(1,35*mm),P('Michael Long',COVER_CREDIT),P(f"{label} · Version {cfg['version']}",COVER_CREDIT),
-           PageBreak(),P(m['introTitle'],H1),P(escape(m['intro'][0]),DECK),
-           *map(block,m['intro'][1:]),PageBreak(),P('Contents',TOC_TITLE),TwoColumnTOC(),
-           PageBreak(),P('Field directory',H1),block(m['fieldIntro']),block(m['directory']),Spacer(1,10),block(m['fieldEnd'])]
-    for i,c in enumerate(m['chapters'],1):
-        opener=module_start(str(i),c['title'],c['deck'])
-        for part in opener:
-            if isinstance(part,ChapterIllustration):
-                part.height=245
-        story.extend(opener)
-        for j,s in enumerate(c['sections']):
-            if j:
-                story.append(PageBreak())
-            story.append(heading(s['key']+' '+escape(s['title'])))
-            story.extend(map(block,s['body']))
-    story.extend([SetNextRunningHead('Playtest sheet'),PageBreak(),P('Playtest sheet',H1),
-                  heading('A. Record one hypothesis'),P('Make one copy per hypothesis. Record each round on a separate line, including ties and rounds with no contact.')])
-    if reader:
-        story.extend([heading('Session record',3),numbered_steps(m['worksheet'])])
-    else:
-        story.extend(worksheet('Session record',[(s,1) for s in m['worksheet']]))
-    story.extend([SetNextRunningHead('Notes and sources'),PageBreak(),P('Notes and sources',H1)])
-    story.extend(P(escape(s),BODY_TIGHT) for s in m['notes'])
-    story.extend(notes(load('evidence/sources.json')['sources'],reader))
-    story.extend([SetNextRunningHead('Index of terms'),PageBreak(),P('Index of terms',H1),
-                  P('Each number links to the section on that printed page.',SMALL),TermIndex(ROOT)])
-    return story
+    out=[Spacer(1,17*mm),P('The Next<br/>Decision',COVER_TITLE),
+         P(m['subtitle'],COVER_DECK.clone('CoverDeck',handbookHeading=True)),
+         Spacer(1,35*mm),P(m['author'],COVER_CREDIT),P(f"{label} · Version {cfg['version']}",COVER_CREDIT)]
+    for i,s in enumerate(sections,1):
+        body=s['body']
+        if i==56 and not reader and not cfg.get('includeChangelog'):continue
+        if i==2:out.extend([PageBreak(),P('Contents',TOC_TITLE),TwoColumnTOC()])
+        if 'chapter' in s:
+            parts=module_start(str(s['chapter']),s['title'][3:],fmt(body[0]))
+            for k,p in enumerate(parts):
+                if getattr(getattr(p,'style',None),'name','')=='ChapterDeck':
+                    parts[k]=P(p.text,p.style.clone('ChapterDeck',handbookHeading=True))
+                if isinstance(p,ChapterIllustration):p.height=245
+                if getattr(p,'style',None) is H1 or getattr(getattr(p,'style',None),'name','')=='H1':title(s,p)
+            out.extend(parts);body=body[1:]
+        else:
+            if s['level']==1:
+                out.extend([SetNextRunningHead(s['title']),PageBreak()])
+            elif i in [6,11,12,13,16,17,20,22,23,24,25,28,29,30,31,32,33,37,39,41,43,45,47,49,51,53]:
+                out.append(PageBreak())
+            out.append(title(s))
+        for j,b in enumerate(body):
+            if i==2 and j==1 and not reader:
+                rows=b['table']
+                out.extend([block(dict(b,table=rows[:15])),PageBreak(),block(dict(b,table=[rows[0]]+rows[15:]))])
+                continue
+            if (i==27 and j==3) or (i==13 and j==7):out.append(PageBreak())
+            if i==52 and j==2:out.append(PageBreak())
+            if j and isinstance(body[j-1],dict) and 'table' in body[j-1]:out.append(Spacer(1,8))
+            style=DECK if i==1 and j==0 else BODY_TIGHT if (34<=i<=51 or i==3 or (isinstance(b,str) and b.startswith('[') and '](#' in b)) else SMALL if i==55 else BODY
+            if b=='[Field directory](#field-directory)':style=SMALL
+            out.append(block(b,style))
+        if i==54:
+            out.append(Spacer(1,7))
+            for r in m['sources']:out.append(block('['+r['label']+']('+r['url']+')',BODY_TIGHT))
+        if i==55:out.append(TermIndex(ROOT))
+        if i==56:
+            ledger=load('source/changes.json')
+            out.append(block(ledger['summary'],DECK))
+            for c in ledger['changes']:
+                out.append(P('<b>'+c['category']+'</b>',SMALL))
+                out.append(block(c['text']+' '+c['rationale'],BODY_TIGHT))
+                out.append(block(' · '.join('['+a+']('+b+')' for a,b in zip(c['labels'],c['sources'])),SMALL))
+                out.append(Spacer(1,8))
+    return out
 
 def build_reader_story():
-    story=build_story(reader=True)
-    bind_index_targets(story)
-    for p in story:
-        if hasattr(p,'_index_section_title'):
-            p.text=escape(p._index_section_title,quote=False)
-    return story
+    return build_story(reader=True)

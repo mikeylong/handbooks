@@ -1,0 +1,35 @@
+{
+  "id": "screen",
+  "layout": "quantitative",
+  "kind": "schematic",
+  "width": 360,
+  "height": 150,
+  "title": "The high screen from the side",
+  "textEquivalent": "The roof shot hits the plywood at X. A shot from the ticket window passes under the lower edge and reaches the runner on the first step. The full sheet blocks both shots.",
+  "nodes": [
+    {"id": "roof", "label": "Roof", "x": 54, "y": 43, "anchor": "end", "bold": true},
+    {"id": "high", "label": "High screen", "x": 173, "y": 44, "bold": true},
+    {"id": "stopped", "label": "Roof shot stops", "x": 173, "y": 74},
+    {"id": "edge", "label": "Lower edge", "x": 173, "y": 97},
+    {"id": "window", "label": "Window", "x": 54, "y": 119, "anchor": "end", "bold": true},
+    {"id": "runner", "label": "Runner", "x": 290, "y": 118, "bold": true},
+    {"id": "step", "label": "First step", "x": 290, "y": 133}
+  ],
+  "edges": [
+    {"from": "roof", "to": "high", "points": [[64,39],[160,73]], "dashed": true, "arrow": false},
+    {"from": "high", "to": "stopped"},
+    {"from": "high", "to": "edge", "arrow": false},
+    {"from": "window", "to": "runner", "points": [[64,115],[272,115]]},
+    {"from": "runner", "to": "step", "arrow": false}
+  ],
+  "marks": [
+    {"path": [[64,39],[64,137],[246,137],[246,126],[280,126]]},
+    {"path": [[8,137],[64,137]]},
+    {"rect": [159,35,3,58], "fill": "ink"},
+    {"path": [[154,67],[167,79]]},
+    {"path": [[154,79],[167,67]]},
+    {"dot": [64,39,3]},
+    {"dot": [64,115,3]},
+    {"dot": [279,115,3]}
+  ]
+}

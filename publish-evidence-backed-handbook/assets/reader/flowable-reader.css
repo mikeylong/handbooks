@@ -78,6 +78,8 @@
   outline-offset: 3px;
 }
 @media print {
+  .reader-concept-diagram[data-chart-kind="schematic"] { break-inside: avoid; }
+  .reader-concept-diagram[data-chart-kind="schematic"] .chart-viewport svg { min-width: 0 !important; }
   .reader-debrief::details-content {
     display: block;
     content-visibility: visible;

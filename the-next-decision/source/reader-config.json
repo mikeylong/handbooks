@@ -7,18 +7,17 @@
   "illustrationClass": "ChapterIllustration",
   "artAlt": "Chapter {number} engraving",
   "chapterAlt": {
-    "1": "A pawn faces a gap to a warehouse roof. A long stair reaches the same roof from below.",
+    "1": "A pawn approaches a half-lowered shutter driven by an exposed gear and chain.",
     "2": "Two pawns start between a low arch and an exposed ramp winding around a water tower.",
-    "3": "A pawn approaches a half-lowered shutter driven by an exposed gear and chain.",
-    "4": "Three piers lead to one small boat. Two pawns approach from different directions.",
-    "5": "A hand places a wooden screen between a pawn and a stair on a gridded prototype."
+    "3": "Three piers lead to one small boat. Two pawns approach from different directions.",
+    "4": "A pawn faces a gap to a warehouse roof. A long stair reaches the same roof from below."
   },
   "diagramClasses": [],
   "storyFunction": "build_reader_story",
   "downloadTitle": "The Next Decision",
   "subtitle": "A practical field guide to multiplayer game design",
   "canonicalUrl": "https://handbooks.surfaces.systems/the-next-decision/",
-  "extraCss": "",
+  "extraCss": "\n/* Keep the directory destinations visible beside each complaint. */\n#section-2 .table-scroll table{min-width:0;table-layout:fixed}\n#section-2 .table-scroll th:first-child{width:30.5%}\n#section-2 .table-scroll th:nth-child(2){width:26.5%}\n#section-2 .table-scroll td p{margin:0}\n#section-2 .table-scroll td:last-child a{display:block;text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px;text-decoration-color:var(--muted,currentColor)}\n#section-2 .table-scroll td:last-child br{display:none}\n#section-2 .table-scroll td:last-child a~a{margin-top:.6rem}\n#section-2 .table-scroll td:last-child a:hover{color:var(--ink);text-decoration-color:currentColor}\n@media screen and (max-width:680px){\n #section-2 .table-scroll tr{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}\n #section-2 .table-scroll tr>*{width:auto!important;min-width:0;border:0;padding:.7rem .45rem;white-space:normal;overflow-wrap:break-word}\n #section-2 .table-scroll th:last-child{position:absolute;clip-path:inset(50%);width:1px!important;height:1px;padding:0}\n #section-2 .table-scroll td:last-child{grid-column:1/-1;padding-top:0}\n #section-2 .table-scroll td:last-child a{width:fit-content;padding:.32rem 0}\n #section-2 .table-scroll td:last-child a~a{margin-top:.22rem}\n}\n",
   "subsectionLabels": "titles",
-  "searchPlaceholder": "Try movement, flank or loading dock"
+  "searchPlaceholder": "Try a missed call, spawn or shutter"
 }
